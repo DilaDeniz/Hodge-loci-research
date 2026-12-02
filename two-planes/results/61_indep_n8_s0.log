@@ -1,0 +1,23 @@
+      Π1 refinement 0: relative residual 1.0e-06
+      Π1 refinement 1: relative residual 6.1e-12
+      Π1 refinement 2: relative residual 9.6e-13
+      Π1 refinement 3: relative residual 8.6e-13
+seed 0 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 8.4e-13, smallest eigenvalues [1.36405218e-11 3.20650452e-06 5.40317006e-06]
+      Π2 refinement 0: relative residual 1.0e-06
+      Π2 refinement 1: relative residual 7.4e-12
+      Π2 refinement 2: relative residual 1.1e-12
+      Π2 refinement 3: relative residual 1.5e-12
+seed 0 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 6.5e-13, smallest eigenvalues [3.80675789e-12 2.05730315e-06 5.04938922e-06]
+   rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+   pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 2.0e-12
+   coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 4.6e-16
+   λ=   1: max|II_P| / ref = 4.185e-12   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.2e-12
+   λ=  -1: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+   λ=   2: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.3e-11
+   λ= 0.5: max|II_P| / ref = 2.500e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.6e-12
+   λ=  -3: max|II_P| / ref = 1.200e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.2e-11
+   well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 7.7e-13
+
+real	0m40.068s
+user	1m15.248s
+sys	0m1.583s

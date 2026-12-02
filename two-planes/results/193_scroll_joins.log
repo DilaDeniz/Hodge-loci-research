@@ -1,0 +1,51 @@
+== log 193: joins of scrolls with a point (Proposition scrolljoin) ==
+-- cone over S_{m-1} (code/scroll_joins.py d m) and balanced scroll S(1^{m-1},2) in a hyperplane (code/scroll_joins.py d m b):
+d=4 2m=8 cone over S(1,2,2): B = [1, 9, 35, 86, 141, 165, 139, 84, 35, 9, 1], dim B_(sigma+1) = 0; A_t for t in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] = [1, 9, 35, 84, 139, 163, 139, 84, 35, 9, 1]; codim T V_Z = 141, codim T NL = 139 -> T NL bigger by 2  [93s]
+d=4 2m=8 balanced S(1,1,1,2) in a hyperplane: B = [1, 9, 35, 85, 139, 163, 139, 84, 35, 9, 1], dim B_(sigma+1) = 0; A_t for t in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10] = [1, 9, 35, 84, 139, 163, 139, 84, 35, 9, 1]; codim T V_Z = 139, codim T NL = 139 -> COMPONENT  [92s]
+d=5 2m=6 cone over S(2,2): B = [1, 7, 22, 50, 88, 119, 133, 118, 87, 51, 22, 7, 1], dim B_(sigma+1) = 0; A_t for t in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] = [1, 7, 22, 50, 86, 117, 130, 117, 86, 50, 22, 7, 1]; codim T V_Z = 119, codim T NL = 117 -> T NL bigger by 2  [21s]
+d=5 2m=6 balanced S(1,1,2) in a hyperplane: B = [1, 7, 22, 50, 87, 117, 131, 117, 86, 50, 22, 7, 1], dim B_(sigma+1) = 0; A_t for t in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12] = [1, 7, 22, 50, 86, 117, 130, 117, 86, 50, 22, 7, 1]; codim T V_Z = 117, codim T NL = 117 -> COMPONENT  [23s]
+-- join algebra A_{S_{m-1}} (x) A_pt from Theorem scrolld:
+d=4 m=4: A_S(m-1) = [1, 8, 26, 50, 63, 50, 26, 8, 1], A_S(m-1) x (1+...+t^2) = [1, 9, 35, 84, 139, 163, 139, 84, 35, 9, 1]
+d=5 m=3: A_S(m-1) = [1, 6, 15, 28, 37, 37, 28, 15, 6, 1], A_S(m-1) x (1+...+t^3) = [1, 7, 22, 50, 86, 117, 130, 117, 86, 50, 22, 7, 1]
+-- parameter count of S(1^{m-1},2) in a hyperplane against the join formula (code/scroll_join_count.py):
+d=3 m=5: parameter count 57, join formula 56, DIFFERENT
+d=3 m=6: parameter count 109, join formula 109, equal
+d=3 m=7: parameter count 184, join formula 184, equal
+d=3 m=8: parameter count 286, join formula 286, equal
+d=3 m=9: parameter count 419, join formula 419, equal
+d=4 m=3: parameter count 51, join formula 50, DIFFERENT
+d=4 m=4: parameter count 139, join formula 139, equal
+d=4 m=5: parameter count 302, join formula 302, equal
+d=4 m=6: parameter count 571, join formula 571, equal
+d=4 m=7: parameter count 982, join formula 982, equal
+d=4 m=8: parameter count 1576, join formula 1576, equal
+d=4 m=9: parameter count 2399, join formula 2399, equal
+d=5 m=3: parameter count 117, join formula 117, equal
+d=5 m=4: parameter count 335, join formula 335, equal
+d=5 m=5: parameter count 778, join formula 778, equal
+d=5 m=6: parameter count 1579, join formula 1579, equal
+d=5 m=7: parameter count 2914, join formula 2914, equal
+d=5 m=8: parameter count 5008, join formula 5008, equal
+d=5 m=9: parameter count 8141, join formula 8141, equal
+d=6 m=3: parameter count 208, join formula 208, equal
+d=6 m=4: parameter count 643, join formula 643, equal
+d=6 m=5: parameter count 1618, join formula 1618, equal
+d=6 m=6: parameter count 3553, join formula 3553, equal
+d=6 m=7: parameter count 7072, join formula 7072, equal
+d=6 m=8: parameter count 13060, join formula 13060, equal
+d=6 m=9: parameter count 22727, join formula 22727, equal
+d=7 m=3: parameter count 328, join formula 328, equal
+d=7 m=4: parameter count 1099, join formula 1099, equal
+d=7 m=5: parameter count 2998, join formula 2998, equal
+d=7 m=6: parameter count 7117, join formula 7117, equal
+d=7 m=7: parameter count 15256, join formula 15256, equal
+d=7 m=8: parameter count 30220, join formula 30220, equal
+d=7 m=9: parameter count 56189, join formula 56189, equal
+d=8 m=3: parameter count 481, join formula 481, equal
+d=8 m=4: parameter count 1744, join formula 1744, equal
+d=8 m=5: parameter count 5143, join formula 5143, equal
+d=8 m=6: parameter count 13156, join formula 13156, equal
+d=8 m=7: parameter count 30271, join formula 30271, equal
+d=8 m=8: parameter count 64111, join formula 64111, equal
+d=8 m=9: parameter count 126974, join formula 126974, equal
+2 differ

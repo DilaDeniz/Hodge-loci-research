@@ -1,0 +1,18 @@
+Segre P2xP3, d=3             d=3 m=5  Z^2=-36  Z^2_prim=-208/3  (-1)^m d Z^2_prim=208
+P1xQ4, d=3                   d=3 m=5  Z^2=-34  Z^2_prim=-202/3  (-1)^m d Z^2_prim=202
+P1xQ5, d=3                   d=3 m=6  Z^2=194  Z^2_prim=146  (-1)^m d Z^2_prim=438
+P1xQ3, d=4                   d=4 m=4  Z^2=248  Z^2_prim=232  (-1)^m d Z^2_prim=928
+P1xQ2, d=4                   d=4 m=3  Z^2=-56  Z^2_prim=-65  (-1)^m d Z^2_prim=260
+P1xQ2, d=5                   d=5 m=3  Z^2=-182  Z^2_prim=-946/5  (-1)^m d Z^2_prim=946
+P1xP1xP1, d=3                d=3 m=3  Z^2=-2  Z^2_prim=-14  (-1)^m d Z^2_prim=42
+P1xP1xP1, d=4                d=4 m=3  Z^2=-56  Z^2_prim=-65  (-1)^m d Z^2_prim=260
+P1xP1xP1, d=5                d=5 m=3  Z^2=-182  Z^2_prim=-946/5  (-1)^m d Z^2_prim=946
+P1xP1xP1, d=6                d=6 m=3  Z^2=-416  Z^2_prim=-422  (-1)^m d Z^2_prim=2532
+Veronese v2(P2), d=3         d=3 m=2  Z^2=12  Z^2_prim=20/3  (-1)^m d Z^2_prim=20
+Veronese v2(P2), d=6         d=6 m=2  Z^2=66  Z^2_prim=190/3  (-1)^m d Z^2_prim=380
+Veronese v2(P2), d=7         d=7 m=2  Z^2=100  Z^2_prim=684/7  (-1)^m d Z^2_prim=684
+Veronese v2(P2), d=8         d=8 m=2  Z^2=142  Z^2_prim=140  (-1)^m d Z^2_prim=1120
+Veronese v2(P2), d=9         d=9 m=2  Z^2=192  Z^2_prim=1712/9  (-1)^m d Z^2_prim=1712
+P5 linear, d=3               d=3 m=5  Z^2=-21  Z^2_prim=-64/3  (-1)^m d Z^2_prim=64
+Segre P1xP4 in P11, d=3      d=3 m=5  Z^2=-37  Z^2_prim=-136/3  (-1)^m d Z^2_prim=136
+scroll S_5 d=3: 178  S(1,2,2) d=4: 233  S(2,2) d=4: 64

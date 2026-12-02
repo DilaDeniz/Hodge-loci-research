@@ -1,0 +1,8 @@
+e=5 seed=1: II along x_a x_b x_p^(e-5) = [0, -438182, 438182, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=5 seed=2: II along x_a x_b x_p^(e-5) = [0, 142832, -142832, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=6 seed=1: II along x_a x_b x_p^(e-5) = [0, -364817, 364817, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=6 seed=2: II along x_a x_b x_p^(e-5) = [0, -451016, 451016, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=7 seed=1: II along x_a x_b x_p^(e-5) = [0, 446405, -446405, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=7 seed=2: II along x_a x_b x_p^(e-5) = [0, 359366, -359366, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=8 seed=1: II along x_a x_b x_p^(e-5) = [0, -492385, 492385, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)
+e=8 seed=2: II along x_a x_b x_p^(e-5) = [0, 24079, -24079, 0] (l^0..l^3); root 1: True; coefficient / H(p) = -500001  (= +1/2: True, = -1/2: False)

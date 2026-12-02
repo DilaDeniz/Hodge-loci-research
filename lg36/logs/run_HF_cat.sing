@@ -1,0 +1,15 @@
+ring S=32003,(z0,z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13),dp;
+< "../lg_f_seed1.sing";
+int i,j;
+ideal Jf=jacob(f);
+ideal sB=std(I+Jf);
+"HF of B:"; intvec hb; for(i=0;i<=9;i++){ hb[i+1]=size(kbase(sB,i)); } hb;
+ideal b3=kbase(sB,3); ideal b4=kbase(sB,4);
+int n3=size(b3); int n4=size(b4);
+link L=":w cat.txt"; write(L, string(n3)+" "+string(n4));
+ideal pr; string row;
+for(i=1;i<=n3;i++){ pr=b3[i]*b4; pr=reduce(pr,sB); row="";
+  for(j=1;j<=n4;j++){ if(pr[j]==0){row=row+" 0";} else {row=row+" "+string(leadcoef(pr[j]));} }
+  write(L,row); }
+close(L);
+"done"; quit;

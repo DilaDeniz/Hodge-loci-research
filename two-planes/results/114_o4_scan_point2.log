@@ -1,0 +1,7 @@
+lam=-1: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: True  -> fourth-order obstruction VANISHES  (246s)
+lam=2: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (270s)
+lam=-2: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (294s)
+lam=4: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (322s)
+lam=2/3: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (370s)
+lam=-1/3: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (407s)
+lam=7: rank dPhi = 19; dim W = 7; order 3 vanishes; order 4: variations in W: True; O4 in W: False  -> fourth-order obstruction NONZERO  (448s)

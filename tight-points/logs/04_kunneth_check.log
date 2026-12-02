@@ -1,0 +1,24 @@
+== (P_1) ⊠ (D_3): N=6, ranks (6,6), delta^2 = f*I: True
+  even t=  0: dim E=   108  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   522  H^ev=    5  image of S_t=    5
+  even t=  2: dim E=  1692  H^ev=    5  image of S_t=    5
+  even t=  3: dim E=  4347  H^ev=    1  image of S_t=    1
+  odd  t= -2: dim E=    36  H^odd=    0
+  odd  t= -1: dim E=   252  H^odd=    0
+  odd  t=  0: dim E=   972  H^odd=    0
+  odd  t=  1: dim E=  2772  H^odd=    0
+  odd  t=  2: dim E=  6552  H^odd=    0
+   End^ev = [1, 5, 5, 1]  expected [1, 5, 5, 1]  match: True   odd = [0, 0, 0, 0, 0]   PURE: True
+
+== ((P_1) ⊠ (P_1)) ⊠ (P_1): N=6, ranks (4,4), delta^2 = f*I: True
+  even t=  0: dim E=    56  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   252  H^ev=    3  image of S_t=    3
+  even t=  2: dim E=   792  H^ev=    3  image of S_t=    3
+  even t=  3: dim E=  2002  H^ev=    1  image of S_t=    1
+  odd  t= -2: dim E=    21  H^odd=    0
+  odd  t= -1: dim E=   126  H^odd=    0
+  odd  t=  0: dim E=   462  H^odd=    0
+  odd  t=  1: dim E=  1287  H^odd=    0
+  odd  t=  2: dim E=  3003  H^odd=    0
+   End^ev = [1, 3, 3, 1]  expected [1, 3, 3, 1]  match: True   odd = [0, 0, 0, 0, 0]   PURE: True
+

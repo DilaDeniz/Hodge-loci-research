@@ -1,0 +1,20 @@
+(1) X_W = V(tr(L adj M)) is smooth  (76s)
+    f in I_W(3): True;  codim (I_W + J)_3 = 9
+(2) codim (I_W(4)+J_4) = 1;  codim (I_T0(4)+J_4) = 1
+    phi_T0 proportional to phi_W: True
+(3) rank S_3 x S_1: 8;  rank S_2 x S_2: 18
+(4) limit ideal I_W + (mixed minors): Hilbert function [8, 18, 9, 1, 0];  contains J_2: True
+    its socle functional is phi_W: True
+total 77s
+(1) X_W = V(tr(L adj M)) is smooth  (76s)
+    f in I_W(3): True;  codim (I_W + J)_3 = 9
+(2) codim (I_W(4)+J_4) = 1;  codim (I_T0(4)+J_4) = 1
+    phi_T0 proportional to phi_W: True
+(3) rank S_3 x S_1: 8;  rank S_2 x S_2: 18
+(4) limit ideal I_W + (mixed minors): Hilbert function [8, 18, 9, 1, 0];  contains J_2: True
+    its socle functional is phi_W: True
+total 77s
+
+real	2m57.287s
+user	2m52.682s
+sys	0m3.661s

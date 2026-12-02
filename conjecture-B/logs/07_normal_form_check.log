@@ -1,0 +1,16 @@
+m=3 d=4 k0=0: span of restricted partials = 4 (expect 4); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=3 d=4 k0=1: span of restricted partials = 4 (expect 4); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=3 d=4 k0=2: span of restricted partials = 4 (expect 4); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=3 d=4 k0=3: span of restricted partials = 4 (expect 4); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=3 d=4 k0=4: span of restricted partials = 4 (expect 4); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=5 d=3 k0=0: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=1: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=2: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=3: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=4: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=5: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=5 d=3 k0=6: span of restricted partials = 6 (expect 6); Hilbert fn == [e]^(m+1): True; h(d)=20
+m=2 d=6 k0=0: span of restricted partials = 3 (expect 3); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=2 d=6 k0=1: span of restricted partials = 3 (expect 3); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=2 d=6 k0=2: span of restricted partials = 3 (expect 3); Hilbert fn == [e]^(m+1): True; h(d)=19
+m=2 d=6 k0=3: span of restricted partials = 3 (expect 3); Hilbert fn == [e]^(m+1): True; h(d)=19

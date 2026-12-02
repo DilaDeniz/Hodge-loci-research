@@ -1,0 +1,10 @@
+seed 200: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 444518
+seed 201: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 807022
+seed 202: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 882725
+seed 203: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 626608
+seed 204: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 535362
+seed 205: rank 1 -> kappa_x4x5 = 0, adj part nonzero: True;  rank 2 -> kappa_x4x5 = 24363
+
+real	0m3.565s
+user	0m3.495s
+sys	0m0.008s

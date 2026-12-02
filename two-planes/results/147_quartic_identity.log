@@ -1,0 +1,25 @@
+seed 100: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 96172; c'/c = 422678
+seed 101: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 906362; c'/c = 541990
+seed 102: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 253844; c'/c = 879510
+seed 103: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 189953; c'/c = 173289
+seed 104: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 916211; c'/c = 329941
+seed 105: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 426903; c'/c = 840209
+seed 106: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 4312; c'/c = 870519
+seed 107: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 795696; c'/c = 864375
+seed 108: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 469070; c'/c = 523330
+seed 109: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 50167; c'/c = 550596
+seed 110: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 962028; c'/c = 770834
+seed 111: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 853651; c'/c = 57166
+seed 112: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 448838; c'/c = 516040
+seed 113: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 875647; c'/c = 9958
+seed 114: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 307354; c'/c = 68103
+seed 115: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 240174; c'/c = 947756
+seed 116: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 117806; c'/c = 402202
+seed 117: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 757590; c'/c = 817724
+seed 118: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 353982; c'/c = 686149
+seed 119: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 953300; c'/c = 318660
+identity holds at 20/20 random points
+
+real	0m6.056s
+user	0m5.872s
+sys	0m0.004s

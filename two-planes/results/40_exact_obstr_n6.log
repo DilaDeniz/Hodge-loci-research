@@ -1,0 +1,10 @@
+n=6, Π2=P(1, 1, 1, 0), p=2147483647, seed=0, M=4, mode=generic: |g|=120, #equations=8, dim S3=120, rank TVZ(0)=112
+  λ=    1: rank dΦ=7, coker=1, A∉TVZ: True, nonzero obstruction components per order eps^0..4: [0, 0, 0, 0, 0]   [well-definedness on T V_Z: OK]
+  λ=   -1: rank dΦ=7, coker=1, A∉TVZ: True, nonzero obstruction components per order eps^0..4: [0, 0, 0, 1, 1]   [well-definedness on T V_Z: OK]
+  λ=    2: rank dΦ=7, coker=1, A∉TVZ: True, nonzero obstruction components per order eps^0..4: [0, 0, 0, 1, 1]   [well-definedness on T V_Z: OK]
+  λ=  1/2: rank dΦ=7, coker=1, A∉TVZ: True, nonzero obstruction components per order eps^0..4: [0, 0, 0, 1, 1]   [well-definedness on T V_Z: OK]
+  λ=   -3: rank dΦ=7, coker=1, A∉TVZ: True, nonzero obstruction components per order eps^0..4: [0, 0, 0, 1, 1]   [well-definedness on T V_Z: OK]
+
+real	0m3.862s
+user	0m3.861s
+sys	0m0.096s

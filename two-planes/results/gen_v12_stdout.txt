@@ -1,0 +1,23 @@
+[02:46:06] 75_n8_identity_p1_s501: python3 exact_n8_identity.py 2147483647 501
+[02:52:59] 80_d_analysis_s1: python3 d_analysis.py 1
+[02:53:11] 81_lattice_dp: python3 lattice_dp.py
+[02:53:11] 82_scroll_D: python3 scroll_D.py
+[02:53:12] 83_flag_locus_s0: python3 flag_locus.py 0
+[02:53:13] 83_flag_locus_s1: python3 flag_locus.py 1
+[02:53:14] 83_flag_locus_s2: python3 flag_locus.py 2
+[02:53:14] 84_zlocus_flag: python3 zlocus.py flag 1
+[02:53:15] 84_zlocus_scroll122: python3 zlocus.py scroll122 1
+[02:53:17] 84_zlocus_scroll113: python3 zlocus.py scroll113 1
+[02:53:18] 84_zlocus_v5: python3 zlocus.py v5 1
+[02:53:21] 84_zlocus_p1p1p1: python3 zlocus.py p1p1p1 1
+[02:53:23] 85_configuration_m-1: python3 disjoint_planes.py -1 3
+[02:53:24] 85_configuration_m0: python3 disjoint_planes.py 0 3
+[02:53:25] 85_configuration_m1: python3 disjoint_planes.py 1 3
+[02:53:26] 86_rank_at_D_s11: python3 rank_at_D.py 11
+[02:53:26] 86_rank_at_D_s12: python3 rank_at_D.py 12
+[02:53:27] 87_glue_locus_W: python3 glue_locus.py W 1 4
+[02:53:36] 87_glue_locus_scroll: python3 glue_locus.py scroll 1 4
+[02:53:46] 87_glue_locus_glue: python3 glue_locus.py glue 1 4
+[02:53:55] 88_degen_v5type_generic: python3 degen_test.py v5type generic 1 4
+[02:54:24] 88_degen_v5type_D: python3 degen_test.py v5type D 1 4
+[02:54:53] 88_degen_v5type_Dcone: python3 degen_test.py v5type Dcone 1 4

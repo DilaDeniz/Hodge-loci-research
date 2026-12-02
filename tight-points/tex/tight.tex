@@ -1,0 +1,295 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,amsmath,mathtools,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{conjecture*}{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\newcommand{\NL}{\operatorname{NL}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\HMF}{\operatorname{HMF}^{\mathrm{gr}}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\PP}{\mathbb{P}}
+
+\title{Tight points, purity and reduced Hodge loci}
+\author{Zeynep Dila Deniz}
+\date{24 November 2026}
+
+\begin{document}
+
+\begin{abstract}
+For a Hodge class $\tau$ on a smooth hypersurface we study three questions left open by the spreading principle:
+existence of a good object at one point of each component of the Hodge locus, isolated classes, and generic
+reducedness of the Hodge locus. We prove that a matrix factorization which is tight in degree $d$ forces the Hodge
+locus to be smooth at that point, with no condition on $\operatorname{Ext}^1$. Hence the existence statement
+(Conjecture T) implies generic reducedness, and tight points form an open set. We introduce pure factorizations,
+whose endomorphism algebra is exactly the Gorenstein algebra $A_\tau$, show that purity is preserved by joins, and
+verify by computer that the determinantal blocks $D_3,D_4,D_5$ and the Pfaffian block are pure; the rank-one blocks
+are pure by a short proof. Consequently Conjecture T holds for all sum-of-blocks components in cubic, quartic and
+quintic degree built from these blocks. For isolated classes we describe the Künneth part at split points by ruled
+joins over correspondences and explain how transport to abelian varieties removes isolation, as in Markman's proof
+for Weil classes. Finally the eigen-class of the Dwork pencil of sextic fourfolds has a Hodge locus whose tangent
+space has codimension $140$ along the pencil, while no component through the pencil has the matching dimension; so
+no point of the pencil carries a tight object.
+\end{abstract}
+
+\maketitle
+
+\section{Setting}
+
+Let $X=V(f)\subset\PP^{2m+1}$ be smooth of degree $d$, $S=\C[x_1,\dots,x_N]$, $N=2m+2$,
+$\sigma=(m+1)(d-2)$, and $\tau\in H^{m,m}(X,\Q)_{\mathrm{prim}}$ nonzero. Let $I_\tau\supset J_f$ be the Gorenstein ideal
+of $\tau$ (socle degree $\sigma$), $A_\tau=S/I_\tau$, $h_\tau(t)=\dim (A_\tau)_t$. The germ $\NL(\tau)\subset S_d$ at
+$f$ has Zariski tangent space $(I_\tau)_d$. In $\HMF(f)$ we have $[2]=(d)$ and, for $N$ even, Serre functor $(\sigma)$.
+For a graded factorization $Q$ with $\ch_{\mathrm{prim}}(Q)=r\tau$, $r\neq0$, one has $J_f\subset \Ann(Q)\subset I_\tau$
+\cite[Prop.~9]{length}. Write $H^{\mathrm{ev}}_t(Q)=\Hom(Q,Q(t))$ and $H^{\mathrm{odd}}_t(Q)=\Hom(Q,Q(t)[1])$.
+
+\begin{definition}
+$Q$ is \emph{tight} (in degree $d$) if $\dim\Hom(Q,Q(d))=h_\tau(d)$. Since $g\mapsto[g\cdot\mathrm{id}_Q]$ has kernel
+contained in $(I_\tau)_d$, tightness means: $S_d\to\Hom(Q,Q(d))$ is onto with kernel $(I_\tau)_d$.
+$Q$ is \emph{pure} if $S\to\bigoplus_{t,\epsilon}\Hom(Q,Q(t)[\epsilon])$ is onto, i.e.\ every endomorphism of every
+degree and parity is $g\cdot\mathrm{id}_Q$ up to homotopy.
+\end{definition}
+
+\section{Tightness forces smoothness}
+
+\begin{theorem}[R]\label{thm:R}
+If $Q$ is tight at $f$, then $\NL(\tau)$ is smooth at $f$ of codimension $h_\tau(d)$, and $Q$ extends over
+$\NL(\tau)$ near $f$. In particular $\tau$ is algebraic on the component through $f$.
+\end{theorem}
+
+\begin{proof}
+Let $E=\End_S(Q)$ be the graded endomorphism dg Lie algebra: $E^k$ consists of maps $Q\to Q[k]$ homogeneous of
+internal degree $0$ (so $E^2$ contains $g\cdot\mathrm{id}$ for $g\in S_d$), with differential $[\delta,-]$. The subspace
+$C=S_d\cdot\mathrm{id}\subset E^2$ is central and closed, hence a dg Lie ideal; put $L=E/C$. A Maurer--Cartan element
+$\varepsilon\in L^1\otimes\mathfrak m_A$ is an odd $\varepsilon$ with $[\delta,\varepsilon]+\varepsilon^2=g\cdot\mathrm{id}$,
+$g\in S_d\otimes\mathfrak m_A$; so $\operatorname{Def}_L$ is the functor of deformations of the pair $(f,Q)$ with
+$f$ moving in $S_d$. From $0\to C\to E\to L\to 0$, with $C$ concentrated in degree $2$,
+\[
+0\to H^1(E)\to H^1(L)\to S_d\to H^2(E)=\Hom(Q,Q(d))\to H^2(L)\to 0 .
+\]
+Tightness gives $H^2(L)=0$, so $\operatorname{Def}_L$ is smooth, and the tangent map $H^1(L)\to S_d$ has image
+$\ker(S_d\to\Hom(Q,Q(d)))=(I_\tau)_d$. The affine scheme $V$ of pairs $(f',\delta')$ on the same underlying graded
+modules is therefore smooth at $(f,\delta)$, and the projection $\pi:V\to S_d$ has $d\pi$ of image $(I_\tau)_d$.
+On a slice $V'\subset V$ transverse to $\ker d\pi$, $\pi$ is an immersion, so $\pi(V')$ is a smooth germ of dimension
+$\dim(I_\tau)_d$. For $f'\in\pi(V')$ the class $\ch(Q')$ is rational and varies continuously, hence is the flat
+transport of $\ch(Q)$; so $\tau$ stays Hodge and $\pi(V')\subset\NL(\tau)$. Thus $\dim_f\NL(\tau)\ge\dim T_f\NL(\tau)$,
+and $\NL(\tau)$ is smooth at $f$, equal to $\pi(V')$.
+\end{proof}
+
+\begin{corollary}\label{cor:R}
+\begin{enumerate}
+\item Conjecture T implies (R$^*$): a component containing one tight point is smooth on a dense open subset.
+\item Tight points form an open subset of their component: near $f$, $Q$ deforms to $Q'$,
+$\dim\Hom(Q',Q'(d))$ is upper semicontinuous, $h_\tau(d)$ is constant on the smooth germ, and
+$\dim\Hom(Q',Q'(d))\ge h_\tau(d)$ always.
+\item At a point where $\NL(\tau)$ is singular, no factorization with $\ch_{\mathrm{prim}}\propto\tau$ is tight. In level
+$\ge4$ this applies to every fake linear cycle (Corollary lin of \cite{length}): the cycles of Duque Franco--Villaflor
+\cite{DV}, whose Hodge loci are non-reduced, admit no tight factorization.
+\item For $Z=LG(3,6)$ on cubic twelvefolds, the smoothness of the codimension-$150$ component follows from
+$\dim\Hom(M,M(3))=150$ alone; $\operatorname{Ext}^1(M,M)=0$ is not needed.
+\end{enumerate}
+\end{corollary}
+
+\section{Purity and joins}
+
+\begin{proposition}\label{prop:pure}
+If $Q$ is pure, then $\End^*(Q)=S/\Ann(Q)$ is concentrated in even degrees, $\ch_{\mathrm{prim}}(Q)=r\tau$ with
+$r\neq0$, $\Ann(Q)=I_\tau$, $\End^*(Q)\cong A_\tau$, and $Q$ is tight.
+\end{proposition}
+
+\begin{proof}
+Serre duality with functor $(\sigma)$ gives a perfect pairing $\Hom(Q,Q(t))\times\Hom(Q,Q(\sigma-t))\to\C$, realised by
+the Kapustin--Li trace \cite{PV}. On $g\cdot\mathrm{id}$ the trace is the residue pairing of $g$ with $\ch(Q)$. If
+$\ch_{\mathrm{prim}}(Q)=0$ the trace would vanish on $\Hom(Q,Q(\sigma))=S_\sigma\cdot\mathrm{id}$, contradicting
+perfectness. So $S/\Ann(Q)$ is Gorenstein of socle degree $\sigma$ and surjects onto $A_\tau$; a surjection of Artinian
+Gorenstein algebras of the same socle degree is an isomorphism, since a nonzero ideal contains the socle.
+\end{proof}
+
+\begin{proposition}[joins]\label{prop:join}
+Let $f=\sum_i f_i(x^{(i)})$ in separate variables, all of degree $d$, and $Q_i$ pure for $f_i$. Then
+$Q=\boxtimes_iQ_i$ is pure, with $A_\tau=\bigotimes_iA_{\tau_i}$ and $\tau=\otimes_i\tau_i$.
+\end{proposition}
+
+\begin{proof}
+$\End_S(Q)=\bigotimes_i\End_{S_i}(Q_i)$ as complexes of vector spaces, so by Künneth
+$\End^*(Q)=\bigotimes_i\End^*(Q_i)=\bigotimes_iS_i/\Ann(Q_i)$, which is cyclic, generated by $\mathrm{id}$.
+\end{proof}
+
+A piece with an odd number of variables is never pure: its Serre functor shifts parity, so odd endomorphisms are dual
+to even ones. The control computation ($x^c\cdot x^{d-c}$, one variable) shows exactly this.
+
+\begin{theorem}[blocks]\label{thm:blocks}
+The following block factorizations are pure.
+\begin{enumerate}
+\item $P_a=(g,h)$, $g,h$ coprime binary forms: $\End^*=S/(g,h)$, Hilbert function $[a]_t[d-a]_t$.
+\item (computer-assisted) $D_d=(A,\operatorname{adj}A)$, $A$ a general $d\times d$ matrix of linear forms in $4$
+variables, for $d=3,4,5$: $\End^*=(1,4,1)$, $(1,4,10,4,1)$, $(1,4,10,20,10,4,1)$, odd part zero.
+\item (computer-assisted) $P=(\Omega,\Omega^\#)$, $\Omega$ a general skew $6\times6$ matrix of linear forms in $6$
+variables: $\End^*=(1,6,6,1)$, odd part zero.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Even maps are pairs $(a,b)$ with differential $(g(b-a),h(a-b))$; odd maps $(p,q)$ have differential
+$(gq+hp)(1,1)$. Hence $H^{\mathrm{ev}}=S/(g,h)$, and $H^{\mathrm{odd}}=0$ because $gq=-hp$ forces $(p,q)=(gc,-hc)$.
+(2),(3) We computed $\Hom(Q,Q(t))$, the image of $S_t$, and $\Hom(Q,Q(t)[1])$ over $\mathbb F_{32003}$ for all $t$ in
+the window allowed by Serre duality, for two random integral choices each (logs 01--03). As in \cite{length}, these
+are dimensions for the reduction modulo $p$ of a random block; over $\C$ the odd part therefore vanishes as well, and
+the even dimensions are bounded above by the computed ones and below by the image of $S$.
+\end{proof}
+
+\begin{remark}
+The algebras are classical Gorenstein rings: $\End^*(D_d)$ has the Hilbert function of the Gulliksen--Negård algebra
+$S/I_{d-1}(A)$ (submaximal minors, codimension $4$, socle degree $2(d-2)$), and $\End^*(P)$ that of $S/\mathrm{Pf}_4(\Omega)$,
+a linear section of $Gr(2,6)$. For the Cartan block the analogous algebra is the linear section of the Cayley plane,
+with Hilbert function $(1,10,28,28,10,1)$; its purity is the next computation.
+\end{remark}
+
+\begin{conjecture*}[determinantal purity]
+$D_d$ is pure for every $d$, with $\End^*(D_d)=S/I_{d-1}(A)$.
+\end{conjecture*}
+
+\begin{corollary}\label{cor:T-blocks}
+Conjecture T holds for every component of Theorem W built from the blocks $L,D,P$, for Proposition 9, for
+Theorem X (blocks $L$ and $D$), for Theorem 10 with blocks $P_a$ and $D_d$ ($d\le5$), and for Proposition 11, and for joins of linear pieces.
+At every general point $f=\sum f_i$ of these families $\boxtimes Q_i$ is pure, so $\NL(\tau)$ is smooth there with
+codimension $[t^d]\prod_iH_{A_{\tau_i}}(t)$, and $\tau$ is algebraic on the whole component.
+\end{corollary}
+
+The Künneth step was checked directly: $P_1\boxtimes D_3$ (cubic fourfold) has $\End^*=(1,5,5,1)$ and
+$P_1^{\boxtimes3}$ has $(1,3,3,1)$, both pure (log 04).
+
+\section{Isolated classes}
+
+\begin{proposition}\label{prop:rigid}
+If $(I_\tau)_d=J_d$, then $\NL(\tau)$ is the orbit $GL_N\cdot f$, smooth and reduced. On such a component (a) is the
+Hodge conjecture for $\tau$ on $X$ itself, and (c) holds automatically.
+\end{proposition}
+
+\begin{proof}
+The orbit is smooth, lies in $\NL(\tau)$, and its tangent space $J_d$ equals $T_f\NL(\tau)$.
+\end{proof}
+
+\begin{proposition}[ruled joins]\label{prop:ruled}
+Let $f=g(x')+h(x'')$ in complementary variables, $X_g=V(g)$, $X_h=V(h)$. For every algebraic cycle
+$\Gamma\subset X_g\times X_h$ the ruled join $S_\Gamma=\overline{\bigcup_{(p,q)\in\Gamma}\langle p,q\rangle}$ lies in $X$,
+and $\dim S_\Gamma=\dim\Gamma+1$. Middle-dimensional $\Gamma$ give middle-dimensional $S_\Gamma$.
+\end{proposition}
+
+\begin{proof}
+$f(sp+tq)=s^dg(p)+t^dh(q)=0$.
+\end{proof}
+
+Product cycles $\Gamma=Z'\times Z''$ give the joins; graphs of correspondences give the Künneth summand ($j=0$ in
+Remark sep of \cite{note37}) beyond products, and the twisted summands come from
+$Y_g\times Y_h$, $Y_g=V(g+u^d)$, by the inductive structure of Shioda--Katsura \cite{SK}. Iterating at Fermat points
+moves every class to products of Fermat curves, that is, to CM abelian varieties \cite{Shioda}. There a class that is
+isolated in the moduli of hypersurfaces can lie on a positive-dimensional Shimura family. Weil classes are the
+model: Markman proves them algebraic on abelian sixfolds of Weil type of discriminant $-1$, hence on all abelian
+fourfolds of Weil type, by constructing semiregular secant sheaves at a degenerate point and deforming
+them by the semiregularity theorem \cite{Markman1,Markman2}. This is Proposition 2 of \cite{spread} applied on the
+Weil family. So for isolated classes the object is found at one point of the larger family reached by transport.
+
+\subsection*{The Dwork pencil}
+Let $f_\psi=\sum_{i=1}^6x_i^6-6\psi\prod x_i$ (sextic fourfolds, level $4$) and $a=(1,1,3,4,4,5)$. The eigenspace
+$\{a,a+4\cdot\mathbf 1\}$ of the Dwork group $G$ is of type $(2,2)$ at Fermat, hence along the pencil. Let $\tau$ be
+the class in this eigenspace plus its Galois conjugate ($5a$). In $S_{12}$ the $G$-isotypic piece of $a$ is spanned by
+three monomials with one Jacobian relation, which makes $h_\tau$ explicit.
+
+\begin{proposition}[computer-assisted]\label{prop:dwork}
+Along the pencil $h_\tau(6)=140$ (at Fermat $112$), while $GL_6\cdot\{f_\psi\}$ has codimension $425$ in $S_6$.
+At the Fermat point, with $y=\prod x_i$, the second-order forms $Q_P(g)=\psi_2(Pg^2)$, $P\in(I_\tau)_6$, satisfy:
+$Q_P(y)=0$, $\psi_2(P\,y\,J_6)=0$ and $Q_P$ vanishes on the tested generators of $J_6$; the space $K_y=\{g\in(I_\tau)_6: \psi_2(Pyg)=0\ \forall P\}$ has dimension $322$;
+but the forms $Q_c$ with $\psi_2(c\,y\,\cdot)=0$ do not vanish on $K_y$ (for random $k\in K_y$, $231$ of the $322$ values $Q_c(k)$ are nonzero).
+\end{proposition}
+
+\begin{theorem}[computer-assisted]\label{thm:dwork}
+$\NL(\tau)$ is not smooth at any point of the Dwork pencil. Hence no point of the pencil carries a tight factorization
+of $\tau$.
+\end{theorem}
+
+\begin{proof}
+At Fermat the forms $Q_P$ are not identically zero on $(I_\tau)_6$, so $\NL(\tau)$ is singular there. If $\NL(\tau)$
+were smooth at a general $f_\psi$, the component $W$ containing the pencil would have dimension
+$462-140=322$ and contain Fermat. Its tangent cone $C_W$ at Fermat is pure of dimension $322$, contains $y$, and lies in
+$(I_\tau)_6\cap V(Q_P)$. The tangent cone of $C_W$ at $y$ is then a $322$-dimensional cone inside $K_y$, hence equal to
+$K_y$, and every $Q_c$ would vanish on $K_y$; this contradicts Proposition~\ref{prop:dwork}. The singular locus is
+closed, so it is the whole pencil. Theorem~\ref{thm:R} finishes the proof.
+\end{proof}
+
+\section{Generic reducedness}
+
+Corollary~\ref{cor:R} reduces (R$^*$) to Conjecture T, and Corollary~\ref{cor:T-blocks} gives it for the block
+families. The Dwork pencil is the first component where no point is tight. The next step is to decide whether the
+pencil is itself a component of $\NL(\tau)_{\mathrm{red}}$, i.e.\ whether the $322$ forms $Q_c$ on $K_y/\C y$
+($285$ variables) have a nonzero common zero.
+\begin{enumerate}
+\item If they have none, the pencil is a component whose tangent space has codimension $140$ instead of $425$: a
+generically non-reduced component in level $4$, and Conjecture T must be replaced by its semiregular form
+(Conjecture S of \cite{spread}), which needs no smoothness.
+\item If they have one, the pencil lies in a larger family carrying $\tau$, and Conjecture T is tested at its general
+point.
+\end{enumerate}
+
+\section{Computations}
+
+All computations are exact over $\mathbb F_{32003}$ with random data; code in \texttt{code/}, logs in \texttt{logs/}.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+log & script & result\\
+\midrule
+01, 01\_seed2 & \texttt{blocks\_purity.py} & $P_a$ ($d=3,\dots,6$), $D_3$, $D_4$, $D_5$ pure\\
+02, 02\_seed2 & \texttt{blocks\_purity.py pfaff} & Pfaffian block pure; one-variable control not pure\\
+03 & \texttt{blocks\_purity.py 2 d5} & $D_5$ pure (second seed)\\
+04 & \texttt{tensor\_check.py} & $P_1\boxtimes D_3=(1,5,5,1)$, $P_1^{\boxtimes3}=(1,3,3,1)$, pure\\
+05 & \texttt{dwork\_pencil.py} & $h_\tau(6)=140$ along the pencil, $112$ at Fermat\\
+06 & \texttt{dwork\_second\_order.py} & sanity checks; $\dim K_y=322$\\
+07 & \texttt{dwork\_next\_order.py} & $Q_c\not\equiv0$ on $K_y$\\
+08 & \texttt{dwork\_component.py} & tangent test along the orbit is degenerate (symmetry)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Acknowledgements}
+Computations, code and drafting were carried out with the assistance of an AI agent under the direction of the
+author.
+
+\begin{thebibliography}{99}
+\bibitem{BF} R.-O. Buchweitz, H. Flenner, A semiregularity map for modules and applications to deformations,
+Compositio Math. 137 (2003), 135--210.
+\bibitem{note37} Z. D. Deniz, Hodge loci of hypersurfaces in every degree and dimension: two linear subspaces, blocks,
+joins and scrolls, v3.7, Zenodo, 2026.
+\bibitem{length} Z. D. Deniz, The length of a Hodge class, 2026.
+\bibitem{spread} Z. D. Deniz, Spreading Hodge classes: reductions toward the Hodge conjecture, 2026.
+\bibitem{DV} J. Duque Franco, R. Villaflor Loyola, On fake linear cycles inside Fermat varieties, Algebra Number Theory
+17 (2023), 1847--1865.
+\bibitem{GN} T. Gulliksen, O. Negård, Un complexe résolvant pour certains idéaux déterminantiels, C. R. Acad. Sci.
+Paris 274 (1972), 16--18.
+\bibitem{Markman1} E. Markman, Cycles on abelian $2n$-folds of Weil type from secant sheaves on abelian $n$-folds,
+arXiv:2502.03415.
+\bibitem{Markman2} E. Markman, Secant sheaves and Weil classes on abelian varieties, arXiv:2509.23403.
+\bibitem{PV} A. Polishchuk, A. Vaintrob, Chern characters and Hirzebruch--Riemann--Roch formula for matrix
+factorizations, Duke Math. J. 161 (2012), 1863--1926.
+\bibitem{Shioda} T. Shioda, The Hodge conjecture for Fermat varieties, Math. Ann. 245 (1979), 175--184.
+\bibitem{SK} T. Shioda, T. Katsura, On Fermat varieties, Tohoku Math. J. 31 (1979), 97--115.
+\end{thebibliography}
+
+\vspace{1em}
+\noindent Independent researcher
+
+\end{document}

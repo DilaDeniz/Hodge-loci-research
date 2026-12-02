@@ -1,0 +1,19 @@
+nodes on Π1: 7 (incl. p) ; on Π2: 7 (incl. p)  -> total distinct = 13
+seed 1: det M = 0.0; nodes on Π1 besides p: 6, on Π2: 6
+   Hessian rank at p: 4 (6 = node, 4 = corank 2)
+   Milnor number (trunc deg<3, <4): 4, 4;  Tjurina: 4, 4   (D4: 4)
+   Σ τ = 12·1 + 4 = 16;  rank on quadrics = 14;  defect = 2   -> rank H_6(Y0) = 3, dim ker i_* = 0
+   λ=-1: |A_λ(nodes)| = 6.51e+03, after removing hyperplane moves 8.39e-12  -> nodes forced to smooth: 0 of 12
+   λ=2: |A_λ(nodes)| = 6.48e+03, after removing hyperplane moves 9.28e-12  -> nodes forced to smooth: 0 of 12
+   λ=0.5: |A_λ(nodes)| = 6.49e+03, after removing hyperplane moves 8.50e-12  -> nodes forced to smooth: 0 of 12
+hodge-locus-two-planes/code/d_analysis.py:81: ComplexWarning: Casting complex values to real discards the imaginary part
+  if e[7] == 0 and sum(e[:6]) < 3: loc[idx3[tuple(e[:6])]] += c
+   V_Z-type + hyperplane moves span 8 dims in (12 nodes ⊕ T_p = 16)
+   λ=-1: adding A_λ -> rank 9;  residual of A_λ outside V_Z-type span: 8.30e-03
+   λ=2: adding A_λ -> rank 9;  residual of A_λ outside V_Z-type span: 1.55e-02
+   λ=0.5: adding A_λ -> rank 9;  residual of A_λ outside V_Z-type span: 5.37e-03
+   rank of cubics of P^6 on the singularities: 16 (16 = independent)
+
+real	0m12.147s
+user	0m11.960s
+sys	0m0.058s

@@ -1,0 +1,110 @@
+== P_1 in degree 3: N=2 d=3 ranks (1,1) sigma=1  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     4  H^ev=    1  image of S_t=    1
+  even t=  2: dim E=     6  H^ev=    0  image of S_t=    0
+  odd  t= -2: dim E=     1  H^odd=    0
+  odd  t= -1: dim E=     3  H^odd=    0
+  odd  t=  0: dim E=     5  H^odd=    0
+   Hilbert function of End^ev: [1, 1, 0]   odd: [0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (0.0s)
+   expected A_tau: [1, 1]  match: True
+
+== P_2 in degree 4: N=2 d=4 ranks (1,1) sigma=2  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     4  H^ev=    2  image of S_t=    2
+  even t=  2: dim E=     6  H^ev=    1  image of S_t=    1
+  even t=  3: dim E=     8  H^ev=    0  image of S_t=    0
+  odd  t= -2: dim E=     2  H^odd=    0
+  odd  t= -1: dim E=     4  H^odd=    0
+  odd  t=  0: dim E=     6  H^odd=    0
+   Hilbert function of End^ev: [1, 2, 1, 0]   odd: [0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (0.0s)
+   expected A_tau: [1, 2, 1]  match: True
+
+== P_2 in degree 5: N=2 d=5 ranks (1,1) sigma=3  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     4  H^ev=    2  image of S_t=    2
+  even t=  2: dim E=     6  H^ev=    2  image of S_t=    2
+  even t=  3: dim E=     8  H^ev=    1  image of S_t=    1
+  even t=  4: dim E=    10  H^ev=    0  image of S_t=    0
+  odd  t= -3: dim E=     1  H^odd=    0
+  odd  t= -2: dim E=     3  H^odd=    0
+  odd  t= -1: dim E=     5  H^odd=    0
+  odd  t=  0: dim E=     7  H^odd=    0
+  odd  t=  1: dim E=     9  H^odd=    0
+   Hilbert function of End^ev: [1, 2, 2, 1, 0]   odd: [0, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (0.0s)
+   expected A_tau: [1, 2, 2, 1]  match: True
+
+== P_3 in degree 6: N=2 d=6 ranks (1,1) sigma=4  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     4  H^ev=    2  image of S_t=    2
+  even t=  2: dim E=     6  H^ev=    3  image of S_t=    3
+  even t=  3: dim E=     8  H^ev=    2  image of S_t=    2
+  even t=  4: dim E=    10  H^ev=    1  image of S_t=    1
+  even t=  5: dim E=    12  H^ev=    0  image of S_t=    0
+  odd  t= -3: dim E=     2  H^odd=    0
+  odd  t= -2: dim E=     4  H^odd=    0
+  odd  t= -1: dim E=     6  H^odd=    0
+  odd  t=  0: dim E=     8  H^odd=    0
+  odd  t=  1: dim E=    10  H^odd=    0
+   Hilbert function of End^ev: [1, 2, 3, 2, 1, 0]   odd: [0, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (0.0s)
+   expected A_tau: [1, 2, 3, 2, 1]  match: True
+
+== D_3 (det 3x3, surface): N=4 d=3 ranks (3,3) sigma=2  delta^2=f*I: True
+  even t=  0: dim E=    18  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=    72  H^ev=    4  image of S_t=    4
+  even t=  2: dim E=   180  H^ev=    1  image of S_t=    1
+  even t=  3: dim E=   360  H^ev=    0  image of S_t=    0
+  odd  t= -2: dim E=     9  H^odd=    0
+  odd  t= -1: dim E=    45  H^odd=    0
+  odd  t=  0: dim E=   126  H^odd=    0
+  odd  t=  1: dim E=   270  H^odd=    0
+   Hilbert function of End^ev: [1, 4, 1, 0]   odd: [0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (0.1s)
+
+== D_4 (det 4x4, surface): N=4 d=4 ranks (4,4) sigma=4  delta^2=f*I: True
+  even t=  0: dim E=    32  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   128  H^ev=    4  image of S_t=    4
+  even t=  2: dim E=   320  H^ev=   10  image of S_t=   10
+  even t=  3: dim E=   640  H^ev=    4  image of S_t=    4
+  even t=  4: dim E=  1120  H^ev=    1  image of S_t=    1
+  even t=  5: dim E=  1792  H^ev=    0  image of S_t=    0
+  odd  t= -3: dim E=    16  H^odd=    0
+  odd  t= -2: dim E=    64  H^odd=    0
+  odd  t= -1: dim E=   176  H^odd=    0
+  odd  t=  0: dim E=   384  H^odd=    0
+  odd  t=  1: dim E=   720  H^odd=    0
+  odd  t=  2: dim E=  1216  H^odd=    0
+  odd  t=  3: dim E=  1904  H^odd=    0
+   Hilbert function of End^ev: [1, 4, 10, 4, 1, 0]   odd: [0, 0, 0, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (6.5s)
+
+== D_5 (det 5x5, surface): N=4 d=5 ranks (5,5) sigma=6  delta^2=f*I: True
+  even t=  0: dim E=    50  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   200  H^ev=    4  image of S_t=    4
+  even t=  2: dim E=   500  H^ev=   10  image of S_t=   10
+  even t=  3: dim E=  1000  H^ev=   20  image of S_t=   20
+  even t=  4: dim E=  1750  H^ev=   10  image of S_t=   10
+  even t=  5: dim E=  2800  H^ev=    4  image of S_t=    4
+  even t=  6: dim E=  4200  H^ev=    1  image of S_t=    1
+  even t=  7: dim E=  6000  H^ev=    0  image of S_t=    0
+  odd  t= -4: dim E=    25  H^odd=    0
+  odd  t= -3: dim E=   100  H^odd=    0
+  odd  t= -2: dim E=   250  H^odd=    0
+  odd  t= -1: dim E=   525  H^odd=    0
+  odd  t=  0: dim E=   975  H^odd=    0
+  odd  t=  1: dim E=  1650  H^odd=    0
+  odd  t=  2: dim E=  2600  H^odd=    0
+  odd  t=  3: dim E=  3875  H^odd=    0
+  odd  t=  4: dim E=  5525  H^odd=    0
+  odd  t=  5: dim E=  7600  H^odd=    0
+   Hilbert function of End^ev: [1, 4, 10, 20, 10, 4, 1, 0]   odd: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (300.2s)
+
+== P (Pfaffian 6x6, cubic fourfold): N=6 d=3 ranks (6,6) sigma=3  delta^2=f*I: True
+  even t=  0: dim E=    72  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   432  H^ev=    6  image of S_t=    6
+  even t=  2: dim E=  1512  H^ev=    6  image of S_t=    6
+  even t=  3: dim E=  4032  H^ev=    1  image of S_t=    1

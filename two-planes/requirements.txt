@@ -1,0 +1,5 @@
+python>=3.10
+numpy>=1.24
+sympy>=1.12      # node analysis (nodes.py, defect_check.py) and resultants (obstr_family.py)
+python-flint>=0.6
+passagemath-singular>=10.6   # Singular standard bases for cyc_sing.py (version 3.6)

@@ -1,0 +1,36 @@
+Gr(2,5)∩(2, 2) ss-cv-c1: excess 2 (pairs found 2), first-order lambda_c 402806
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in [402806];  calibrated (lambda_c -> 1): [1]
+Gr(2,5)∩(2, 2) rr-pt: excess 2 (pairs found 2), first-order lambda_c None
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in []
+Gr(2,5)∩(2, 2) sr-pt: excess 2 (pairs found 2), first-order lambda_c None
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in [-190655]
+Gr(2,5)∩(2, 2) sr-line: excess 1 (pairs found 1), first-order lambda_c -6152
+  checks: True;  e=1: II(lambda) = lambda (lambda - -6152) U;  equals first-order lambda_c: True;  calibrated root 1
+Gr(2,5)∩(1, 3) ss-cv-c1: excess 2 (pairs found 2), first-order lambda_c 84182
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 3 for generic lambda; lambda U + V has a common zero only for lambda in [84182];  calibrated (lambda_c -> 1): [1]
+Gr(2,5)∩(1, 3) rr-pt: excess 2 (pairs found 2), first-order lambda_c None
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in []
+Gr(2,5)∩(1, 3) rr-dj1: excess 1 (pairs found 1), first-order lambda_c None
+  checks: True;  e=1: II(lambda) = lambda (lambda - 133653) U;  equals first-order lambda_c: False;  calibrated root None
+Gr(2,5)∩(1, 3) sr-line: excess 1 (pairs found 1), first-order lambda_c -264463
+  checks: True;  e=1: II(lambda) = lambda (lambda - -264463) U;  equals first-order lambda_c: True;  calibrated root 1
+Gr(2,5)∩(1, 3) sr-pt: excess 2 (pairs found 2), first-order lambda_c None
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=2: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in [496768]
+Gr(2,6)∩(1, 1, 1, 2) ss-cv-c1: excess 2 (pairs found 2), first-order lambda_c -1
+  checks: True;  e=2: generic lambda: common zero (not Artinian up to degree 5)
+Gr(2,6)∩(1, 1, 1, 2) rr-pt: excess 4 (pairs found 4), first-order lambda_c None
+  checks: True;  e=4: generic lambda: common zero (not Artinian up to degree 7)
+Gr(2,6)∩(1, 1, 1, 2) rr-dj1: excess 3 (pairs found 3), first-order lambda_c None
+  checks: True;  e=3: generic lambda: common zero (not Artinian up to degree 6)
+Gr(2,6)∩(1, 1, 1, 2) rr-dj0: excess 3 (pairs found 3), first-order lambda_c None
+  checks psi_1(P E2^2)=psi_2(P E1^2)=0: True;  e=3: Artinian in degree 2 for generic lambda; lambda U + V has a common zero only for lambda in [230997]
+Gr(2,6)∩(1, 1, 1, 2) sr-line: excess 1 (pairs found 1), first-order lambda_c 177525
+  checks: True;  e=1: II(lambda) = lambda (lambda - 177525) U;  equals first-order lambda_c: True;  calibrated root 1
+Gr(2,6)∩(1, 1, 1, 2) sr-pt: excess 3 (pairs found 3), first-order lambda_c None
+  checks: True;  e=3: generic lambda: common zero (not Artinian up to degree 6)
+Gr(2,6)∩(1, 1, 1, 2) sr-dj2: excess 1 (pairs found 1), first-order lambda_c None
+  checks: True;  e=1: U = V = 0 on (I(Pi1) ∩ I(Pi2))_(k-1,b): II(lambda) vanishes there for every lambda (the extra cokernel directions decide: exc_full.py)
+Gr(2,6)∩(1, 1, 1, 2) sr-dj1: excess 1 (pairs found 1), first-order lambda_c None
+  checks: True;  e=1: II(lambda) = lambda (lambda - -125587) U;  equals first-order lambda_c: False;  calibrated root None
+Gr(2,7)∩(1, 1, 1, 2) ss-cv-c1: excess 1 (pairs found 1), first-order lambda_c -1
+  checks: True;  e=1: U = V = 0 on (I(Pi1) ∩ I(Pi2))_(k-1,b): II(lambda) vanishes there for every lambda (the extra cokernel directions decide: exc_full.py)

@@ -1,0 +1,257 @@
+degs=(3,) k=3 c=3 seed=1: codim TV_Z=8, rank dPhi={7: 7, 11: 7}, coker 1 (common 1)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 48442 l + -48442 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (0s)
+degs=(3,) k=3 c=2 seed=1: codim TV_Z=8, rank dPhi={7: 6, 11: 6}, coker 2 (common 2)
+   ker dPhi / TV_Z: 2 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 39649 l + 39649 l^2 + 0 l^3
+   P0 (a,b)=(0,1): II = 0 + 566 l + 566 l^2 + 0 l^3
+   P0 (a,b)=(1,1): II = 0 + 65864 l + 65864 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + -362697 l + -362697 l^2 + 0 l^3
+   P1 (a,b)=(0,1): II = 0 + -475393 l + -475393 l^2 + 0 l^3
+   P1 (a,b)=(1,1): II = 0 + 325306 l + 325306 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {-1}
+   invariance under TV_Z: True  (1s)
+degs=(4,) k=2 c=2 seed=1: codim TV_Z=12, rank dPhi={7: 11, 11: 11}, coker 10 (common 10)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 463911 l + 463911 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 435248 l + 435248 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + 35966 l + 35966 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + -110017 l + -110017 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P8 (a,b)=(0,0): II = 0 + -307998 l + -307998 l^2 + 0 l^3
+   P9 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {-1}
+   invariance under TV_Z: True  (1s)
+degs=(2, 3) k=2 c=1 seed=1: codim TV_Z=7, rank dPhi={7: 5, 11: 5}, coker 3 (common 3)
+   ker dPhi / TV_Z: 2 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 374754 l + -374754 l^2 + 0 l^3
+   P0 (a,b)=(0,1): II = 0 + 319482 l + -319482 l^2 + 0 l^3
+   P0 (a,b)=(1,1): II = 0 + 342346 l + -342346 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + -313074 l + 313074 l^2 + 0 l^3
+   P1 (a,b)=(0,1): II = 0 + 86564 l + -86564 l^2 + 0 l^3
+   P1 (a,b)=(1,1): II = 0 + -297984 l + 297984 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 47001 l + -47001 l^2 + 0 l^3
+   P2 (a,b)=(0,1): II = 0 + 222247 l + -222247 l^2 + 0 l^3
+   P2 (a,b)=(1,1): II = 0 + -378281 l + 378281 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (1s)
+degs=(2, 3) k=2 c=1 seed=2: codim TV_Z=7, rank dPhi={7: 5, 11: 5}, coker 3 (common 3)
+   ker dPhi / TV_Z: 2 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + -70970 l + 70970 l^2 + 0 l^3
+   P0 (a,b)=(0,1): II = 0 + -181255 l + 181255 l^2 + 0 l^3
+   P0 (a,b)=(1,1): II = 0 + -169679 l + 169679 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 70363 l + -70363 l^2 + 0 l^3
+   P1 (a,b)=(0,1): II = 0 + -72177 l + 72177 l^2 + 0 l^3
+   P1 (a,b)=(1,1): II = 0 + -55626 l + 55626 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + -230272 l + 230272 l^2 + 0 l^3
+   P2 (a,b)=(0,1): II = 0 + -49176 l + 49176 l^2 + 0 l^3
+   P2 (a,b)=(1,1): II = 0 + 139408 l + -139408 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (1s)
+degs=(2, 3) k=2 c=2 seed=1: codim TV_Z=8, rank dPhi={7: 6, 11: 6}, coker 2 (common 2)
+   ker dPhi / TV_Z: 2 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 10232 l + 10232 l^2 + 0 l^3
+   P0 (a,b)=(0,1): II = 0 + 384418 l + 384418 l^2 + 0 l^3
+   P0 (a,b)=(1,1): II = 0 + 456382 l + 456382 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + -165799 l + -165799 l^2 + 0 l^3
+   P1 (a,b)=(0,1): II = 0 + -152468 l + -152468 l^2 + 0 l^3
+   P1 (a,b)=(1,1): II = 0 + -58208 l + -58208 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {-1}
+   invariance under TV_Z: True  (0s)
+degs=(2, 3) k=2 c=2 seed=2: codim TV_Z=8, rank dPhi={7: 6, 11: 6}, coker 2 (common 2)
+   ker dPhi / TV_Z: 2 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 469540 l + 469540 l^2 + 0 l^3
+   P0 (a,b)=(0,1): II = 0 + -420426 l + -420426 l^2 + 0 l^3
+   P0 (a,b)=(1,1): II = 0 + -457932 l + -457932 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 230048 l + 230048 l^2 + 0 l^3
+   P1 (a,b)=(0,1): II = 0 + 151446 l + 151446 l^2 + 0 l^3
+   P1 (a,b)=(1,1): II = 0 + -321930 l + -321930 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {-1}
+   invariance under TV_Z: True  (0s)
+degs=(2, 3) k=2 c=3 seed=1: codim TV_Z=8, rank dPhi={7: 7, 11: 7}, coker 1 (common 1)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + -102990 l + 102990 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (0s)
+degs=(2, 3) k=2 c=3 seed=2: codim TV_Z=8, rank dPhi={7: 7, 11: 7}, coker 1 (common 1)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + -152756 l + 152756 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (0s)
+degs=(2, 4) k=2 c=1 seed=1: codim TV_Z=16, rank dPhi={7: 15, 11: 15}, coker 76 (common 76)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + -62133 l + 62133 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + -360686 l + 360686 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 86919 l + -86919 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P8 (a,b)=(0,0): II = 0 + 166269 l + -166269 l^2 + 0 l^3
+   P9 (a,b)=(0,0): II = 0 + -42367 l + 42367 l^2 + 0 l^3
+   P10 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P11 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P12 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P13 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P14 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P15 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P16 (a,b)=(0,0): II = 0 + 152166 l + -152166 l^2 + 0 l^3
+   P17 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P18 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P19 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P20 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P21 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P22 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P23 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P24 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P25 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P26 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P27 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P28 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P29 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P30 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P31 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P32 (a,b)=(0,0): II = 0 + 134576 l + -134576 l^2 + 0 l^3
+   P33 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P34 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P35 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P36 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P37 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P38 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P39 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P40 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P41 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P42 (a,b)=(0,0): II = 0 + -252527 l + 252527 l^2 + 0 l^3
+   P43 (a,b)=(0,0): II = 0 + 356396 l + -356396 l^2 + 0 l^3
+   P44 (a,b)=(0,0): II = 0 + -289786 l + 289786 l^2 + 0 l^3
+   P45 (a,b)=(0,0): II = 0 + 256024 l + -256024 l^2 + 0 l^3
+   P46 (a,b)=(0,0): II = 0 + -435752 l + 435752 l^2 + 0 l^3
+   P47 (a,b)=(0,0): II = 0 + 254947 l + -254947 l^2 + 0 l^3
+   P48 (a,b)=(0,0): II = 0 + 358272 l + -358272 l^2 + 0 l^3
+   P49 (a,b)=(0,0): II = 0 + -475604 l + 475604 l^2 + 0 l^3
+   P50 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P51 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P52 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P53 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P54 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P55 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P56 (a,b)=(0,0): II = 0 + 130257 l + -130257 l^2 + 0 l^3
+   P57 (a,b)=(0,0): II = 0 + 25946 l + -25946 l^2 + 0 l^3
+   P58 (a,b)=(0,0): II = 0 + -84148 l + 84148 l^2 + 0 l^3
+   P59 (a,b)=(0,0): II = 0 + -210301 l + 210301 l^2 + 0 l^3
+   P60 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P61 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P62 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P63 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P64 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P65 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P66 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P67 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P68 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P69 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P70 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P71 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P72 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P73 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P74 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P75 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (10s)
+degs=(3, 3) k=2 c=1 seed=1: codim TV_Z=14, rank dPhi={7: 13, 11: 13}, coker 43 (common 43)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + 340319 l + -340319 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + 295509 l + -295509 l^2 + 0 l^3
+   P8 (a,b)=(0,0): II = 0 + 240105 l + -240105 l^2 + 0 l^3
+   P9 (a,b)=(0,0): II = 0 + -329829 l + 329829 l^2 + 0 l^3
+   P10 (a,b)=(0,0): II = 0 + -63940 l + 63940 l^2 + 0 l^3
+   P11 (a,b)=(0,0): II = 0 + 123455 l + -123455 l^2 + 0 l^3
+   P12 (a,b)=(0,0): II = 0 + -71070 l + 71070 l^2 + 0 l^3
+   P13 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P14 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P15 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P16 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P17 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P18 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P19 (a,b)=(0,0): II = 0 + -468626 l + 468626 l^2 + 0 l^3
+   P20 (a,b)=(0,0): II = 0 + 256398 l + -256398 l^2 + 0 l^3
+   P21 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P22 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P23 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P24 (a,b)=(0,0): II = 0 + 247558 l + -247558 l^2 + 0 l^3
+   P25 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P26 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P27 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P28 (a,b)=(0,0): II = 0 + 185654 l + -185654 l^2 + 0 l^3
+   P29 (a,b)=(0,0): II = 0 + -219289 l + 219289 l^2 + 0 l^3
+   P30 (a,b)=(0,0): II = 0 + 266533 l + -266533 l^2 + 0 l^3
+   P31 (a,b)=(0,0): II = 0 + -302854 l + 302854 l^2 + 0 l^3
+   P32 (a,b)=(0,0): II = 0 + -183872 l + 183872 l^2 + 0 l^3
+   P33 (a,b)=(0,0): II = 0 + 487586 l + -487586 l^2 + 0 l^3
+   P34 (a,b)=(0,0): II = 0 + -78569 l + 78569 l^2 + 0 l^3
+   P35 (a,b)=(0,0): II = 0 + -449477 l + 449477 l^2 + 0 l^3
+   P36 (a,b)=(0,0): II = 0 + 49878 l + -49878 l^2 + 0 l^3
+   P37 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P38 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P39 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P40 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P41 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P42 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (5s)
+degs=(2, 2, 3) k=2 c=1 seed=1: codim TV_Z=12, rank dPhi={7: 11, 11: 11}, coker 41 (common 41)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   P0 (a,b)=(0,0): II = 0 + -199352 l + 199352 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + -179267 l + 179267 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + -471614 l + 471614 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + -352931 l + 352931 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + 463095 l + -463095 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 102820 l + -102820 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + 476923 l + -476923 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + -138961 l + 138961 l^2 + 0 l^3
+   P8 (a,b)=(0,0): II = 0 + -393358 l + 393358 l^2 + 0 l^3
+   P9 (a,b)=(0,0): II = 0 + -429460 l + 429460 l^2 + 0 l^3
+   P10 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P11 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P12 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P13 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P14 (a,b)=(0,0): II = 0 + 387947 l + -387947 l^2 + 0 l^3
+   P15 (a,b)=(0,0): II = 0 + -226137 l + 226137 l^2 + 0 l^3
+   P16 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P17 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P18 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P19 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P20 (a,b)=(0,0): II = 0 + 288488 l + -288488 l^2 + 0 l^3
+   P21 (a,b)=(0,0): II = 0 + 231653 l + -231653 l^2 + 0 l^3
+   P22 (a,b)=(0,0): II = 0 + -95109 l + 95109 l^2 + 0 l^3
+   P23 (a,b)=(0,0): II = 0 + -350138 l + 350138 l^2 + 0 l^3
+   P24 (a,b)=(0,0): II = 0 + 266521 l + -266521 l^2 + 0 l^3
+   P25 (a,b)=(0,0): II = 0 + 343159 l + -343159 l^2 + 0 l^3
+   P26 (a,b)=(0,0): II = 0 + -402558 l + 402558 l^2 + 0 l^3
+   P27 (a,b)=(0,0): II = 0 + -96938 l + 96938 l^2 + 0 l^3
+   P28 (a,b)=(0,0): II = 0 + -154106 l + 154106 l^2 + 0 l^3
+   P29 (a,b)=(0,0): II = 0 + 250500 l + -250500 l^2 + 0 l^3
+   P30 (a,b)=(0,0): II = 0 + -137136 l + 137136 l^2 + 0 l^3
+   P31 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P32 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P33 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P34 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P35 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P36 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P37 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P38 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P39 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P40 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {1}
+   invariance under TV_Z: True  (16s)

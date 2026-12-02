@@ -1,0 +1,28 @@
+(1) X = V(det A + det B) is smooth: dim R_8 = 1, dim R_9 = 0   (76s)
+(2) dim I_A(3) = 56, dim I_B(3) = 56, dim (I_A(3) + I_B(3)) = 112  -> codimension of the family: 8
+(3) Hilbert function of S/(I_A+I_B) in degrees 1..5: [8, 18, 8, 1, 0]
+    J_2 in (I_A+I_B)_2: True;  dim J_2 = 8
+    number of cubics through T: 20;  f in I_T(3): True
+(4) codim (I_T(4) + J_4) = 1;  codim (I_A+I_B)_4 = 1
+    phi_T proportional to the socle functional of S/(I_A+I_B): True
+(5) rank of S_3 x S_1 -> C: 8  (codim of T NL);  rank of S_2 x S_2 -> C: 18
+    T_X NL([T]) = (I_A+I_B)_3: True
+(6) transposed scroll T': codim (I_T'(4)+J_4) = 1;  f in I_T'(3): True
+    R(T,T') = 1  (1 means [T']_prim = +-[T]_prim)
+total 77s
+(1) X = V(det A + det B) is smooth: dim R_8 = 1, dim R_9 = 0   (77s)
+(2) dim I_A(3) = 56, dim I_B(3) = 56, dim (I_A(3) + I_B(3)) = 112  -> codimension of the family: 8
+(3) Hilbert function of S/(I_A+I_B) in degrees 1..5: [8, 18, 8, 1, 0]
+    J_2 in (I_A+I_B)_2: True;  dim J_2 = 8
+    number of cubics through T: 20;  f in I_T(3): True
+(4) codim (I_T(4) + J_4) = 1;  codim (I_A+I_B)_4 = 1
+    phi_T proportional to the socle functional of S/(I_A+I_B): True
+(5) rank of S_3 x S_1 -> C: 8  (codim of T NL);  rank of S_2 x S_2 -> C: 18
+    T_X NL([T]) = (I_A+I_B)_3: True
+(6) transposed scroll T': codim (I_T'(4)+J_4) = 1;  f in I_T'(3): True
+    R(T,T') = 1  (1 means [T']_prim = +-[T]_prim)
+total 78s
+
+real	2m58.914s
+user	2m54.114s
+sys	0m4.045s

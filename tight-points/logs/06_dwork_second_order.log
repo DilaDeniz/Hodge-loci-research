@@ -1,0 +1,14 @@
+[class + Galois conjugate] h_tau(6) at Fermat = 112,  dim T = dim (I_tau)_6 = 350
+   y = prod x_i lies in T: True
+   Q_P(y) = 0 for all P in (I_tau)_6 (pencil lies in NL): True
+   B_P(y, J_6) = 0: True
+   Q_P(j) = 0 for 12 sample j in J_6: True
+   rank of g -> (psi_2(P y g))_P on T: 28;  dim K_y = 322   (orbit of the pencil: 37)
+   Q_P(g) for a random g in T vanishes identically: False  (False => NL(tau) singular at Fermat)
+[complex eigen-class] h_tau(6) at Fermat = 90,  dim T = dim (I_tau)_6 = 372
+   y = prod x_i lies in T: True
+   Q_P(y) = 0 for all P in (I_tau)_6 (pencil lies in NL): True
+   B_P(y, J_6) = 0: True
+   Q_P(j) = 0 for 12 sample j in J_6: True
+   rank of g -> (psi_2(P y g))_P on T: 24;  dim K_y = 348   (orbit of the pencil: 37)
+   Q_P(g) for a random g in T vanishes identically: False  (False => NL(tau) singular at Fermat)

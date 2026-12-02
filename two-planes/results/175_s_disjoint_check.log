@@ -1,0 +1,18 @@
+k=3: P = y1^(k-2) y2 xR: II coeffs (l^0..l^3) = [0, 154808, 154808, 0];  root -1 (lam_c -1)
+   implied s_1 = 1
+   P = y1^(k-3) y2 G'_R: II coeffs = [0, -331900, -471397, 0];  II(lam_c) = -139497
+   sigma'=1: predicted u=471397 v=-274691  match u: False, v: False
+   sigma'=-1: predicted u=-471397 v=-331900  match u: True, v: True
+   (2s)
+k=3: P = y1^(k-2) y2 xR: II coeffs (l^0..l^3) = [0, 477695, 477695, 0];  root -1 (lam_c -1)
+   implied s_1 = 1
+   P = y1^(k-3) y2 G'_R: II coeffs = [0, 254041, 155956, 0];  II(lam_c) = -98085
+   sigma'=1: predicted u=-155956 v=-434050  match u: False, v: False
+   sigma'=-1: predicted u=155956 v=254041  match u: True, v: True
+   (2s)
+k=4: P = y1^(k-2) y2 xR: II coeffs (l^0..l^3) = [0, -8442, 8442, 0];  root 1 (lam_c 1)
+   implied s_1 = -1
+   P = y1^(k-3) y2 G'_R: II coeffs = [0, 444818, -379483, 0];  II(lam_c) = 65335
+   sigma'=1: predicted u=379483 v=203781  match u: False, v: False
+   sigma'=-1: predicted u=-379483 v=444818  match u: True, v: True
+   (40s)

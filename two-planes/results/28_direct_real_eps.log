@@ -1,0 +1,20 @@
+--- eps = 0.0
+λ=     1: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.2e-15, |ℓ3·D|=4.5e-16, gap=7.1e-15, |II|=2.465e-31, scale=7.758e-17, |ψ(ℓ3·I·ker)|/scale=3.5e+00
+λ=    -1: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.7e-15, |ℓ3·D|=4.4e-16, gap=7.1e-15, |II|=2.514e-31, scale=2.526e-17, |ψ(ℓ3·I·ker)|/scale=8.0e+00
+λ=     2: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.2e-15, |ℓ3·D|=3.0e-16, gap=7.1e-15, |II|=2.205e-31, scale=1.147e-16, |ψ(ℓ3·I·ker)|/scale=1.9e+00
+--- eps = 0.002
+λ=     1: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.4e-11, |ℓ3·D|=4.5e-16, gap=6.4e-11, |II|=7.677e-12, scale=1.128e-04, |ψ(ℓ3·I·ker)|/scale=2.0e-12
+λ=    -1: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.6e-11, |ℓ3·D|=3.9e-16, gap=6.2e-11, |II|=8.052e-08, scale=2.958e-04, |ψ(ℓ3·I·ker)|/scale=1.3e-12
+λ=     2: rank dΦ=7, dim TVZ=112, |D·TVZ|=2.6e-11, |ℓ3·D|=3.0e-16, gap=6.3e-11, |II|=4.001e-08, scale=2.285e-04, |ψ(ℓ3·I·ker)|/scale=2.5e-12
+--- eps = 0.004
+λ=     1: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.5e-09, |ℓ3·D|=4.4e-16, gap=4.1e-09, |II|=4.590e-10, scale=2.212e-04, |ψ(ℓ3·I·ker)|/scale=9.8e-13
+λ=    -1: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.6e-09, |ℓ3·D|=4.5e-16, gap=4.0e-09, |II|=6.461e-07, scale=6.188e-04, |ψ(ℓ3·I·ker)|/scale=3.9e-13
+λ=     2: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.7e-09, |ℓ3·D|=2.9e-16, gap=4.0e-09, |II|=3.190e-07, scale=4.542e-04, |ψ(ℓ3·I·ker)|/scale=8.6e-13
+--- eps = 0.008
+λ=     1: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.0e-07, |ℓ3·D|=4.7e-16, gap=2.6e-07, |II|=2.531e-08, scale=4.256e-04, |ψ(ℓ3·I·ker)|/scale=7.9e-13
+λ=    -1: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.1e-07, |ℓ3·D|=5.4e-16, gap=2.5e-07, |II|=5.213e-06, scale=1.353e-03, |ψ(ℓ3·I·ker)|/scale=2.6e-13
+λ=     2: rank dΦ=7, dim TVZ=112, |D·TVZ|=1.1e-07, |ℓ3·D|=3.9e-16, gap=2.5e-07, |II|=2.546e-06, scale=9.008e-04, |ψ(ℓ3·I·ker)|/scale=4.3e-13
+
+real	0m0.335s
+user	0m0.643s
+sys	0m0.008s

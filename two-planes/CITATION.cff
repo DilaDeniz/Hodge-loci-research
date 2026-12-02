@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Hodge loci of hypersurfaces in every degree and dimension: two linear subspaces, blocks, joins and scrolls"
+authors:
+  - family-names: "Deniz"
+    given-names: "Zeynep Dila"
+    affiliation: "Independent researcher"
+date-released: 2026-11-15
+version: "3.7"
+license: CC-BY-4.0
+type: dataset
+keywords:
+  - Hodge conjecture
+  - Hodge loci
+  - Noether-Lefschetz locus
+  - cubic hypersurfaces
+  - periods
+  - Artinian Gorenstein algebras
+  - computer-assisted proof
+  - Grassmannians
+  - abelian/non-abelian correspondence
+references:
+  - type: article
+    title: "On a conjecture on Hodge loci of linear combinations of linear subvarieties"
+    authors:
+      - family-names: Kloosterman
+        given-names: Remke
+    identifiers:
+      - type: other
+        value: "arXiv:2312.12363"
+  - type: book
+    title: "A course in Hodge theory: with emphasis on multiple integrals"
+    authors:
+      - family-names: Movasati
+        given-names: Hossein
+    year: 2021

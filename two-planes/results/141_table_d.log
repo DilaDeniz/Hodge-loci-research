@@ -1,0 +1,42 @@
+d = 3: h(D) = [1, 4, 1] (socle 2 = 2(d-2)), tau_D^2 = -2
+d = 4: h(D) = [1, 4, 10, 4, 1] (socle 4 = 2(d-2)), tau_D^2 = -5
+d = 5: h(D) = [1, 4, 10, 20, 10, 4, 1] (socle 6 = 2(d-2)), tau_D^2 = -10
+d = 6: h(D) = [1, 4, 10, 20, 35, 20, 10, 4, 1] (socle 8 = 2(d-2)), tau_D^2 = -35/2
+
+degree 4, dimension 6 (P^7): typical codimension 266
+   P1P1P1P1     codim     19   tau^2 = -81/4
+   P1P1P1P2     codim     26   tau^2 = -27
+   P1P1P2P2     codim     36   tau^2 = -36
+   P1P2P2P2     codim     50   tau^2 = -48
+   P2P2P2P2     codim     70   tau^2 = -64
+   P1P1D        codim     48   tau^2 = -45
+   P1P2D        codim     66   tau^2 = -60
+   P2P2D        codim     94   tau^2 = -80
+   DD           codim    134   tau^2 = -100
+degree 4, dimension 10 (P^11): typical codimension 28314
+   P1P1P1P1P1P1 codim     90   tau^2 = -729/4
+   P1P1P1P1P1P2 codim    120   tau^2 = -243
+   P1P1P1P1P2P2 codim    160   tau^2 = -324
+   P1P1P1P2P2P2 codim    213   tau^2 = -432
+   P1P1P2P2P2P2 codim    283   tau^2 = -576
+   P1P2P2P2P2P2 codim    375   tau^2 = -768
+   P2P2P2P2P2P2 codim    495   tau^2 = -1024
+   P1P1P1P1D    codim    200   tau^2 = -405
+   P1P1P1P2D    codim    265   tau^2 = -540
+   P1P1P2P2D    codim    351   tau^2 = -720
+   P1P2P2P2D    codim    463   tau^2 = -960
+   P2P2P2P2D    codim    607   tau^2 = -1280
+   P1P1DD       codim    435   tau^2 = -900
+   P1P2DD       codim    567   tau^2 = -1200
+   P2P2DD       codim    735   tau^2 = -1600
+   DDD          codim    879   tau^2 = -2000
+degree 5, dimension 6 (P^7): typical codimension 2472
+   P1P1P1P1     codim     40   tau^2 = -256/5
+   P1P1P1P2     codim     62   tau^2 = -384/5
+   P1P1P2P2     codim     96   tau^2 = -576/5
+   P1P2P2P2     codim    149   tau^2 = -864/5
+   P2P2P2P2     codim    232   tau^2 = -1296/5
+   P1P1D        codim    138   tau^2 = -160
+   P1P2D        codim    217   tau^2 = -240
+   P2P2D        codim    340   tau^2 = -360
+   DD           codim    488   tau^2 = -500

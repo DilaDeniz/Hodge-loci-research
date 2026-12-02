@@ -1,0 +1,18 @@
+== D_5 (det 5x5, surface): N=4 d=5 ranks (5,5) sigma=6  delta^2=f*I: True
+  even t=  0: dim E=    50  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   200  H^ev=    4  image of S_t=    4
+  even t=  2: dim E=   500  H^ev=   10  image of S_t=   10
+  even t=  3: dim E=  1000  H^ev=   20  image of S_t=   20
+  even t=  4: dim E=  1750  H^ev=   10  image of S_t=   10
+  even t=  5: dim E=  2800  H^ev=    4  image of S_t=    4
+  even t=  6: dim E=  4200  H^ev=    1  image of S_t=    1
+  even t=  7: dim E=  6000  H^ev=    0  image of S_t=    0
+  odd  t= -4: dim E=    25  H^odd=    0
+  odd  t= -3: dim E=   100  H^odd=    0
+  odd  t= -2: dim E=   250  H^odd=    0
+  odd  t= -1: dim E=   525  H^odd=    0
+  odd  t=  0: dim E=   975  H^odd=    0
+  odd  t=  1: dim E=  1650  H^odd=    0
+  odd  t=  2: dim E=  2600  H^odd=    0
+  odd  t=  3: dim E=  3875  H^odd=    0
+Killed

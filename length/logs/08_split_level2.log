@@ -1,0 +1,6 @@
+d=3 m=3 level=2 factors=[1, 1, 1]: primitive span=1  codim T(V)=7  h_tau(d) general=5  -> EXCESS 2
+d=3 m=4 level=2 factors=[1, 1, 1]: primitive span=1  codim T(V)=16  h_tau(d) general=14  -> EXCESS 2
+d=4 m=2 level=2 factors=[1, 1, 1, 1]: primitive span=2  codim T(V)=14  h_tau(d) general=10  -> EXCESS 4
+d=4 m=2 level=2 factors=[1, 2, 1]: primitive span=1  codim T(V)=11  h_tau(d) general=9  -> EXCESS 2
+d=5 m=2 level=2 factors=[1, 1, 1, 1, 1]: primitive span=3  codim T(V)=32  h_tau(d) general=28  -> EXCESS 4
+d=5 m=2 level=2 factors=[1, 2, 2]: primitive span=1  codim T(V)=26  h_tau(d) general=24  -> EXCESS 2

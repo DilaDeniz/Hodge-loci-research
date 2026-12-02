@@ -1,0 +1,22 @@
+seed 31 lam 2: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -337114, 'x5x5': 0, 'x0x2': 79100, 'x0x3': -456405, 'x1x2': 338522, 'x1x3': 269162}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -337114, 'x5x5': 0, 'x0x2': 310585, 'x0x3': 122641, 'x1x2': -419887, 'x1x3': -355541}
+seed 32 lam 2: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -295091, 'x5x5': 0, 'x0x2': 370696, 'x0x3': 174650, 'x1x2': -103142, 'x1x3': 358258}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -295091, 'x5x5': 0, 'x0x2': -212756, 'x0x3': 413725, 'x1x2': -491248, 'x1x3': 72605}
+seed 32 lam 3: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -119226, 'x5x5': 0, 'x0x2': -113045, 'x0x3': 212530, 'x1x2': -168392, 'x1x3': -137578}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': -119226, 'x5x5': 0, 'x0x2': -10839, 'x0x3': 111319, 'x1x2': -285447, 'x1x3': 145911}
+seed 33 lam -500001: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 445707, 'x5x5': 0, 'x0x2': 255703, 'x0x3': 192472, 'x1x2': -419883, 'x1x3': -162136}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 445707, 'x5x5': 0, 'x0x2': -45862, 'x0x3': 61954, 'x1x2': 80972, 'x1x3': 343435}
+seed 33 lam -2: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 464027, 'x5x5': 0, 'x0x2': -232929, 'x0x3': -353297, 'x1x2': -157130, 'x1x3': -475735}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 464027, 'x5x5': 0, 'x0x2': -446520, 'x0x3': 413148, 'x1x2': 34264, 'x1x3': -61944}
+seed 34 lam 5: rank of u -> adj(o3) = 4; o3 after choosing u is zero: True
+   o4 = {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 67247, 'x5x5': 0, 'x0x2': -474857, 'x0x3': -100121, 'x1x2': 108720, 'x1x3': 351372}
+   o4 with other A2, A3: {'x5x0': 0, 'x5x1': 0, 'x5x2': 0, 'x5x3': 0, 'x5x4': 67247, 'x5x5': 0, 'x0x2': -191629, 'x0x3': -374666, 'x1x2': 16736, 'x1x3': -323491}
+
+real	4m49.129s
+user	4m44.838s
+sys	0m0.157s

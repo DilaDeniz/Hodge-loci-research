@@ -1,0 +1,11 @@
+m = 0, seed 11: codim T NL(Π1) = 4, codim T V_Z = rank[T1;T2] = 8
+   λ = 1: codim T NL(Π1 + λΠ2) = 7
+   λ = -1: codim T NL(Π1 + λΠ2) = 7
+   λ = 2: codim T NL(Π1 + λΠ2) = 7
+   λ = 3: codim T NL(Π1 + λΠ2) = 7
+   λ = -2: codim T NL(Π1 + λΠ2) = 7
+   λ = 5: codim T NL(Π1 + λΠ2) = 7
+
+real	0m0.781s
+user	0m0.750s
+sys	0m0.020s

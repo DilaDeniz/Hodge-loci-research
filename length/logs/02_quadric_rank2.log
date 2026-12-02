@@ -1,0 +1,2 @@
+d=4 m=3 seed=5: h_d(general a[P1]+b[P2])=32 [pred c_quad+C(m+1,2)=32]  h_d(Q)=26 [c_quad=26]  rank span(phi1,phi2,phiQ)=2 [pred 2]
+d=5 m=3 seed=8: h_d(general a[P1]+b[P2])=68 [pred c_quad+C(m+1,2)=68]  h_d(Q)=62 [c_quad=62]  rank span(phi1,phi2,phiQ)=2 [pred 2]

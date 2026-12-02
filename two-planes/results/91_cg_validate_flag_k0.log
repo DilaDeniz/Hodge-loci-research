@@ -1,0 +1,5 @@
+k = 0: cubics ⊃ W ∪ P: 36-dim;  R(W,P) = 1/16   expected 1/16   (76s)
+
+real	1m27.544s
+user	1m25.659s
+sys	0m1.602s

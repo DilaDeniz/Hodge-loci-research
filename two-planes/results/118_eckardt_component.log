@@ -1,0 +1,8 @@
+[p=16777213 seed=1 lam=2] sixfold F0 on D: rank dPhi6 = 7; tangent direction of H6: third-order term = 0  (0s)
+   eightfold X1 (Eckardt point e7, base F0): rank dPhi = 19; A1 in ker dPhi: True; order 2 solvable: True; third-order obstruction along A1: 0/28 nonzero  (10s)
+   first-order rank increase rho = 0  (expected 0 on D8)  (10s)
+RESULT lam=2: the Eckardt arc satisfies the equations of NL(delta) to third order: True
+
+real	0m10.015s
+user	0m7.638s
+sys	0m2.187s

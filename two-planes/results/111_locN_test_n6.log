@@ -1,0 +1,14 @@
+[n=6 p=16777213 seed=1] rank dPhi (lam=2) = 7,  coker monomials = 1   (0s)
+(T1) level 1: Griffiths identities, 16 random tests (11 with nonzero value): True   (0s)
+(T1) level 2: Griffiths identities, 16 random tests (15 with nonzero value): True   (0s)
+(T1) level 3: Griffiths identities, 16 random tests (15 with nonzero value): True   (2s)
+(T1) level 4: Griffiths identities, 16 random tests (16 with nonzero value): True   (11s)
+(T2) general point, lam=2: order 2 solvable: False;  obstruction: 1/1 nonzero   (11s)
+(T3) general point, lam=1: order 2 obstruction: 0/1 nonzero; solvable: True   (11s)
+(T3) general point, lam=1: order 3 obstruction: 0/1 nonzero; solvable: True   (11s)
+(T3) general point, lam=1: order 4 obstruction: 0/1 nonzero; solvable: True   (11s)
+(T3) general point, lam=1: order 5 obstruction: 0/1 nonzero; solvable: True   (12s)
+
+real	0m12.332s
+user	0m10.517s
+sys	0m1.770s

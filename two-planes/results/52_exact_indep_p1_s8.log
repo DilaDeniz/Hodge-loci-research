@@ -1,0 +1,8 @@
+seed 8 [generic] Π1: ψ system (456 unknowns, 6336 eqs): consistent=True, unique=True
+seed 8 [generic] Π2: ψ system (456 unknowns, 6336 eqs): consistent=True, unique=True
+   κ mod p = 536870911,  -det(M)/4 mod p = 536870911  (det M = 3)  ->  EQUAL
+   λ=1 identity (c-2b1)+κ ≡ 0: True;  ψ2(x7E1²) ≡ 0: True;  ψ1(x7E2²) ≡ 0: True
+
+real	0m3.898s
+user	0m3.915s
+sys	0m0.072s

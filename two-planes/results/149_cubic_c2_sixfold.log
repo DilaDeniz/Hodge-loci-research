@@ -1,0 +1,16 @@
+d=3 k=3 c=2 seed=1: codim TV_Z = 8, rank dPhi = 6 (lambda=1,-1,2,5: [6, 6, 6, 6]), dim ker/TV_Z = 2, dim coker = 2
+   psi tensors computed (0s)
+   P0:  {(0, 0): '39649*lam**2 + 39649*lam', (0, 1): '566*lam**2 + 566*lam', (1, 1): '65864*lam**2 + 65864*lam'}
+   P1:  {(0, 0): '-362697*lam**2 - 362697*lam', (0, 1): '-475393*lam**2 - 475393*lam', (1, 1): '325306*lam**2 + 325306*lam'}
+   Res(Q_P0, Q_P1)(lambda) = -425173*lam**8 + 299314*lam**7 + 448971*lam**6 + 299314*lam**5 - 425173*lam**4
+   Res / (lambda^4 (lambda+1)^4) = -425173  remainder 0
+d=3 k=3 c=2 seed=5: codim TV_Z = 8, rank dPhi = 6 (lambda=1,-1,2,5: [6, 6, 6, 6]), dim ker/TV_Z = 2, dim coker = 2
+   psi tensors computed (0s)
+   P0:  {(0, 0): '-308061*lam**2 - 308061*lam', (0, 1): '-187277*lam**2 - 187277*lam', (1, 1): '275310*lam**2 + 275310*lam'}
+   P1:  {(0, 0): '211320*lam**2 + 211320*lam', (0, 1): '-303616*lam**2 - 303616*lam', (1, 1): '-33491*lam**2 - 33491*lam'}
+   Res(Q_P0, Q_P1)(lambda) = 319319*lam**8 + 277273*lam**7 - 84092*lam**6 + 277273*lam**5 + 319319*lam**4
+   Res / (lambda^4 (lambda+1)^4) = 319319  remainder 0
+
+real	0m1.458s
+user	0m1.325s
+sys	0m0.090s

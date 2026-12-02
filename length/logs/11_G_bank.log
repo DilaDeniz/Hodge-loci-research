@@ -1,0 +1,12 @@
+{'d': 4, 'm': 3, 'sigma': 8, 'dims_I': {1: 0, 2: 16, 3: 88, 4: 292}, 'K': {1: 0}, 'hf_quot': [14, 0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^-1'}
+{'d': 4, 'm': 3, 'sigma': 8, 'dims_I': {1: 1, 2: 17, 3: 88, 4: 292}, 'K': {1: 1}, 'hf_quot': [7, 0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^0'}
+{'d': 4, 'm': 3, 'sigma': 8, 'dims_I': {1: 2, 2: 19, 3: 90, 4: 293}, 'K': {1: 2}, 'hf_quot': [11, 0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^1'}
+{'d': 4, 'm': 3, 'sigma': 8, 'dims_I': {1: 3, 2: 22, 3: 95, 4: 298}, 'K': {1: 3}, 'hf_quot': [12, 0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^2'}
+{'d': 4, 'm': 3, 'sigma': 8, 'dims_I': {1: 0, 2: 6, 3: 72, 4: 273}, 'K': {1: 0}, 'hf_quot': [14, 0, 0, 0, 0, 0], 'G': True, 'case': 'three pairwise disjoint planes'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 0, 2: 48, 3: 324}, 'K': {1: 0}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^-1'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 1, 2: 48, 3: 324}, 'K': {1: 1}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^0'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 2, 2: 49, 3: 324}, 'K': {1: 2}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^1'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 3, 2: 51, 3: 325}, 'K': {1: 3}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^2'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 4, 2: 54, 3: 328}, 'K': {1: 4}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^3'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 5, 2: 58, 3: 334}, 'K': {1: 5}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'two planes meeting in P^4'}
+{'d': 3, 'm': 5, 'sigma': 6, 'dims_I': {1: 0, 2: 33, 3: 304}, 'K': {1: 0}, 'hf_quot': [0, 0, 0, 0, 0], 'G': True, 'case': 'three pairwise disjoint planes'}

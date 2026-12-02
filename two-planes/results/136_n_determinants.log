@@ -1,0 +1,11 @@
+a = 1, b = 0: 4 variables (cubic 2-fold);  Hilbert function of S/I in degrees 1,2,3: [4, 1, 0];  J_2 in I_2: True;  codim of the family = 0
+a = 2, b = 0: 8 variables (cubic 6-fold);  Hilbert function of S/I in degrees 1,2,3: [8, 18, 8];  J_2 in I_2: True;  codim of the family = 8
+a = 3, b = 0: 12 variables (cubic 10-fold);  Hilbert function of S/I in degrees 1,2,3: [12, 51, 88];  J_2 in I_2: True;  codim of the family = 88
+a = 4, b = 0: 16 variables (cubic 14-fold);  Hilbert function of S/I in degrees 1,2,3: [16, 100, 304];  J_2 in I_2: True;  codim of the family = 304
+n | variables | codim (4/3)n(n-1)(8n-13) | [t^3](1+4t+t^2)^n | typical C(4n,2n-3) | tau^2 = -2*6^(n-1) | via 2^n linear spaces | deg Z | Z^2
+1 4 0 0 0 -2 -2 3 1
+2 8 8 8 8 -12 -12 9 15
+3 12 88 88 220 -72 -72 27 171
+4 16 304 304 4368 -432 -432 81 1755
+5 20 720 720 77520 -2592 -2592 243 17091
+6 24 1400 1400 1307504 -15552 -15552 729 161595

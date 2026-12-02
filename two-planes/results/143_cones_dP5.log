@@ -1,0 +1,7 @@
+sections 6
+== dP5: HF [1, 6, 16, 31, 51], generators degrees [2, 2, 2, 2, 2]
+   Hom_-1 = 10, rank A_1 = 10 of 16;  Hom_0 = 35, rank A_0 = 30 of 31  ->  codim W_C = 1 + 6 = 7
+
+real	0m2.634s
+user	0m2.559s
+sys	0m0.020s

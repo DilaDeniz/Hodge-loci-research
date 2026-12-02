@@ -1,0 +1,4 @@
+setup 0s; sample size 15500
+(a) sample of I_6: rank 12375 of 12376; annihilator of dimension 1   (203s)
+(b) phi kills all of I_6: True;  all of J_6: True;  all of I_Z(6): True   (207s)
+(c) sample of (I_Z + J)_6: rank 12375 of 12376  -> codim (I_Z + J)_6 = 1   (406s)

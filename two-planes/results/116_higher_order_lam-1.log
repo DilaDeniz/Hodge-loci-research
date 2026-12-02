@@ -1,0 +1,14 @@
+[n=8 p=16777213 seed=2 lam=-1 mode=D] rank dPhi = 19;  coker monomials: 28
+   order 2: obstruction vanishes.  order 3: O3(E) has 13/28 nonzero components  (15s)
+   order 3: dim W = 7 (from 9 tangent directions);  dim (W + O3(E)) = 7  (17s)
+   -> the third-order obstruction vanishes at this point
+   order 3 solved with A1 = E + t*.  order 4: O4 has 13/28 nonzero components  (216s)
+   order 4, A2 moved along V_Z (1): dim span = 1, dim (span + W) = 7, dim (span + W + O4) = 7  (220s)
+   order 4, A2 moved along V_Z (2): dim span = 2, dim (span + W) = 7, dim (span + W + O4) = 7  (224s)
+   order 4, A2 moved along V_Z (3): dim span = 3, dim (span + W) = 7, dim (span + W + O4) = 7  (228s)
+   order 4, A2 moved along V_Z (4): dim span = 4, dim (span + W) = 7, dim (span + W + O4) = 7  (232s)
+   order 4, A2 moved along V_Z (5): dim span = 5, dim (span + W) = 7, dim (span + W + O4) = 7  (236s)
+   order 4, A2 moved along V_Z (6): dim span = 6, dim (span + W) = 7, dim (span + W + O4) = 7  (240s)
+   order 4, A2 moved along V_Z (7): dim span = 7, dim (span + W) = 7, dim (span + W + O4) = 7  (244s)
+   order 4, A2 moved along V_Z (8): dim span = 7, dim (span + W) = 7, dim (span + W + O4) = 7  (249s)
+RESULT n=8 lam=-1: dim W = 7; variations of O4 lie in W: True; O4 in W: True   -> the fourth-order obstruction vanishes at this point

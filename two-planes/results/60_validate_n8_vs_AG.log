@@ -1,0 +1,13 @@
+eps=0.0    order≤0: ratio +0.028406-0.174480i   rel. mismatch 1.79e-15
+eps=0.002  order≤0: ratio +0.027112-0.174626i   rel. mismatch 1.11e-02
+eps=0.002  order≤1: ratio +0.028781-0.173517i   rel. mismatch 2.06e-04
+eps=0.002  order≤2: ratio +0.028789-0.173538i   rel. mismatch 5.25e-06
+eps=0.002  order≤3: ratio +0.028789-0.173539i   rel. mismatch 1.59e-07
+eps=0.005  order≤0: ratio +0.041054-0.171567i   rel. mismatch 2.78e-02
+eps=0.005  order≤1: ratio +0.044906-0.168435i   rel. mismatch 1.28e-03
+eps=0.005  order≤2: ratio +0.044972-0.168557i   rel. mismatch 8.25e-05
+eps=0.005  order≤3: ratio +0.044969-0.168565i   rel. mismatch 6.28e-06
+
+real	0m38.483s
+user	1m5.507s
+sys	0m1.273s

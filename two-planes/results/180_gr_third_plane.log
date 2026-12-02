@@ -1,0 +1,7 @@
+Gr(2,5)∩(1, 3): planes [('s', 0, [1, 2, 3]), ('s', 0, [1, 2, 4]), ('s', 0, [1, 3, 4])]; dim Lambda_(1,0) = [6, 6, 6], critical pieces [1, 1, 1]
+  rank of (phi1, phi2, phi3) on 310 sample elements of S_(k,b): 2
+  relation c = [226864, 1000002, 1]: phi3 ~ phi1 + mu phi2 with mu = -336295
+  two-plane pencil: generic rank 8, exceptional [-336295] with ranks [6]
+Gr(2,6)∩(1, 1, 1, 3): planes [('s', 0, [1, 2, 3]), ('s', 0, [1, 2, 4]), ('s', 0, [1, 3, 4])]; dim Lambda_(1,0) = [8, 8, 8], critical pieces [1, 1, 1]
+  rank of (phi1, phi2, phi3) on 1230 sample elements of S_(k,b): 3
+  two-plane pencil: generic rank 13, exceptional [-36098] with ranks [10]

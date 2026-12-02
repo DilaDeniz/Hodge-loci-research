@@ -1,0 +1,15 @@
+a = x8: 20 equations, 20 library terms
+   EXACT FIT (2 terms, residual 1.8e-10): -0.010417·(C,qb)2*<JJ>  +  -0.004167·((C,J)1,(J,qb)1)2
+a = x9: 20 equations, 20 library terms
+   EXACT FIT (2 terms, residual 1.8e-10): +0.010417·(C,qb)2*<JJ>  +  +0.004167·((C,J)1,(J,qb)1)2
+x_i x_{3+j} block:  κ / [-(disc J/40)·F(adj)_{ji}]  = [1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.
+ 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1. 1.]
+x8·ℓ components: α(88,89,99) = [ 0.091687 -0.024121 -0.026926],  fit residual 8.05e-01,  rank 3, #eqs 8
+x9·ℓ components: α(88,89,99) = [ 0.025465 -0.036283 -0.018751],  fit residual 8.38e-01,  rank 3, #eqs 8
+seed 4: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+seed 5: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+seed 6: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+seed 7: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+seed 8: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+seed 9: 13 nonzero comps observed: 13,  max rel. error of closed formula over all 13 components = 0.0e+00
+TOTAL: 78 component predictions, worst relative error 0.0e+00

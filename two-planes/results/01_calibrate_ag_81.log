@@ -1,0 +1,9 @@
+(0, 0, 0, 0) period/residue ratio: mean (81-0j)  spread 8.530371662574483e-14
+(1, 1, 1, 0) period/residue ratio: mean (81-0j)  spread 4.4541177061610537e-14
+(2, 0, 1, 0) period/residue ratio: mean (81-0j)  spread 3.0776244642119376e-14
+(0, 2, 2, 1) period/residue ratio: mean (81-0j)  spread 5.931064048013886e-14
+(1, 0, 0, 2) period/residue ratio: mean (81-0j)  spread 4.288432589633531e-14
+
+real	0m0.834s
+user	0m1.567s
+sys	0m0.032s

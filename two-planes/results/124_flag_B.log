@@ -1,0 +1,12 @@
+[seed 1] dim C[W]_d, d=1..4: [8, 27, 64, 125];  codim (I_W+J)_3 = 9  (flag locus: 9)
+   rank(R_3 x R_1) = 8  (codim T NL = 8)
+   pairing on C[W]_2 (dim 27): rank B = 18;  dim J_2|W = 8;  kernel modulo J_2|W: 1
+   so on S_2 (dim 36): rank B = 18, kernel = I_W(2) (9) + J_2 (8) + 1 more
+[seed 2] dim C[W]_d, d=1..4: [8, 27, 64, 125];  codim (I_W+J)_3 = 9  (flag locus: 9)
+   rank(R_3 x R_1) = 8  (codim T NL = 8)
+   pairing on C[W]_2 (dim 27): rank B = 18;  dim J_2|W = 8;  kernel modulo J_2|W: 1
+   so on S_2 (dim 36): rank B = 18, kernel = I_W(2) (9) + J_2 (8) + 1 more
+
+real	0m0.225s
+user	0m0.148s
+sys	0m0.044s

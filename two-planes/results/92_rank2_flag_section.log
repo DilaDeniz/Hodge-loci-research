@@ -1,0 +1,6 @@
+seed 1: cubics ⊃ W_s ∪ Π1 ∪ P: 26-dim; R(W,Π1) = 1/16, R(Π1,P) = 1/256 (exp 1/256), R(P,W) = 1/16 (exp 1/16)
+   triangle T = -1/256  ->  W_s·Π1 = 4   (76s)
+
+real	1m27.956s
+user	1m26.100s
+sys	0m1.568s

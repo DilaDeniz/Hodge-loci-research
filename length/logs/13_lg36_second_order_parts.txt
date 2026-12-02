@@ -1,0 +1,9 @@
+tau of random degree-7 poly: 8402
+trial 1: part1 -15362  part2 15362  sum 0
+   swapped: part1 -10487  part2 10487
+trial 2: part1 -3647  part2 3647  sum 0
+   swapped: part1 -12184  part2 12184
+trial 3: part1 10741  part2 -10741  sum 0
+   swapped: part1 6076  part2 -6076
+trial 4: part1 10540  part2 -10540  sum 0
+   swapped: part1 -15136  part2 15136

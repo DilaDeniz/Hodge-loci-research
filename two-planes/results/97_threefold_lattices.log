@@ -1,0 +1,17 @@
+Z                                    d   Z^2       D  chi(N_Z/X)  lambda
+V3 cubic 3fold                       3     3       0          15  -
+V4                                   4     0       8           6  (-1, 0)
+V5                                   5    -1      14          -2  (-1, -1)
+V6=W flag                            6     0      18          -9  (-1, 1)
+V6=P1^3                              6    -2      21         -10  -
+V7=Bl_pt P3                          7     3      20         -15  -
+V8=v2(P3)                            8     8      20         -20  -
+P1 x (deg 1 surface) ⊂ P1xP3         3    -5      12          -4  -
+P1 x (deg 2 surface) ⊂ P1xP3         6    -2      21         -10  -
+P1 x (deg 3 surface) ⊂ P1xP3         9     9      27         -12  -
+P1 x (deg 4 surface) ⊂ P1xP3        12    28      30          -4  -
+D_pt values: [8, 14, 18, 36, 44, 74, 86, 92, 116, 128]
+
+real	0m0.509s
+user	0m0.418s
+sys	0m0.070s

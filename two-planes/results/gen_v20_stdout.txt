@@ -1,0 +1,11 @@
+[01:47:48] 125_dd6: bash -c python3 dd6.py 1; python3 dd6.py 2
+[01:50:47] 126_dd6_flag: bash -c python3 dd6_flag.py 1; python3 dd6_flag.py 2
+[01:53:44] 127_dd8: bash -c python3 dd8.py 1; python3 dd8.py 3
+[01:54:18] 128_dd8_segre: bash -c python3 dd8.py 2 segre; python3 dd8.py 4 segre
+[01:54:33] 129_blocks_sixfolds: bash -c for b in LLLL LLD LP DD; do python3 blocks_all.py $b 1; done
+[01:54:36] 130_blocks_eightfolds: bash -c for b in LLLLL LLLD LLP LDD C DP; do python3 blocks_all.py $b 1; done
+[01:56:07] 131_blocks_tenfolds: bash -c python3 blocks_dims.py 2 2 1; python3 blocks_dims.py 3 0 1
+[01:56:08] 132_polar_cubics: python3 blocks_dims.py polar 1
+[01:56:08] 133_chern: bash -c python3 chern_T.py; python3 chern_blocks.py; python3 chern_det.py; python3 chern_pf.py
+[01:56:11] 134_polar_check: python3 polar_check.py 1
+finished

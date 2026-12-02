@@ -1,0 +1,28 @@
+check phi(m+1)=c_lin: True
+level>=4 cases where Theorem B or sigma-1>=d fails: []
+
+Region (d, minimal m with Thm B + sigma-1>=d, and holds for all larger m up to 60):
+d= 3: holds for m>=3 (contiguous=True);  level>=4 from m=5;  Duque-Villaflor d>=2+6/n from m=3
+d= 4: holds for m>=2 (contiguous=True);  level>=4 from m=3;  Duque-Villaflor d>=2+6/n from m=2
+d= 5: holds for m>=2 (contiguous=True);  level>=4 from m=3;  Duque-Villaflor d>=2+6/n from m=1
+d= 6: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d= 7: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d= 8: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d= 9: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=10: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=11: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=12: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=13: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=14: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+d=15: holds for m>=1 (contiguous=True);  level>=4 from m=2;  Duque-Villaflor d>=2+6/n from m=1
+
+Sample gaps (min_k0 phi - c_lin):
+  d=3 m=5: c_lin=20, gap=9, phi list=[54, 55, 52, 46, 38, 29, 20]
+  d=3 m=6: c_lin=35, gap=14, phi list=[98, 99, 95, 87, 76, 63, 49, 35]
+  d=4 m=3: c_lin=19, gap=12, phi list=[48, 49, 42, 31, 19]
+  d=5 m=3: c_lin=40, gap=27, phi list=[108, 109, 92, 67, 40]
+  d=6 m=2: c_lin=19, gap=15, phi list=[45, 46, 34, 19]
+  d=7 m=2: c_lin=27, gap=22, phi list=[66, 67, 49, 27]
+  d=4 m=2: c_lin=6, gap=4, phi list=[12, 13, 10, 6]
+  d=3 m=3: c_lin=4, gap=2, phi list=[8, 9, 8, 6, 4]
+  d=3 m=4: c_lin=10, gap=5, phi list=[25, 26, 24, 20, 15, 10]

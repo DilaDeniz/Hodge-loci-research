@@ -1,0 +1,12 @@
+check 3-plane: series coefficient -5  formula -5
+threefold              d  Z^2   D   (r,ř) with D = 8r²−2rř+8ř²
+3-plane                1    -5  8  (-1, 0)
+V3 cubic 3fold         3     3  0  None
+V4 = Q∩Q' ⊂ P^5        4     0  8  (-1, 0)
+V5 = G(2,5)∩P^6        5    -1  14  (-1, -1)
+P1xP1xP1 ⊂ P^7         6    -2  21  None
+W = F(1,2;3) ⊂ P^7     6     0  18  (-1, 1)
+
+real	0m0.284s
+user	0m0.239s
+sys	0m0.044s

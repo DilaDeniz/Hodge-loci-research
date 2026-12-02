@@ -1,0 +1,10 @@
+prediction d=7 m=2 a=[1, 1, 1, 1, 1, 1, 1]: codim = h_A(d) = 90, excess 0
+d=7 m=2 level=4 factors=[1, 1, 1, 1, 1, 1, 1]: primitive span=5  codim T(V)=90  h_tau(d) general=90  -> R holds (NL = V, reduced)
+prediction d=7 m=2 a=[1, 1, 2, 3]: codim = h_A(d) = 77, excess 0
+d=7 m=2 level=4 factors=[1, 1, 2, 3]: primitive span=2  codim T(V)=77  h_tau(d) general=77  -> R holds (NL = V, reduced)
+prediction d=6 m=2 a=[1, 1, 1, 1, 2]: codim = h_A(d) = 54, excess 0
+d=6 m=2 level=4 factors=[1, 1, 1, 1, 2]: primitive span=3  codim T(V)=54  h_tau(d) general=54  -> R holds (NL = V, reduced)
+prediction d=4 m=4 a=[1, 1, 1, 1]: codim = h_A(d) = 81, excess 0
+d=4 m=4 level=4 factors=[1, 1, 1, 1]: primitive span=2  codim T(V)=81  h_tau(d) general=81  -> R holds (NL = V, reduced)
+prediction d=8 m=2 a=[1, 1, 2, 4]: codim = h_A(d) = 107, excess 0
+d=8 m=2 level=4 factors=[1, 1, 2, 4]: primitive span=2  codim T(V)=107  h_tau(d) general=107  -> R holds (NL = V, reduced)

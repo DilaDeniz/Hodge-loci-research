@@ -1,0 +1,6 @@
+== enriques: HF [1, 6, 21, 46, 81], generators degrees [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   Hom_-1 = 10, rank A_1 = 10 of 21;  Hom_0 = 45, rank A_0 = 45 of 46  ->  codim W_C = 1 + 11 = 12
+
+real	1m19.764s
+user	1m17.596s
+sys	0m1.325s

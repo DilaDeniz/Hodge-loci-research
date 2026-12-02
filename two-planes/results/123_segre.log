@@ -1,0 +1,30 @@
+[seed 1] dim (S_3/(I_S+J)_3) = 27   -> codim T L_S = 27
+   dim S_5/(I_S+J)_5 = 1
+   rank of S_3 x S_2 -> C  =  codim T NL([S]) = 26   (h^(5,3) = 45)
+   dim (C[S]/J)_(1,1) = 9
+   dim (C[S]/J)_(2,2) = 26
+   dim (C[S]/J)_(3,3) = 27
+   dim (C[S]/J)_(4,4) = 9
+   dim (C[S]/J)_(5,5) = 1
+[seed 2] dim (S_3/(I_S+J)_3) = 27   -> codim T L_S = 27
+   dim S_5/(I_S+J)_5 = 1
+   rank of S_3 x S_2 -> C  =  codim T NL([S]) = 26   (h^(5,3) = 45)
+   dim (C[S]/J)_(1,1) = 9
+   dim (C[S]/J)_(2,2) = 26
+   dim (C[S]/J)_(3,3) = 27
+   dim (C[S]/J)_(4,4) = 9
+   dim (C[S]/J)_(5,5) = 1
+[seed 1] dim ker dPhi_S on S = 74 (= 73 + 1);  codim T L_S = 27, codim T NL = 26
+   II_S on the 9 minors  : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   II_S on x_9 x_j, j<9  : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   independent of the choice of the division (random syzygies added): True
+   II_S nonzero components: 0/18  (x_9^2 omitted: x_9 E^2 restricted to S vanishes)
+[seed 2] dim ker dPhi_S on S = 74 (= 73 + 1);  codim T L_S = 27, codim T NL = 26
+   II_S on the 9 minors  : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   II_S on x_9 x_j, j<9  : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   independent of the choice of the division (random syzygies added): True
+   II_S nonzero components: 0/18  (x_9^2 omitted: x_9 E^2 restricted to S vanishes)
+
+real	4m43.673s
+user	4m34.037s
+sys	0m6.903s

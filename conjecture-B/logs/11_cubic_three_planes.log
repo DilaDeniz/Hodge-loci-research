@@ -1,0 +1,16 @@
+(A) m=2: codim of three-planes family (tangent) = 2   parameter count = 2   c_lin = 1  Lambda(m+2) = 1
+(A) m=3: codim of three-planes family (tangent) = 7   parameter count = 7   c_lin = 4  Lambda(m+2) = 5
+(A) m=4: codim of three-planes family (tangent) = 16   parameter count = 16   c_lin = 10  Lambda(m+2) = 13
+(A) m=5: codim of three-planes family (tangent) = 30   parameter count = 30   c_lin = 20  Lambda(m+2) = 26
+(B) m=3: rank of span(w1,w2,w3) in R_sigma = 2 (expect 2)
+    relation: w1 + w2 + w3 = 0 in R
+    h of [P1]: h(1),h(2),h(3) = {1: 4, 2: 6, 3: 4}
+    h of [P2]: h(1),h(2),h(3) = {1: 4, 2: 6, 3: 4}
+    h of [P3]: h(1),h(2),h(3) = {1: 4, 2: 6, 3: 4}
+    tau = a w1 + b w2 (random a,b): h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}
+    tau = a w1 + b w2 (random a,b): h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}
+    tau = a w1 + b w2 (random a,b): h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}
+    tau = w1+w2: h(1),h(2),h(3) = {1: 4, 2: 6, 3: 4}
+    tau = w1-w2: h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}
+    tau = w1+2w2: h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}
+    tau = 2w1+w2: h(1),h(2),h(3) = {1: 5, 2: 9, 3: 5}

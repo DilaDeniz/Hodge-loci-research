@@ -1,0 +1,13 @@
+c = 3 (disjoint planes):
+   trial 0, det N != 0: II = 402527 l + -402527 l^2  (root 1)
+   trial 0, rank N = 2: II = 0
+   trial 1, det N != 0: II = -303289 l + 303289 l^2  (root 1)
+   trial 1, rank N = 2: II = 0
+   trial 2, det N != 0: II = 378855 l + -378855 l^2  (root 1)
+   trial 2, rank N = 2: II = 0
+c = 2 (planes meeting in a point):
+   seed 1: 2 cokernel components; resultant of the two binary quadratic forms = 482871 (nonzero: True)
+   seed 2: 2 cokernel components; resultant of the two binary quadratic forms = 993776 (nonzero: True)
+c = 1 (planes meeting in a line):
+   seed 1: 3 cokernel components; pairwise resultants nonzero: [True, True, True]
+   seed 2: 3 cokernel components; pairwise resultants nonzero: [True, True, True]

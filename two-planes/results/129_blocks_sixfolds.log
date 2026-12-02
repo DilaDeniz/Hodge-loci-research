@@ -1,0 +1,28 @@
+blocks LLLL: 8 variables, cubic 6-fold, m = 3
+  predicted Hilbert series [1, 4, 6, 4, 1]
+  computed Hilbert function in degrees 1..5: [4, 6, 4, 1, 0]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 4
+  cycle Z (degree 1): codim (I_Z + J)_4 = 1;  codim (I_Z + J + I)_4 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (1s)
+blocks LLD: 8 variables, cubic 6-fold, m = 3
+  predicted Hilbert series [1, 6, 10, 6, 1]
+  computed Hilbert function in degrees 1..5: [6, 10, 6, 1, 0]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 6
+  cycle Z (degree 3): codim (I_Z + J)_4 = 1;  codim (I_Z + J + I)_4 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (1s)
+blocks LP: 8 variables, cubic 6-fold, m = 3
+  predicted Hilbert series [1, 7, 12, 7, 1]
+  computed Hilbert function in degrees 1..5: [7, 12, 7, 1, 0]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 7
+  cycle Z (degree 5): codim (I_Z + J)_4 = 1;  codim (I_Z + J + I)_4 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (1s)
+blocks DD: 8 variables, cubic 6-fold, m = 3
+  predicted Hilbert series [1, 8, 18, 8, 1]
+  computed Hilbert function in degrees 1..5: [8, 18, 8, 1, 0]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 8
+  cycle Z (degree 9): codim (I_Z + J)_4 = 1;  codim (I_Z + J + I)_4 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (1s)
+
+real	0m3.303s
+user	0m3.113s
+sys	0m0.172s

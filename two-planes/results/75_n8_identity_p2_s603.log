@@ -1,0 +1,4 @@
+[p=1000000009 seed=603] Π1: ψ unique from 8400 Griffiths equations; system consistent
+[p=1000000009 seed=603] Π2: ψ unique from 8400 Griffiths equations; system consistent
+   E-systems consistent (i.e. φ1(P E1) = φ2(P E2) = <J,P|ℓ> holds): True
+   λ-structure II = λ(λ-1)κ (λ=-1 vs 2): True;  nonzero components 13/28;  mismatches with the closed formula: 0  ->  EQUAL

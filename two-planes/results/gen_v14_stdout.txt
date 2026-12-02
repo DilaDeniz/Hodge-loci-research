@@ -1,0 +1,5 @@
+[16:22:36] 97_threefold_lattices: python3 threefold_D.py
+[16:22:37] 98_ef6_split: python3 ef6_split.py 1
+[16:24:04] 99_ef7_class_s1: python3 ef_class.py EF7 1
+[16:25:30] 99_ef7_class_s2: python3 ef_class.py EF7 2
+[16:26:56] 98_ef6_loci: python3 ef.py EF6 1 5

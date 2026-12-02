@@ -1,0 +1,11 @@
+nodes on Π1: 8 (incl. p) ; on Π2: 8 (incl. p)  -> total distinct = 15
+seed 0: nodes=15  rank on quadrics=13  defect=2  Hessian ranks=[np.int64(6)]  det M (tangent cone at p) = 32
+nodes on Π1: 8 (incl. p) ; on Π2: 8 (incl. p)  -> total distinct = 15
+seed 1: nodes=15  rank on quadrics=13  defect=2  Hessian ranks=[np.int64(6)]  det M (tangent cone at p) = 36
+nodes on Π1: 8 (incl. p) ; on Π2: 8 (incl. p)  -> total distinct = 15
+seed 2: nodes=15  rank on quadrics=13  defect=2  Hessian ranks=[np.int64(6)]  det M (tangent cone at p) = 28
+Π^2 = -5  Gram(h^3,Π1,Π2) = [[3, 1, 1], [1, -5, 1], [1, 1, -5]]  det = 84
+
+real	0m2.180s
+user	0m2.122s
+sys	0m0.028s

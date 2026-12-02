@@ -1,0 +1,4 @@
+d=3 k=3 c=3: codim TV_Z = 8; dim S_sigma/(J + S_(sigma-d) TV_Z) = 2
+d=3 k=3 c=2: codim TV_Z = 8; dim S_sigma/(J + S_(sigma-d) TV_Z) = 2
+d=4 k=2 c=2: codim TV_Z = 12; dim S_sigma/(J + S_(sigma-d) TV_Z) = 2
+d=3 k=4 c=2: codim TV_Z = 19; dim S_sigma/(J + S_(sigma-d) TV_Z) = 2

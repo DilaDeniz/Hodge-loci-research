@@ -1,0 +1,12 @@
+e=5 k=1 c=1 seed=1: excess 1, II = l(l-1) kappa: True; kappa != 0 in 1 components
+e=5 k=1 c=1 seed=2: excess 1, II = l(l-1) kappa: True; kappa != 0 in 1 components
+e=6 k=1 c=1 seed=1: excess 1, II = l(l-1) kappa: True; kappa != 0 in 1 components
+e=6 k=1 c=1 seed=2: excess 1, II = l(l-1) kappa: True; kappa != 0 in 1 components
+e=3 k=2 c=1 seed=1: excess 2, II = l(l-1) Q: True; rank of the coefficient matrix 3; no common nonzero zero: True
+e=3 k=2 c=1 seed=2: excess 2, II = l(l-1) Q: True; rank of the coefficient matrix 3; no common nonzero zero: True
+e=4 k=2 c=1 seed=1: excess 1, II = l(l-1) kappa: True; kappa != 0 in 4 components
+e=4 k=2 c=1 seed=2: excess 1, II = l(l-1) kappa: True; kappa != 0 in 6 components
+e=2 k=3 c=1 seed=1: excess 2, II = l(l-1) Q: True; rank of the coefficient matrix 3; no common nonzero zero: True
+e=2 k=3 c=1 seed=2: excess 2, II = l(l-1) Q: True; rank of the coefficient matrix 3; no common nonzero zero: True
+e=2 k=3 c=2 seed=1: excess 1, II = l(l--1) kappa: True; kappa != 0 in 21 components
+e=2 k=3 c=2 seed=2: excess 1, II = l(l--1) kappa: True; kappa != 0 in 21 components

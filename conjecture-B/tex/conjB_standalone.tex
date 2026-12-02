@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.6cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black}
+\usepackage{xcolor}
+
+\newtheorem{numthm}{Theorem}[section]
+\newtheorem{numprop}[numthm]{Proposition}
+\newtheorem{lemma}[numthm]{Lemma}
+\newtheorem{cor}[numthm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{defn}[numthm]{Definition}
+\newtheorem{rem}[numthm]{Remark}
+\theoremstyle{plain}
+\newtheorem*{conjBone}{Conjecture B$_1$}
+
+\title{Hodge loci of hypersurfaces: the first rungs of Conjecture~B\\[2pt]
+\large linear normal form, fake strata, the ladder and the quadric rung}
+\author{Zeynep Dila Deniz\\ \small Independent researcher}
+\date{November 2026 \quad (section for NOTE v3.7)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For smooth hypersurfaces of degree $d$ and dimension $2m$ in the range $d\ge2+3/m$
+(quintic surfaces excluded), which contains every case of level $\ge4$, we prove the
+linear cycles conjecture for every component of the Hodge locus meeting a dense Zariski open
+set $U_\star$ that contains the Fermat variety, all diagonal hypersurfaces and all sums of
+binary forms in disjoint pairs of variables. Every class of linear type has a normal form
+with an integer invariant $k_0$ (a vertex $\mathbb P^{k_0-1}\subset X$); the fake strata
+$k_0\le m$ have codimension $>c_{\mathrm{lin}}$, and an order-ideal model at
+Eisenbud--Green--Harris points converts the top of the Gorenstein algebra into its degree-one
+part. Consequences: fake linear cycles at split points have singular Hodge loci with no
+component of minimal codimension; EGH for Jacobian ideals implies the linear cycles
+conjecture; a codimension ladder $\Lambda(h(1))$ holds for every Hodge class on $U_\star$;
+and for $d\ge4$ the second rung is the complete intersection algebra of a quadric $m$-fold,
+with its fake strata $k\le m$ of codimension $>c_{\mathrm{quad}}$. For cubics the second rung is
+the family of three $m$-planes in a $\mathbb P^{m+1}$: the floor $\Lambda(m+2)$ is attained at the
+Fermat point and the family has codimension $\Lambda(m+2)+m-1$.
+\end{abstract}
+
+\setcounter{section}{11}
+\input{conjB_section.tex}
+
+\begin{thebibliography}{99}\small
+\bibitem{Abe} A.~Abedelfatah, On the Eisenbud--Green--Harris conjecture,
+ Proc. Amer. Math. Soc. 143 (2015), 105--115.
+\bibitem{CL} G.~F.~Clements, B.~Lindstr\"om, A generalization of a combinatorial
+ theorem of Macaulay, J. Combin. Theory 7 (1969), 230--238.
+\bibitem{DV-fake} J.~Duque Franco, R.~Villaflor Loyola, On fake linear cycles inside
+ Fermat varieties, Algebra Number Theory 17 (2023), 1847--1865.
+\bibitem{DV-join} J.~Duque Franco, R.~Villaflor Loyola, Periods of join algebraic
+ cycles, Ann. Sc. Norm. Super. Pisa Cl. Sci., arXiv:2312.17222.
+\bibitem{Mov-GM} H.~Movasati, Gauss--Manin connection in disguise: Noether--Lefschetz
+ and Hodge loci, Asian J. Math. 21 (2017), no.~3.
+\bibitem{Otw02} A.~Otwinowska, Sur la fonction de Hilbert des alg\`ebres gradu\'ees de
+ dimension 0, J. Reine Angew. Math. 545 (2002), 97--119.
+\bibitem{PS} C.~Peskine, L.~Szpiro, Liaison des vari\'et\'es alg\'ebriques I,
+ Invent. Math. 26 (1974), 271--302.
+\bibitem{Vil-CI} R.~Villaflor Loyola, Periods of complete intersection algebraic cycles,
+ Manuscripta Math. (2021), doi:10.1007/s00229-021-01290-x.
+\bibitem{Vil-small} R.~Villaflor Loyola, Small codimension components of the Hodge locus
+ containing the Fermat variety, arXiv:2001.01019.
+\end{thebibliography}
+\end{document}

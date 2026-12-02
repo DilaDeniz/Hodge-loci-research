@@ -1,0 +1,4 @@
+k=3: bilinear part equals det of the 3x3 matrix: True
+   number of elements of I_sigma not killed by phi_1 + lam phi_2: {'pi1-pi2': 0, 'pi1+pi2': 3, 'pi1+2pi2': 3, 'pi1+5pi2': 3, 'pi1': 3, 'pi2': 3}
+k=4: bilinear part equals det of the 3x3 matrix: True
+   number of elements of I_sigma not killed by phi_1 + lam phi_2: {'pi1-pi2': 0, 'pi1+pi2': 10, 'pi1+2pi2': 10, 'pi1+5pi2': 10, 'pi1': 10, 'pi2': 10}

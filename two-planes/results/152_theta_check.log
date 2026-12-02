@@ -1,0 +1,41 @@
+Pi1 L=1 m=0 (normal): True
+Pi1 L=1 m=1 (normal): True
+Pi1 L=1 m=2 (tangential): True
+Pi1 L=1 m=3 (tangential): True
+Pi1 L=1 m=4 (tangential): True
+Pi1 L=1 m=5 (normal): True
+Pi1 L=2 m=0 (normal): True
+Pi1 L=2 m=1 (normal): True
+Pi1 L=2 m=2 (tangential): True
+Pi1 L=2 m=3 (tangential): True
+Pi1 L=2 m=4 (tangential): True
+Pi1 L=2 m=5 (normal): True
+Pi1 L=3 m=0 (normal): True
+Pi1 L=3 m=1 (normal): True
+Pi1 L=3 m=2 (tangential): True
+Pi1 L=3 m=3 (tangential): True
+Pi1 L=3 m=4 (tangential): True
+Pi1 L=3 m=5 (normal): True
+Pi2 L=1 m=0 (tangential): True
+Pi2 L=1 m=1 (tangential): True
+Pi2 L=1 m=2 (normal): True
+Pi2 L=1 m=3 (normal): True
+Pi2 L=1 m=4 (tangential): True
+Pi2 L=1 m=5 (normal): True
+Pi2 L=2 m=0 (tangential): True
+Pi2 L=2 m=1 (tangential): True
+Pi2 L=2 m=2 (normal): True
+Pi2 L=2 m=3 (normal): True
+Pi2 L=2 m=4 (tangential): True
+Pi2 L=2 m=5 (normal): True
+Pi2 L=3 m=0 (tangential): True
+Pi2 L=3 m=1 (tangential): True
+Pi2 L=3 m=2 (normal): True
+Pi2 L=3 m=3 (normal): True
+Pi2 L=3 m=4 (tangential): True
+Pi2 L=3 m=5 (normal): True
+all identities hold: True
+
+real	0m20.172s
+user	0m19.979s
+sys	0m0.012s

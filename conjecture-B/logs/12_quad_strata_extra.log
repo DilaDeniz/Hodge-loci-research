@@ -1,0 +1,4 @@
+d=8 m=2: c_quad=64  genuine count=64  min fake bound=118 at (k=3,kappa=4)  -> fake strata too small
+     strata with kappa=m+2 (k, bound): [(2, 167), (3, 118), (4, 64)]
+d=9 m=2: c_quad=83  genuine count=83  min fake bound=154 at (k=3,kappa=4)  -> fake strata too small
+     strata with kappa=m+2 (k, bound): [(2, 219), (3, 154), (4, 83)]

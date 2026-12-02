@@ -1,0 +1,12 @@
+d=3 k=3 c=3 seed=1: rank M1=4 M2=4  codim TV_Z=8  rank dPhi_lam=7  dim coker=1 (common 1)  M_p=[[267459, 827036, 453789], [756589, 32075, 399721], [800798, 709727, 436396]]
+   lambda-family mod TV_Z: dim 1;  II(lambda) = [l^3, l^2, l, 1] coefficients per cokernel P:
+      (0, 48442, 951561, 0)
+   invariance under TV_Z at lambda=152747: True  (0s)
+d=3 k=3 c=3 seed=11: rank M1=4 M2=4  codim TV_Z=8  rank dPhi_lam=7  dim coker=1 (common 1)  M_p=[[488269, 536775, 318139], [43914, 165144, 199447], [461930, 524050, 578046]]
+   lambda-family mod TV_Z: dim 1;  II(lambda) = [l^3, l^2, l, 1] coefficients per cokernel P:
+      (0, 419608, 580395, 0)
+   invariance under TV_Z at lambda=979646: True  (0s)
+
+real	0m0.887s
+user	0m0.866s
+sys	0m0.012s

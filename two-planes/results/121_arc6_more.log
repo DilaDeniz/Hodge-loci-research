@@ -1,0 +1,29 @@
+[p=16777213 seed=2 lam=-2] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (53s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (68s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (68s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6, 4: 9}   -> rank >= 27   (dim R_2 = 28)  (68s)
+RESULT lam=-2: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 27
+[p=16777213 seed=2 lam=3] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (54s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (69s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (69s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6, 4: 9}   -> rank >= 27   (dim R_2 = 28)  (69s)
+RESULT lam=3: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 27
+[p=16777213 seed=2 lam=1/2] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (57s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (73s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (73s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6, 4: 9}   -> rank >= 27   (dim R_2 = 28)  (73s)
+RESULT lam=1/2: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 27
+[p=1000003 seed=3 lam=2] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (51s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (65s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (65s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6, 4: 9}   -> rank >= 27   (dim R_2 = 28)  (65s)
+RESULT lam=2: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 27
+[p=1000003 seed=3 lam=-1] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (52s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (66s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (66s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6}   -> rank >= 18   (dim R_2 = 28)  (66s)
+RESULT lam=-1: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 18
+
+real	5m42.235s
+user	5m0.590s
+sys	0m39.473s

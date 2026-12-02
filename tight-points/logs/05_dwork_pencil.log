@@ -1,0 +1,5 @@
+isotypic monomials (character of a): [(0, 0, 2, 3, 3, 4), (3, 3, 5, 0, 0, 1), (4, 4, 0, 1, 1, 2)]
+isotypic monomials (character of 5a): [(4, 4, 2, 1, 1, 0), (0, 0, 4, 3, 3, 2), (3, 3, 1, 0, 0, 5)]
+psi =      0:  h_tau(6) complex class = 90,  class + conjugate = 112,   codim of pencil = 425
+psi =   4403:  h_tau(6) complex class = 114,  class + conjugate = 140,   codim of pencil = 425
+psi =  18652:  h_tau(6) complex class = 114,  class + conjugate = 140,   codim of pencil = 425

@@ -1,0 +1,14 @@
+sigma-plane: P.s11 = 0, P.s2 = 1, c(N_P/X) = 1 + (-1)h + (3)h^2, P^2 = 3; d = 10
+rho-plane: P.s11 = 1, P.s2 = 0, c(N_P/X) = 1 + (-1)h + (4)h^2, P^2 = 4; d = 12
+
+configuration          d(r, rr) = A r^2 + B r rr + C rr^2   disc of <s11,s2,P1,P2>   d(1,1)  d(1,-1)
+sigma-sigma line        10 r^2 +  -20 r rr +  10 rr^2              0                 0      40
+sigma-sigma point       10 r^2 +    4 r rr +  10 rr^2             24                24      16
+sigma-sigma disjoint    10 r^2 +   -4 r rr +  10 rr^2             24                16      24
+rho  -rho   point       12 r^2 +    0 r rr +  12 rr^2             36                24      24
+rho  -rho   disjoint    12 r^2 +   -8 r rr +  12 rr^2             32                16      32
+sigma-rho   line        10 r^2 +  -12 r rr +  12 rr^2             21                10      34
+sigma-rho   point       10 r^2 +   12 r rr +  12 rr^2             21                34      10
+sigma-rho   disjoint    10 r^2 +    4 r rr +  12 rr^2             29                26      18
+
+sigma-sigma meeting in a line: P1 + P2 has the intersection numbers of -1 s11 + 1 s2 and (P1+P2)^2 = 2 = (-1 s11 + 1 s2)^2 = 2: so P1 + P2 = s2 - s11 (the sigma-quadric surface)

@@ -1,0 +1,8 @@
+seed 0: E1,E2 solvable (residuals 6.4e-15,3.4e-15);  max |cond(λE1−E2)| = 3.0e-15;  det(L) − c(E1−E2) ∈ T_both residual = 2.2e-14
+seed 1: E1,E2 solvable (residuals 7.5e-15,8.5e-15);  max |cond(λE1−E2)| = 7.3e-15;  det(L) − c(E1−E2) ∈ T_both residual = 1.9e-13
+seed 2: E1,E2 solvable (residuals 1.7e-14,1.4e-14);  max |cond(λE1−E2)| = 1.8e-15;  det(L) − c(E1−E2) ∈ T_both residual = 1.7e-13
+seed 3: E1,E2 solvable (residuals 2.0e-14,4.2e-14);  max |cond(λE1−E2)| = 1.1e-15;  det(L) − c(E1−E2) ∈ T_both residual = 1.3e-13
+
+real	0m38.251s
+user	0m39.585s
+sys	0m0.029s

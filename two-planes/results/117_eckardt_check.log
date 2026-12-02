@@ -1,0 +1,12 @@
+[p=16777213 seed=1 lam=2 base sixfold: generic point of V_Z]
+(E1) phi8 = 0 on monomials even in x7 and on x7 x9 S_3: True
+(E2) phi8(x7 P)/phi6(P) over the quartic monomials with phi6(P) != 0 (69 of them): values [1]; phi8(x7 P) = 0 whenever phi6(P) = 0: True
+(E3) rank dPhi8 = 19;  rank dPhi6 + rank B = 7 + 12 = 19
+[p=1000003 seed=4 lam=-1 base sixfold: D point of V_Z]
+(E1) phi8 = 0 on monomials even in x7 and on x7 x9 S_3: True
+(E2) phi8(x7 P)/phi6(P) over the quartic monomials with phi6(P) != 0 (69 of them): values [1]; phi8(x7 P) = 0 whenever phi6(P) = 0: True
+(E3) rank dPhi8 = 19;  rank dPhi6 + rank B = 7 + 12 = 19
+
+real	0m0.252s
+user	0m0.243s
+sys	0m0.008s

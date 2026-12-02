@@ -1,0 +1,6 @@
+d = 2: dim I_W(d) = 9, dim C[y0..y6]_d = 28, dim(I ∩ V) = 1  (lower bound 1)  ->  W' is 2-normal: True
+d = 3: dim I_W(d) = 56, dim C[y0..y6]_d = 84, dim(I ∩ V) = 20  (lower bound 20)  ->  W' is 3-normal: True
+
+real	0m11.675s
+user	0m11.609s
+sys	0m0.028s

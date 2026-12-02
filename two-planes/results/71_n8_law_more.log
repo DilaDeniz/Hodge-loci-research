@@ -1,0 +1,368 @@
+[seed 1] MODE generic
+[seed 1]       Π1 refinement 0: relative residual 1.3e-10
+[seed 1]       Π1 refinement 1: relative residual 8.1e-14
+[seed 1]       Π1 refinement 2: relative residual 8.1e-14
+[seed 1]       Π1 refinement 3: relative residual 8.1e-14
+[seed 1] seed 1 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 8.1e-14, smallest eigenvalues [4.12074237e-08 1.06670300e-06 1.29879529e-06]
+[seed 1]       Π2 refinement 0: relative residual 2.4e-11
+[seed 1]       Π2 refinement 1: relative residual 4.2e-14
+[seed 1]       Π2 refinement 2: relative residual 4.2e-14
+[seed 1]       Π2 refinement 3: relative residual 4.2e-14
+[seed 1] seed 1 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 4.2e-14, smallest eigenvalues [2.94478198e-07 5.99758729e-07 1.29689817e-06]
+[seed 1]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 1]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 1.4e-12
+[seed 1]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 8.5e-17
+[seed 1]    λ=   1: max|II_P| / ref = 4.643e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.6e-13
+[seed 1]    λ=  -1: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 1]    λ=   2: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.4e-12
+[seed 1]    λ= 0.5: max|II_P| / ref = 2.500e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.8e-13
+[seed 1]    λ=  -3: max|II_P| / ref = 1.200e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.4e-12
+[seed 1]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 5.9e-14
+[seed 1]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [12, -50, -38, 24]
+[seed 1]    |φ1(P E1) - φ2(P E2)| max: 3.9e-14
+[seed 1]      F( x7^2 ) = -6.429199e-04
+[seed 1]      F( x6·x7 ) = -2.472769e-04
+[seed 1]      F( x6^2 ) = -5.934645e-04
+[seed 1]    q8|ℓ = [3.0, -2.0, -2.0]  q9|ℓ = [2.0, 3.0, -3.0]  J = [26.0, -20.0, 24.0]
+[seed 1]    F on (s^2, su, u^2): [0.92307692 0.38461538 1.        ]   apolar(J): [0.92307692 0.38461538 1.        ]
+[seed 1]    F ∝ apolar(J)?  residual 7.1e-15
+[seed 1]      κ_P  P = x7·x9   +19329.600000
+[seed 1]      κ_P  P = x7·x8   -11321.600000
+[seed 1]      κ_P  P = x6·x9   +15705.600000
+[seed 1]      κ_P  P = x6·x8   -14092.800000
+[seed 1]      κ_P  P = x2·x5   -23160.800000
+[seed 1]      κ_P  P = x2·x4   -21798.400000
+[seed 1]      κ_P  P = x2·x3   +2620.000000
+[seed 1]      κ_P  P = x1·x5   +25466.400000
+[seed 1]      κ_P  P = x1·x4   +27876.800000
+[seed 1]      κ_P  P = x1·x3   +3458.400000
+[seed 1]      κ_P  P = x0·x5   +11004.000000
+[seed 1]      κ_P  P = x0·x4   -628.800000
+[seed 1]      κ_P  P = x0·x3   -4716.000000
+[seed 2] MODE generic
+[seed 2]       Π1 refinement 0: relative residual 1.8e-11
+[seed 2]       Π1 refinement 1: relative residual 1.2e-14
+[seed 2]       Π1 refinement 2: relative residual 1.2e-14
+[seed 2]       Π1 refinement 3: relative residual 1.2e-14
+[seed 2] seed 2 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.2e-14, smallest eigenvalues [1.23072420e-07 7.81144844e-07 4.78533803e-06]
+[seed 2]       Π2 refinement 0: relative residual 6.3e-10
+[seed 2]       Π2 refinement 1: relative residual 1.4e-14
+[seed 2]       Π2 refinement 2: relative residual 1.5e-14
+[seed 2]       Π2 refinement 3: relative residual 1.6e-14
+[seed 2] seed 2 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.2e-14, smallest eigenvalues [8.64160005e-10 7.87330248e-09 3.43112593e-07]
+[seed 2]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 2]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 2.2e-12
+[seed 2]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 2.0e-16
+[seed 2]    λ=   1: max|II_P| / ref = 1.879e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.8e-13
+[seed 2]    λ=  -1: max|II_P| / ref = 9.797e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 2]    λ=   2: max|II_P| / ref = 9.797e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.6e-12
+[seed 2]    λ= 0.5: max|II_P| / ref = 1.225e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.3e-13
+[seed 2]    λ=  -3: max|II_P| / ref = 5.878e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.6e-12
+[seed 2]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.8e-13
+[seed 2]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [1, -13, -9, -35]
+[seed 2]    |φ1(P E1) - φ2(P E2)| max: 2.2e-14
+[seed 2]      F( x7^2 ) = -4.289830e-04
+[seed 2]      F( x6^2 ) = +1.286949e-03
+[seed 2]    q8|ℓ = [-1.0, -1.0, -3.0]  q9|ℓ = [0.0, -4.0, 0.0]  J = [8.0, 0.0, -24.0]
+[seed 2]    F on (s^2, su, u^2): [ 1.00000000e+00 -2.81381387e-14 -3.33333333e-01]   apolar(J): [ 1.          0.         -0.33333333]
+[seed 2]    F ∝ apolar(J)?  residual 3.3e-14
+[seed 2]      κ_P  P = x7·x9   +12.800000
+[seed 2]      κ_P  P = x7·x8   +1792.000000
+[seed 2]      κ_P  P = x6·x9   -268.800000
+[seed 2]      κ_P  P = x6·x8   +460.800000
+[seed 2]      κ_P  P = x2·x5   +1689.600000
+[seed 2]      κ_P  P = x2·x4   +1996.800000
+[seed 2]      κ_P  P = x2·x3   +3072.000000
+[seed 2]      κ_P  P = x1·x5   +768.000000
+[seed 2]      κ_P  P = x1·x4   -614.400000
+[seed 2]      κ_P  P = x1·x3   +1996.800000
+[seed 2]      κ_P  P = x0·x5   +460.800000
+[seed 2]      κ_P  P = x0·x4   +614.400000
+[seed 2]      κ_P  P = x0·x3   +460.800000
+[seed 3] MODE generic
+[seed 3]       Π1 refinement 0: relative residual 2.3e-10
+[seed 3]       Π1 refinement 1: relative residual 3.4e-14
+[seed 3]       Π1 refinement 2: relative residual 3.4e-14
+[seed 3]       Π1 refinement 3: relative residual 2.4e-14
+[seed 3] seed 3 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 2.4e-14, smallest eigenvalues [1.13652490e-08 1.76698333e-06 2.01092231e-06]
+[seed 3]       Π2 refinement 0: relative residual 2.8e-03
+[seed 3]       Π2 refinement 1: relative residual 3.4e-05
+[seed 3]       Π2 refinement 2: relative residual 4.0e-07
+[seed 3]       Π2 refinement 3: relative residual 4.8e-09
+[seed 3] seed 3 Π2: ψ unknowns 2145, rank 2144 (NOT unique) using all 50050 equations, consistency residual 1.0e-10, smallest eigenvalues [2.94264426e-15 1.92129088e-10 8.55669008e-10]
+[seed 3]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 3]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 1.2e-11
+[seed 3]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 8.8e-16
+[seed 3]    λ=   1: max|II_P| / ref = 1.868e-08   nonzero comps = 3/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.9e-09
+[seed 3]    λ=  -1: max|II_P| / ref = 1.947e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 3]    λ=   2: max|II_P| / ref = 1.947e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 8.1e-09
+[seed 3]    λ= 0.5: max|II_P| / ref = 2.434e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 5.7e-10
+[seed 3]    λ=  -3: max|II_P| / ref = 1.168e+02   nonzero comps = 18/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 5.5e-09
+[seed 3]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.4e-10
+[seed 3]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-8, -141, -47, 14]
+[seed 3]    |φ1(P E1) - φ2(P E2)| max: 6.8e-13
+[seed 3]      F( x7^2 ) = +4.911650e-04
+[seed 3]      F( x6·x7 ) = +3.022554e-04
+[seed 3]      F( x6^2 ) = +2.644734e-04
+[seed 3]    q8|ℓ = [1.0, 4.0, -3.0]  q9|ℓ = [-4.0, -3.0, 4.0]  J = [26.0, -32.0, 14.0]
+[seed 3]    F on (s^2, su, u^2): [0.53846154 0.61538462 1.        ]   apolar(J): [0.53846154 0.61538462 1.        ]
+[seed 3]    F ∝ apolar(J)?  residual 4.6e-13
+[seed 3]      κ_P  P = x7·x9   +54621.600028
+[seed 3]      κ_P  P = x7·x8   +95131.200020
+[seed 3]      κ_P  P = x6·x9   +35522.400008
+[seed 3]      κ_P  P = x6·x8   +66537.599977
+[seed 3]      κ_P  P = x2·x5   +6674.399978
+[seed 3]      κ_P  P = x2·x4   +6458.400002
+[seed 3]      κ_P  P = x2·x3   +4514.400013
+[seed 3]      κ_P  P = x1·x5   +4535.999992
+[seed 3]      κ_P  P = x1·x4   +1749.599997
+[seed 3]      κ_P  P = x1·x3   -971.999992
+[seed 3]      κ_P  P = x0·x5   -7451.999999
+[seed 3]      κ_P  P = x0·x4   -2224.800009
+[seed 3]      κ_P  P = x0·x3   -5853.599978
+[seed 4] MODE generic
+[seed 4]       Π1 refinement 0: relative residual 9.1e-10
+[seed 4]       Π1 refinement 1: relative residual 1.5e-13
+[seed 4]       Π1 refinement 2: relative residual 1.4e-13
+[seed 4]       Π1 refinement 3: relative residual 1.3e-13
+[seed 4] seed 4 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.4e-13, smallest eigenvalues [1.19747097e-09 1.47515785e-07 7.15330283e-07]
+[seed 4]       Π2 refinement 0: relative residual 5.9e-10
+[seed 4]       Π2 refinement 1: relative residual 2.7e-14
+[seed 4]       Π2 refinement 2: relative residual 2.6e-14
+[seed 4]       Π2 refinement 3: relative residual 3.3e-14
+[seed 4] seed 4 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 3.0e-14, smallest eigenvalues [5.39999005e-09 1.23618473e-07 2.84009879e-07]
+[seed 4]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 4]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 6.9e-13
+[seed 4]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 6.6e-17
+[seed 4]    λ=   1: max|II_P| / ref = 1.183e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 5.2e-14
+[seed 4]    λ=  -1: max|II_P| / ref = 4.558e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 4]    λ=   2: max|II_P| / ref = 4.558e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.9e-13
+[seed 4]    λ= 0.5: max|II_P| / ref = 5.698e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.3e-14
+[seed 4]    λ=  -3: max|II_P| / ref = 2.735e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 5.5e-13
+[seed 4]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.2e-14
+[seed 4]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-12, 23, 71, -4]
+[seed 4]    |φ1(P E1) - φ2(P E2)| max: 1.9e-14
+[seed 4]      F( x7^2 ) = +4.098034e-04
+[seed 4]      F( x6·x7 ) = +5.464046e-04
+[seed 4]      F( x6^2 ) = +5.464046e-04
+[seed 4]    q8|ℓ = [4.0, -4.0, 0.0]  q9|ℓ = [2.0, 1.0, -4.0]  J = [24.0, -64.0, 32.0]
+[seed 4]    F on (s^2, su, u^2): [1.   1.   0.75]   apolar(J): [1.   1.   0.75]
+[seed 4]    F ∝ apolar(J)?  residual 1.5e-14
+[seed 4]      κ_P  P = x7·x9   -64102.400000
+[seed 4]      κ_P  P = x7·x8   +67686.400000
+[seed 4]      κ_P  P = x6·x9   -63897.600000
+[seed 4]      κ_P  P = x6·x8   +80281.600000
+[seed 4]      κ_P  P = x2·x5   -6348.800000
+[seed 4]      κ_P  P = x2·x4   +7372.800000
+[seed 4]      κ_P  P = x2·x3   -12902.400000
+[seed 4]      κ_P  P = x1·x5   +3276.800000
+[seed 4]      κ_P  P = x1·x4   -13107.200000
+[seed 4]      κ_P  P = x1·x3   -4096.000000
+[seed 4]      κ_P  P = x0·x5   -3481.600000
+[seed 4]      κ_P  P = x0·x4   +35225.600000
+[seed 4]      κ_P  P = x0·x3   -16588.800000
+[seed 5] MODE generic
+[seed 5]       Π1 refinement 0: relative residual 1.4e-10
+[seed 5]       Π1 refinement 1: relative residual 1.4e-14
+[seed 5]       Π1 refinement 2: relative residual 1.4e-14
+[seed 5]       Π1 refinement 3: relative residual 1.3e-14
+[seed 5] seed 5 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.3e-14, smallest eigenvalues [7.23253106e-08 3.53720577e-06 4.12534313e-06]
+[seed 5]       Π2 refinement 0: relative residual 1.2e-10
+[seed 5]       Π2 refinement 1: relative residual 2.2e-14
+[seed 5]       Π2 refinement 2: relative residual 2.1e-14
+[seed 5]       Π2 refinement 3: relative residual 1.8e-14
+[seed 5] seed 5 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.9e-14, smallest eigenvalues [1.31348476e-07 1.35563137e-07 1.62373555e-06]
+[seed 5]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 5]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 2.0e-13
+[seed 5]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 4.9e-17
+[seed 5]    λ=   1: max|II_P| / ref = 8.614e-14   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 8.4e-14
+[seed 5]    λ=  -1: max|II_P| / ref = 2.057e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 5]    λ=   2: max|II_P| / ref = 2.057e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 2.0e-13
+[seed 5]    λ= 0.5: max|II_P| / ref = 2.571e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.5e-14
+[seed 5]    λ=  -3: max|II_P| / ref = 1.234e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.5e-13
+[seed 5]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 5.5e-15
+[seed 5]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [18, -32, 86, 48]
+[seed 5]    |φ1(P E1) - φ2(P E2)| max: 1.6e-14
+[seed 5]      F( x7^2 ) = +9.158338e-05
+[seed 5]      F( x6·x7 ) = +4.579169e-04
+[seed 5]      F( x6^2 ) = +5.952920e-04
+[seed 5]    q8|ℓ = [2.0, -3.0, 2.0]  q9|ℓ = [2.0, -2.0, -3.0]  J = [4.0, -40.0, 26.0]
+[seed 5]    F on (s^2, su, u^2): [1.         0.76923077 0.15384615]   apolar(J): [1.         0.76923077 0.15384615]
+[seed 5]    F ∝ apolar(J)?  residual 3.1e-14
+[seed 5]      κ_P  P = x7·x9   -12176.000000
+[seed 5]      κ_P  P = x7·x8   +18345.600000
+[seed 5]      κ_P  P = x6·x9   -18788.800000
+[seed 5]      κ_P  P = x6·x8   +29923.200000
+[seed 5]      κ_P  P = x2·x5   -18944.000000
+[seed 5]      κ_P  P = x2·x4   -4084.800000
+[seed 5]      κ_P  P = x2·x3   -26462.400000
+[seed 5]      κ_P  P = x1·x5   +6748.800000
+[seed 5]      κ_P  P = x1·x4   +4499.200000
+[seed 5]      κ_P  P = x1·x3   +7577.600000
+[seed 5]      κ_P  P = x0·x5   +828.800000
+[seed 5]      κ_P  P = x0·x4   +4736.000000
+[seed 5]      κ_P  P = x0·x3   -118.400000
+[seed 6] MODE generic
+[seed 6]       Π1 refinement 0: relative residual 2.1e-12
+[seed 6]       Π1 refinement 1: relative residual 1.3e-14
+[seed 6]       Π1 refinement 2: relative residual 1.3e-14
+[seed 6]       Π1 refinement 3: relative residual 1.3e-14
+[seed 6] seed 6 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.3e-14, smallest eigenvalues [3.52685728e-06 1.30891436e-05 3.10154649e-05]
+[seed 6]       Π2 refinement 0: relative residual 4.3e-11
+[seed 6]       Π2 refinement 1: relative residual 5.8e-14
+[seed 6]       Π2 refinement 2: relative residual 5.8e-14
+[seed 6]       Π2 refinement 3: relative residual 5.8e-14
+[seed 6] seed 6 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 5.8e-14, smallest eigenvalues [7.12701461e-08 9.51085535e-08 2.38338830e-07]
+[seed 6]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 6]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 1.1e-12
+[seed 6]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 8.7e-17
+[seed 6]    λ=   1: max|II_P| / ref = 9.899e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.7e-13
+[seed 6]    λ=  -1: max|II_P| / ref = 5.294e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 6]    λ=   2: max|II_P| / ref = 5.294e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.3e-12
+[seed 6]    λ= 0.5: max|II_P| / ref = 6.617e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.3e-13
+[seed 6]    λ=  -3: max|II_P| / ref = 3.176e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.6e-12
+[seed 6]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.3e-13
+[seed 6]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-14, -64, -51, -9]
+[seed 6]    |φ1(P E1) - φ2(P E2)| max: 8.3e-14
+[seed 6]      F( x7^2 ) = +7.351430e-05
+[seed 6]      F( x6·x7 ) = -2.940572e-04
+[seed 6]      F( x6^2 ) = -3.308143e-04
+[seed 6]    q8|ℓ = [-2.0, 2.0, -1.0]  q9|ℓ = [-2.0, 3.0, 3.0]  J = [-4.0, -32.0, 18.0]
+[seed 6]    F on (s^2, su, u^2): [ 1.          0.88888889 -0.22222222]   apolar(J): [ 1.          0.88888889 -0.22222222]
+[seed 6]    F ∝ apolar(J)?  residual 5.3e-13
+[seed 6]      κ_P  P = x7·x9   -13830.400000
+[seed 6]      κ_P  P = x7·x8   +14044.800000
+[seed 6]      κ_P  P = x6·x9   -12640.000000
+[seed 6]      κ_P  P = x6·x8   +30609.600000
+[seed 6]      κ_P  P = x2·x5   +4723.200000
+[seed 6]      κ_P  P = x2·x4   -10168.000000
+[seed 6]      κ_P  P = x2·x3   +5379.200000
+[seed 6]      κ_P  P = x1·x5   -5379.200000
+[seed 6]      κ_P  P = x1·x4   +3411.200000
+[seed 6]      κ_P  P = x1·x3   +9315.200000
+[seed 6]      κ_P  P = x0·x5   +10364.800000
+[seed 6]      κ_P  P = x0·x4   +3936.000000
+[seed 6]      κ_P  P = x0·x3   -3542.400000
+[seed 7] MODE generic
+[seed 7]       Π1 refinement 0: relative residual 3.3e-13
+[seed 7]       Π1 refinement 1: relative residual 7.3e-14
+[seed 7]       Π1 refinement 2: relative residual 7.3e-14
+[seed 7]       Π1 refinement 3: relative residual 7.3e-14
+[seed 7] seed 7 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 7.3e-14, smallest eigenvalues [1.35467889e-05 2.46531281e-05 2.73316211e-05]
+[seed 7]       Π2 refinement 0: relative residual 5.4e-13
+[seed 7]       Π2 refinement 1: relative residual 8.1e-15
+[seed 7]       Π2 refinement 2: relative residual 8.1e-15
+[seed 7]       Π2 refinement 3: relative residual 8.1e-15
+[seed 7] seed 7 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 8.1e-15, smallest eigenvalues [5.43076750e-06 6.25823286e-06 3.05388760e-05]
+[seed 7]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 7]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 2.1e-13
+[seed 7]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 1.5e-17
+[seed 7]    λ=   1: max|II_P| / ref = 9.645e-14   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 7.2e-14
+[seed 7]    λ=  -1: max|II_P| / ref = 2.671e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 7]    λ=   2: max|II_P| / ref = 2.671e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.0e-13
+[seed 7]    λ= 0.5: max|II_P| / ref = 3.339e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.7e-14
+[seed 7]    λ=  -3: max|II_P| / ref = 1.603e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 4.4e-13
+[seed 7]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 2.0e-14
+[seed 7]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-20, -3, -97, 24]
+[seed 7]    |φ1(P E1) - φ2(P E2)| max: 2.9e-14
+[seed 7]      F( x7^2 ) = -5.949333e-05
+[seed 7]      F( x6·x7 ) = +1.784800e-04
+[seed 7]      F( x6^2 ) = +5.949333e-05
+[seed 7]    q8|ℓ = [4.0, -1.0, 1.0]  q9|ℓ = [1.0, 1.0, 4.0]  J = [10.0, 60.0, -10.0]
+[seed 7]    F on (s^2, su, u^2): [ 0.33333333  1.         -0.33333333]   apolar(J): [ 0.33333333  1.         -0.33333333]
+[seed 7]    F ∝ apolar(J)?  residual 2.9e-14
+[seed 7]      κ_P  P = x7·x9   +78800.000000
+[seed 7]      κ_P  P = x7·x8   +1000.000000
+[seed 7]      κ_P  P = x6·x9   +10000.000000
+[seed 7]      κ_P  P = x6·x8   -14600.000000
+[seed 7]      κ_P  P = x2·x5   +38000.000000
+[seed 7]      κ_P  P = x2·x4   +28000.000000
+[seed 7]      κ_P  P = x2·x3   -18000.000000
+[seed 7]      κ_P  P = x1·x5   +34000.000000
+[seed 7]      κ_P  P = x1·x4   -17000.000000
+[seed 7]      κ_P  P = x1·x3   -27000.000000
+[seed 7]      κ_P  P = x0·x5   -12000.000000
+[seed 7]      κ_P  P = x0·x4   -59000.000000
+[seed 7]      κ_P  P = x0·x3   +29000.000000
+[seed 8] MODE generic
+[seed 8]       Π1 refinement 0: relative residual 3.3e-12
+[seed 8]       Π1 refinement 1: relative residual 6.2e-14
+[seed 8]       Π1 refinement 2: relative residual 6.2e-14
+[seed 8]       Π1 refinement 3: relative residual 6.2e-14
+[seed 8] seed 8 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 6.2e-14, smallest eigenvalues [6.37025085e-08 1.00963642e-06 2.00115950e-06]
+[seed 8]       Π2 refinement 0: relative residual 1.2e-10
+[seed 8]       Π2 refinement 1: relative residual 4.4e-14
+[seed 8]       Π2 refinement 2: relative residual 4.4e-14
+[seed 8]       Π2 refinement 3: relative residual 4.4e-14
+[seed 8] seed 8 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 4.4e-14, smallest eigenvalues [3.74111451e-08 4.63512456e-07 1.97986871e-06]
+[seed 8]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 8]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 3.5e-12
+[seed 8]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 2.6e-16
+[seed 8]    λ=   1: max|II_P| / ref = 9.669e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 9.0e-13
+[seed 8]    λ=  -1: max|II_P| / ref = 2.160e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 8]    λ=   2: max|II_P| / ref = 2.160e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.3e-12
+[seed 8]    λ= 0.5: max|II_P| / ref = 2.700e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 3.3e-13
+[seed 8]    λ=  -3: max|II_P| / ref = 1.296e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.5e-11
+[seed 8]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.3e-13
+[seed 8]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-14, -22, 38, -22]
+[seed 8]    |φ1(P E1) - φ2(P E2)| max: 3.3e-14
+[seed 8]      F( x7^2 ) = -2.569454e-04
+[seed 8]      F( x6·x7 ) = +5.138908e-04
+[seed 8]      F( x6^2 ) = +2.055563e-03
+[seed 8]    q8|ℓ = [0.0, -1.0, -2.0]  q9|ℓ = [1.0, -2.0, 4.0]  J = [2.0, 8.0, -16.0]
+[seed 8]    F on (s^2, su, u^2): [ 1.     0.25  -0.125]   apolar(J): [ 1.     0.25  -0.125]
+[seed 8]    F ∝ apolar(J)?  residual 1.0e-13
+[seed 8]      κ_P  P = x7·x9   -59.200000
+[seed 8]      κ_P  P = x7·x8   -854.400000
+[seed 8]      κ_P  P = x6·x9   +1731.200000
+[seed 8]      κ_P  P = x6·x8   -115.200000
+[seed 8]      κ_P  P = x2·x5   +134.400000
+[seed 8]      κ_P  P = x2·x4   +76.800000
+[seed 8]      κ_P  P = x2·x3   -153.600000
+[seed 8]      κ_P  P = x1·x5   -259.200000
+[seed 8]      κ_P  P = x1·x4   -1219.200000
+[seed 8]      κ_P  P = x1·x3   -739.200000
+[seed 8]      κ_P  P = x0·x5   -144.000000
+[seed 8]      κ_P  P = x0·x4   +1603.200000
+[seed 8]      κ_P  P = x0·x3   +604.800000
+[seed 9] MODE generic
+[seed 9]       Π1 refinement 0: relative residual 5.4e-12
+[seed 9]       Π1 refinement 1: relative residual 1.2e-13
+[seed 9]       Π1 refinement 2: relative residual 1.2e-13
+[seed 9]       Π1 refinement 3: relative residual 1.2e-13
+[seed 9] seed 9 Π1: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.2e-13, smallest eigenvalues [3.13389619e-07 6.13960378e-07 2.22495019e-06]
+[seed 9]       Π2 refinement 0: relative residual 1.3e-10
+[seed 9]       Π2 refinement 1: relative residual 2.3e-14
+[seed 9]       Π2 refinement 2: relative residual 2.2e-14
+[seed 9]       Π2 refinement 3: relative residual 1.8e-14
+[seed 9] seed 9 Π2: ψ unknowns 2145, rank 2145 (unique) using all 50050 equations, consistency residual 1.7e-14, smallest eigenvalues [3.94134445e-08 1.25899696e-07 1.52857554e-07]
+[seed 9]    rank dΦ1 = 10 (expect 10), rank [dΦ1; dΦ2] = 20 (expect 20), rank dΦ_λ (λ=-1, 2) = 19, 19 (expect 19)
+[seed 9]    pair space dim = 401 (expect 2·dim TVZ + 1 = 401), extra direction gap 2.5e-12
+[seed 9]    coker check: max |φ_δ(P·S_3)| for P in I(Π1∪Π2)_2 = 1.4e-16
+[seed 9]    λ=   1: max|II_P| / ref = 5.474e-13   nonzero comps = 0/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 5.5e-13
+[seed 9]    λ=  -1: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 0.0e+00
+[seed 9]    λ=   2: max|II_P| / ref = 2.000e+00   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.7e-12
+[seed 9]    λ= 0.5: max|II_P| / ref = 2.500e-01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 2.0e-13
+[seed 9]    λ=  -3: max|II_P| / ref = 1.200e+01   nonzero comps = 13/28   |II - λ(λ-1)κ⃗| / |κ⃗| = 1.7e-12
+[seed 9]    well-defined mod T V_Z: |II(E1+u) - II(E1)| / |II| = 1.0e-13
+[seed 9]    binary cubic det(s M6 + u M7) coefficients [s^3, s^2u, su^2, u^3]: [-2, 10, -10, 12]
+[seed 9]    |φ1(P E1) - φ2(P E2)| max: 7.7e-14
+[seed 9]      F( x7^2 ) = +5.147831e-04
+[seed 9]      F( x6·x7 ) = -6.291794e-04
+[seed 9]      F( x6^2 ) = +2.287925e-04
+[seed 9]    q8|ℓ = [-4.0, 1.0, 3.0]  q9|ℓ = [1.0, 2.0, 2.0]  J = [-18.0, -44.0, -8.0]
+[seed 9]    F on (s^2, su, u^2): [-0.36363636  1.         -0.81818182]   apolar(J): [-0.36363636  1.         -0.81818182]
+[seed 9]    F ∝ apolar(J)?  residual 1.4e-13
+[seed 9]      κ_P  P = x7·x9   -18664.000000
+[seed 9]      κ_P  P = x7·x8   +1576.000000
+[seed 9]      κ_P  P = x6·x9   +14576.000000
+[seed 9]      κ_P  P = x6·x8   -3664.000000
+[seed 9]      κ_P  P = x2·x5   -5848.000000
+[seed 9]      κ_P  P = x2·x4   -22168.000000
+[seed 9]      κ_P  P = x2·x3   +22032.000000
+[seed 9]      κ_P  P = x1·x5   -272.000000
+[seed 9]      κ_P  P = x1·x4   -2992.000000
+[seed 9]      κ_P  P = x1·x3   +6528.000000
+[seed 9]      κ_P  P = x0·x5   -952.000000
+[seed 9]      κ_P  P = x0·x4   +6528.000000
+[seed 9]      κ_P  P = x0·x3   -1972.000000

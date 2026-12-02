@@ -1,0 +1,19 @@
+dims I_W(d): {2: 9, 3: 56, 4: 205}
+dims J(d): {2: 9, 3: 56, 4: 205} (0s)
+dim J_3 ∩ C[x0..x5]_3 (cubics through S): 19
+x7 x6^2 ∈ J: True  x6 x7^2 ∈ J: True  x7^3 ∈ J: True  x6^3 ∈ J: False
+f_s ∈ J_3 (X_s contains the flat limit of flag threefolds): True
+X_s smooth: True  (76s)
+quadrics through S in J_2: 1
+fourfold: codim(I_S(3) + J_F(3)) = 2 (1 => φ_S determined; S is a Hodge class of the cubic fourfold)
+saturated I_S(2): 2 quadrics
+generators of I_S: degrees [2, 2, 3, 3, 3, 3, 3, 3, 3]
+dim Hom(I_S, S/I_S)_0 = 39 (expected 39 = dim of the family of projected sextic del Pezzos)
+functionals vanishing on T L_S (+ I_S + J_F): 1 (1 => φ_S pinned down)
+CG check: R(C(v1,S),C(v2,S)) = 1/4  R(C(v1,S),C(v3,S)) = 1/4   (expected 1/4: δ_i·δ_j = 6)
+Σ_i φ_C(v_i) == 0 (Σ C(v_i,S) = 6h^3): False
+codim T_Xs NL([C(e6,S)]) = 7   (8 = smooth typical)   (99s)
+
+real	1m51.034s
+user	1m49.389s
+sys	0m1.553s

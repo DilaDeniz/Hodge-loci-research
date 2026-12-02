@@ -1,0 +1,8 @@
+[n=8 p=16777213 seed=1] rank dPhi (lam=2) = 19,  coker monomials = 28   (0s)
+(T1) level 1: Griffiths identities, 20 random tests (11 with nonzero value): True   (2s)
+(T1) level 2: Griffiths identities, 20 random tests (19 with nonzero value): True   (29s)
+(T1) level 3: Griffiths identities, 20 random tests (19 with nonzero value): True   (434s)
+(T2) general point, lam=2: order 2 solvable: False;  obstruction: 13/28 nonzero   (434s)
+(T3) general point, lam=1: order 2 obstruction: 0/28 nonzero; solvable: True   (434s)
+(T3) general point, lam=1: order 3 obstruction: 0/28 nonzero; solvable: True   (435s)
+(T3) general point, lam=1: order 4 obstruction: 0/28 nonzero; solvable: True   (446s)

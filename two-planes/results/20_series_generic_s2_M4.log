@@ -1,0 +1,17 @@
+seed 2: g has 120 monomials
+  order 0: degree 4, dim 330
+  order 1: degree 7, dim 3432
+  order 2: degree 10, dim 19448
+  order 3: degree 13, dim 77520
+  order 4: degree 16, dim 245157
+pole-4 done 0.6s
+  order 0: degree 7, dim 3432
+  order 1: degree 10, dim 19448
+  order 2: degree 13, dim 77520
+  order 3: degree 16, dim 245157
+  order 4: degree 19, dim 657800
+pole-5 done 2.9s
+
+real	0m2.968s
+user	0m3.003s
+sys	0m0.052s

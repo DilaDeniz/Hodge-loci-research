@@ -1,0 +1,6 @@
+quartic d=4 k=2 seed=7: 21 P;  phi_1(PG) != 0 for 1,  phi_2(PG) != 0 for 1,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True
+quartic d=4 k=2 seed=11: 21 P;  phi_1(PG) != 0 for 1,  phi_2(PG) != 0 for 1,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True
+cubic d=3 k=3 seed=7: 8 P;  phi_1(PG) != 0 for 2,  phi_2(PG) != 0 for 2,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True
+cubic d=3 k=3 seed=11: 8 P;  phi_1(PG) != 0 for 2,  phi_2(PG) != 0 for 2,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True
+cubic d=3 k=4 seed=7: 55 P;  phi_1(PG) != 0 for 6,  phi_2(PG) != 0 for 6,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True
+cubic d=3 k=4 seed=11: 55 P;  phi_1(PG) != 0 for 6,  phi_2(PG) != 0 for 6,  (phi_1 - phi_2)(PG) != 0 for 0   -> tau_prim proportional to pi1 - pi2: True

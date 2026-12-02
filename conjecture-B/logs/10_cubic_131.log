@@ -1,0 +1,2 @@
+Hilbert function of A_omega: [1, 7, 19, 26, 19, 7, 1]
+expected (1+3t+t^2)(1+t)^4 = [1, 7, 19, 26, 19, 7, 1]

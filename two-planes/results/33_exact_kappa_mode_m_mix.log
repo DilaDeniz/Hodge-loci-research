@@ -1,0 +1,14 @@
+[m_mix] p=2147483647, seed=4, M=5: rank S(0) = 8 (expect 8), rank D1(0) = 4, rank Dδ(0) [λ=-1] = 7 (expect 7)
+E1, E2 solve exactly to order 5 (full 16-row residual = 0 mod p)
+ k | κ_k mod p   | (c-2b1)_k + κ_k | ψ2(ℓ3E1²)_k | ψ1(ℓ3E2²)_k
+ 0 |           0 |               0 |           0 |           0
+ 1 |           0 |               0 |           0 |           0
+ 2 |           0 |               0 |           0 |           0
+ 3 |  1674992718 |               0 |           0 |           0
+ 4 |           0 |               0 |           0 |           0
+ 5 |           0 |               0 |           0 |           0
+det M = 474021596   κ_3 / det M = 2059803958
+
+real	0m5.388s
+user	0m5.189s
+sys	0m0.295s

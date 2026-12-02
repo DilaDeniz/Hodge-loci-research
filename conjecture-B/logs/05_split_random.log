@@ -1,0 +1,37 @@
+split point, d=4, m=2, c_lin=6
+  d=4 m=2 terms=3: h(1)=  6 h(d)=  17 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=3: h(1)=  6 h(d)=  19 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=2: h(1)=  6 h(d)=  17 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=2: h(1)=  6 h(d)=  17 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=2: h(1)=  6 h(d)=  16 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=2: h(1)=  6 h(d)=  16 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=3: h(1)=  6 h(d)=  19 Lambda(h(1))=  11  OK
+  d=4 m=2 terms=2: h(1)=  6 h(d)=  18 Lambda(h(1))=  11  OK
+split point, d=4, m=3, c_lin=19
+  d=4 m=3 terms=2: h(1)=  7 h(d)=  54 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=2: h(1)=  8 h(d)=  72 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=3: h(1)=  8 h(d)= 104 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=1: h(1)=  6 h(d)=  36 Lambda(h(1))=  31  OK
+  d=4 m=3 terms=2: h(1)=  8 h(d)=  72 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=2: h(1)=  8 h(d)=  62 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=3: h(1)=  8 h(d)=  92 Lambda(h(1))=  32  OK
+  d=4 m=3 terms=1: h(1)=  5 h(d)=  26 Lambda(h(1))=  26  OK
+split point, d=6, m=2, c_lin=19
+  d=6 m=2 terms=2: h(1)=  6 h(d)= 172 Lambda(h(1))=  35  OK
+  d=6 m=2 terms=1: h(1)=  6 h(d)=  84 Lambda(h(1))=  35  OK
+  d=6 m=2 terms=1: h(1)=  4 h(d)=  44 Lambda(h(1))=  32  OK
+  d=6 m=2 terms=2: h(1)=  6 h(d)= 195 Lambda(h(1))=  35  OK
+  d=6 m=2 terms=2: h(1)=  6 h(d)= 186 Lambda(h(1))=  35  OK
+  d=6 m=2 terms=2: h(1)=  6 h(d)= 142 Lambda(h(1))=  35  OK
+split point, d=3, m=4, c_lin=10
+  d=3 m=4 terms=1: h(1)=  5 h(d)=  10 Lambda(h(1))=  10  OK
+  d=3 m=4 terms=2: h(1)=  7 h(d)=  16 Lambda(h(1))=  15  OK
+  d=3 m=4 terms=2: h(1)=  5 h(d)=  10 Lambda(h(1))=  10  OK
+  d=3 m=4 terms=3: h(1)= 10 h(d)=  29 Lambda(h(1))=  18  OK
+  d=3 m=4 terms=2: h(1)=  8 h(d)=  19 Lambda(h(1))=  16  OK
+  d=3 m=4 terms=2: h(1)=  8 h(d)=  19 Lambda(h(1))=  16  OK
+split point, d=3, m=5, c_lin=20
+  d=3 m=5 terms=2: h(1)= 10 h(d)=  40 Lambda(h(1))=  30  OK
+  d=3 m=5 terms=1: h(1)=  6 h(d)=  20 Lambda(h(1))=  20  OK
+  d=3 m=5 terms=3: h(1)= 10 h(d)=  48 Lambda(h(1))=  30  OK
+  d=3 m=5 terms=3: h(1)= 11 h(d)=  58 Lambda(h(1))=  30  OK

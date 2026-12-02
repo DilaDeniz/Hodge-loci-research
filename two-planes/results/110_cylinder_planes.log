@@ -1,0 +1,8 @@
+[seed 1] general planes of Pi: dim T_Lam F_2(X0) = [5, 5, 5, 5, 5, 5, 5, 5]   (expected dimension 5)
+   plane inside a rank-2 quadric of the web: dim T = 6   (four conics dependent: 6 expected)
+   same cubic, general planes of Pi: [5, 5, 5, 5]
+   quadrics of rank <= 2 in the web: Hilbert function in degrees 5,6,7 = [10, 10, 10]   (10 points)
+
+real	0m2.502s
+user	0m0.823s
+sys	0m0.064s

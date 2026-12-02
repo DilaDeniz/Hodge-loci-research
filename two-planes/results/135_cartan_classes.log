@@ -1,0 +1,20 @@
+deg OP^2 = int H^16 = 78
+deg of the Cartan cubic = int s_16(E) = 3
+Euler characteristic = int c_16(T) = 27
+number of T-stable P^4: in a P^5: 432  maximal: 216
+int_{P^4} H^4 = 1 1 ;  int c_4(T) over the two P^4: 651 657
+degrees of the Schubert varieties of codimension 4:  45 33  (sum of the coefficients of H^4 times these = 78)
+H^4 = 1 sigma' + 1 sigma''
+check g^*H = 2h:  int s_8(E) H^8 = 768 (= 256 * 3)
+Gram matrix on X of ['h^4', "g*sigma'", "g*sigma''"]
+    ['3', '27', '21']
+    ['27', '269', '163']
+    ['21', '163', '173']
+degrees of the fourfolds g^{-1}(Schubert variety): 27 21  (alpha*deg' + beta*deg'' = 48 = 16 * 3)
+primitive part of g*sigma': square = 26
+primitive part of g*sigma'': square = 26
+product of the two primitive parts: -26
+
+real	0m0.289s
+user	0m0.280s
+sys	0m0.004s

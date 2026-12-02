@@ -1,0 +1,10 @@
+sections 6
+== S12: HF [1, 6, 21, 52, 93], generators degrees [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   Hom_-1 = 6, rank A_1 = 6 of 21;  Hom_0 = 51, rank A_0 = 51 of 52  ->  codim W_C = 1 + 15 = 16
+sections 6
+== S12: HF [1, 6, 21, 52, 93], generators degrees [3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   Hom_-1 = 6, rank A_1 = 6 of 21;  Hom_0 = 51, rank A_0 = 51 of 52  ->  codim W_C = 1 + 15 = 16
+
+real	1m31.900s
+user	1m28.380s
+sys	0m2.443s

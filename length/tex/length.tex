@@ -1,0 +1,338 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amssymb,booktabs,mathtools,float}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem*{conjecture}{Conjecture LD}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\len}{\operatorname{len}}
+\newcommand{\disc}{\operatorname{disc}}
+\newcommand{\NL}{\operatorname{NL}}
+\newcommand{\codim}{\operatorname{codim}}
+\providecommand{\Res}{\operatorname{Res}}
+\linespread{1.08}
+
+\title{The length of a Hodge class}
+\author{Zeynep Dila Deniz}
+\address{Independent researcher}
+\date{November 2026}
+
+\begin{document}
+\begin{abstract}
+A Hodge class $\tau$ on a smooth hypersurface $X\subset\mathbb P^{2m+1}$ of degree $d$ carries two integers: the length of its Artinian Gorenstein algebra, and the discriminant of the lattice spanned by $\tau$ and $h^m$. For linear spaces both equal $(d-1)^{m+1}$. We show that they agree for every complete intersection cycle, by a two-line computation, and observe that they agree for every family we know that is built from complete intersections, determinants, Pfaffians, the Cartan cubic and rational normal scrolls. For Veronese and Segre type cycles the length falls short by a constant. We conjecture that the length never exceeds the discriminant. The conjecture predicts that linear spaces have the smallest discriminant among all Hodge classes, and in the two cases where the answer is classical (Hassett's $D\ge 8$ for cubic fourfolds, $9$ for quartic surfaces) the prediction is exactly right. The Hodge locus is then decided at first order for hypersurfaces through a quadric of rank two, and, in every degree, for hypersurfaces whose section by a $\mathbb P^{m+1}$ splits into any number of components. In level at least four the Hodge locus of a general combination of the components is the family itself, smooth and reduced; the proof is an induction on the number of components, closed by hard Lefschetz. In level two there is always excess, and we compute a sharp lower bound for it.
+\end{abstract}
+\maketitle
+
+\section{Two numbers}
+
+Let $X=V(f)\subset\mathbb P^{2m+1}$ be smooth of degree $d$, with Jacobian ring $R=S/J_f$ and $\sigma=(d-2)(m+1)$. Griffiths' residues identify $H^{m,m}_{\rm prim}(X)$ with $R_\sigma$, so a primitive Hodge class $\tau$ is a linear functional on $R_\sigma$. Like every functional it has an annihilator,
+\[
+I_\tau=\{g\in S:\ \tau(g\cdot S_{\sigma-\deg g})=0\},\qquad A_\tau=S/I_\tau ,
+\]
+and $A_\tau$ is an Artinian Gorenstein algebra with socle in degree $\sigma$. Its degree-$d$ part is the normal space of the Hodge locus: $T_X\NL(\tau)=(I_\tau)_d$. This algebra has organised everything we know about Hodge loci of hypersurfaces~\cite{D1,D2}. Here we look at its simplest invariant.
+
+\smallskip
+\noindent\emph{The length} $\len(\tau)=\dim_{\mathbb C}A_\tau$.
+
+\smallskip
+\noindent\emph{The discriminant.} For an integral class $v$ with primitive part $\tau$,
+\[
+\disc(v)=(-1)^m\big(d\,v^2-(v\cdot h^m)^2\big)=(-1)^m d\,\tau^2 .
+\]
+It is unchanged by $v\mapsto v+kh^m$, it is positive by the Hodge--Riemann relations, and for cubic fourfolds it is Hassett's discriminant~\cite{Ha}.
+
+For an $m$-plane $P\subset X$ the algebra $A_{[P]}=\mathbb C[P]/(\partial f|_P)$ is a complete intersection of $m+1$ forms of degree $d-1$, so $\len=(d-1)^{m+1}$. On the other side $[P]^2=c_m(N_{P/X})=\big((-1)^m(d-1)^{m+1}+1\big)/d$, so $\disc=(d-1)^{m+1}$ as well. The two numbers agree. The rest of this note is about how far that agreement goes.
+
+\section{When length equals discriminant}
+
+\begin{theorem}\label{thm:ci}
+Let $Z=V(f_1,\dots,f_{m+1})\subset X$ be a complete intersection of degrees $a_1,\dots,a_{m+1}$, with $f=\sum f_ig_i$. Then
+\[
+\len[Z]=\disc[Z]=\prod_{i=1}^{m+1}a_i(d-a_i).
+\]
+\end{theorem}
+
+\begin{proof}
+The Gorenstein ideal of $[Z]$ is the complete intersection $(f_1,\dots,f_{m+1},g_1,\dots,g_{m+1})$~\cite{Vi}, whose length is $\prod a_i(d-a_i)$. For the discriminant, $c(N_{Z/X})=\prod(1+a_ih)/(1+dh)$. Divide $\prod(1+a_ih)$ by $1+dh$: the remainder is its value at $h=-1/d$, namely $\prod(1-a_i/d)$, and the quotient has leading coefficient $\prod a_i/d$. Hence
+\[
+[h^m]\,\frac{\prod(1+a_ih)}{1+dh}=(-d)^m\prod\Big(1-\frac{a_i}{d}\Big)+\frac{\prod a_i}{d}=\frac{(-1)^m\prod(d-a_i)+\prod a_i}{d}.
+\]
+Multiplying by $\deg Z=\prod a_i$ gives $Z^2$, and $d\,Z^2-(\deg Z)^2=(-1)^m\prod a_i\prod(d-a_i)$.
+\end{proof}
+
+Both numbers are multiplicative under joins. For a join of pieces in complementary variables the algebra is the tensor product, and the primitive square picks up the factor $-d$ while $m+1$ adds~\cite[Thms.~3--5]{D1}. So the equality passes from the pieces to every join. The block families of~\cite{D1} were found independently of this note, and their formulas give the same equality: the four cubic blocks $l q$, $\det$, $\mathrm{Pf}$ and the Cartan cubic have algebras of lengths $2,6,14,78$ and primitive squares $(-1)^m\prod d_i/3$ with $d_i\in\{2,6,14,78\}$. For the scrolls $S(1^{m-2},2,2)$ the closed formulas of~\cite[Thms.~7, 8]{D1} give it as well (checked for $m\le20$ in degree $3$, and for $d\le8$, $m\le9$).
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+cycle & $(d,m)$ & $\len=\disc$ & remark\\
+\midrule
+$m$-plane & any & $(d-1)^{m+1}$ & \\
+complete intersection & any & $\prod a_i(d-a_i)$ & Theorem~\ref{thm:ci}\\
+plane, cubic scroll, quartic scroll & $(3,2)$ & $8,\ 12,\ 14$ & Hassett's $C_8, C_{12}, C_{14}$\\
+$[\Pi_1]+\lambda[\Pi_2]$, $\lambda=0,1,-1$ & $(3,3)$ & $16,\ 28,\ 36$ & $=2D(\lambda)$, see~\cite{D1}\\
+scroll $S(1,1,1,2,2)$ & $(3,5)$ & $178$ & \\
+scroll $S(1,2,2)$ & $(4,3)$ & $233$ & \\
+Segre $\mathbb P^1\times\mathbb P^4$ & $(3,5)$ & $136$ & \\
+$\mathbb P^1\times Q^5$ & $(3,6)$ & $438$ & \\
+\bottomrule
+\end{tabular}
+\caption{Cycles with $\len=\disc$.}
+\end{table}
+
+\section{When it does not}
+
+The toric and homogeneous cycles that are not determinantal behave differently, and very regularly. With $B=\mathbb C[Z]/(J_f|_Z)$, of which $A_{[Z]}$ is a quotient, we find Table~2.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{@{}lccrrr@{}}
+\toprule
+cycle & $d$ & $m$ & $\len$ & $\disc$ & $\dim B$\\
+\midrule
+Veronese surface & $3$ & $2$ & $14$ & $20$ & $17$\\
+ & $6$ & $2$ & $374$ & $380$ & $377$\\
+ & $7$ & $2$ & $678$ & $684$ & $681$\\
+ & $8$ & $2$ & $1114$ & $1120$ & $1117$\\
+ & $9$ & $2$ & $1706$ & $1712$ & $1709$\\
+\addlinespace[2pt]
+$\mathbb P^1\times\mathbb P^1\times\mathbb P^1$ & $3$ & $3$ & $37$ & $42$ & $39$\\
+ & $4$ & $3$ & $255$ & $260$ & $257$\\
+ & $5$ & $3$ & $941$ & $946$ & $943$\\
+\addlinespace[2pt]
+Segre $\mathbb P^2\times\mathbb P^3$ & $3$ & $5$ & $202$ & $208$ & $205$\\
+\addlinespace[2pt]
+$\mathbb P^1\times Q^4$ & $3$ & $5$ & $197$ & $202$ & $199$\\
+\bottomrule
+\end{tabular}
+\caption{Cycles with $\len<\disc$. The gap $\disc-\len$ is $6$ for the Veronese surface and Segre $\mathbb P^2\times\mathbb P^3$, $5$ for $\mathbb P^1\times\mathbb P^1\times\mathbb P^1$ and $\mathbb P^1\times Q^4$, and $\disc-\dim B=3$ throughout. Exact computations modulo $p=16777213$ at random hypersurfaces through $Z$.}
+\end{table}
+
+For the Veronese surface this gives a closed formula,
+\[
+\len=4d^3-18d^2+30d-22,\qquad A_d=(d+1)(2d+1)-27,
+\]
+with $A_t=\tbinom{2t+2}{2}$ for $t\le d-2$ and $A_{d-1}=\tbinom{2d}{2}-6$,
+and the value $1706$ for $d=9$ was predicted before it was computed. At the general point of the second component $H_\lambda$ of cubic sixfolds~\cite{D1} the length is $46$, while $\disc=2D(\lambda)\ge 88$ for $|\lambda|\ge 2$. In every case we know, the length is at most the discriminant.
+
+\begin{conjecture}
+For every smooth hypersurface and every integral Hodge class $v$ with $v_{\rm prim}=\tau\neq 0$,
+\[
+\len(\tau)\le\disc(v).
+\]
+\end{conjecture}
+
+\begin{remark}
+We expect the reason to be the matrix factorisation $Q$ with $\mathrm{ch}(Q)=\tau$. The Riemann--Roch formula of Polishchuk--Vaintrob~\cite{PV}, summed over the twists by $\mu_d$, should give $\chi(\mathrm{End}\,Q)=\disc$. For the Koszul factorisation of a complete intersection, and for $(A,\operatorname{adj}A)$ and $(\Omega,\Omega^\#)$, the endomorphism algebra is $A_\tau$ itself, concentrated in even degree, so $\len=\chi=\disc$. In general $A_\tau$ is only part of $\mathrm{End}^{\rm even}Q$, and the conjecture says that odd endomorphisms never outweigh the extra even ones.
+\end{remark}
+
+\section{The smallest discriminant}
+
+\begin{proposition}\label{prop:min}
+On the dense open set $U^\star$ of~\cite{D2}, which contains the Fermat hypersurface, all diagonal hypersurfaces and all sums of binary forms in disjoint pairs of variables, every nonzero Hodge class satisfies $\len(\tau)\ge(d-1)^{m+1}$, with equality only for classes of linear type.
+\end{proposition}
+
+\begin{proof}
+At a point where $J_f$ has the Eisenbud--Green--Harris property, $A_\tau$ has the Hilbert function of an order ideal $O$ of monomials with exponents $<d-1$, closed under division, whose degree-$\sigma$ part is the single monomial $\beta_0=(x_{m+2}\cdots x_{2m+2})^{d-2}$~\cite[Prop.~12.4]{D2}. So $O$ contains all $(d-1)^{m+1}$ divisors of $\beta_0$. The condition passes to $U^\star$ by flat limits of Gorenstein algebras~\cite[Prop.~12.5]{D2}. Equality forces $h_\tau(1)=m+1$, which is linear type~\cite[Thm.~12.1]{D2}.
+\end{proof}
+
+\begin{corollary}
+Under Conjecture LD, every integral Hodge class with nonzero primitive part on $X\in U^\star$ has $\disc(v)\ge(d-1)^{m+1}$. Equality holds for linear spaces.
+\end{corollary}
+
+This is a prediction one can test, and in the two classical cases it is right:
+\begin{itemize}
+\item[$\bullet$] \emph{Cubic fourfolds.} The prediction is $\disc\ge 2^3=8$. Hassett, Laza and Looijenga~\cite{Ha,La,Lo} show that $C_D\neq\emptyset$ exactly for $D>6$, $D\equiv0,2\pmod 6$, so the smallest value is $8$, attained by planes. The next values $12$ and $14$ are the cubic and quartic scrolls, with $\len=\disc$. At $D=20$ (Veronese) the length is $14$.
+\item[$\bullet$] \emph{Quartic surfaces.} The prediction is $\disc\ge 3^2=9$. Write $\Delta=(C\cdot h)^2-4C^2$ for the lattice $\langle h,C\rangle$, which is even. Since $\Delta\equiv n^2\pmod 8$, the values $2,3,5,6,7$ are impossible. For $\Delta=1,4,8$ one finds a class $E$ with $E^2=0$ and $E\cdot h\in\{1,2\}$, or a $(-2)$-class orthogonal to $h$; by Saint-Donat~\cite{SD} either contradicts $X$ being a smooth quartic. So the smallest value is $9$, attained by a line.
+\end{itemize}
+For cubic sixfolds the discriminants of $[\Pi_1]+\lambda[\Pi_2]$ are $2D(\lambda)=16+16\lambda^2-4\lambda\ge 16=2^4$, again minimal at a single plane.
+
+\section{Two rungs decided at first order}
+
+The excess formula~\cite[Thm.~E]{D1} counts the extra tangent directions of $\NL([\Pi_1]+\lambda[\Pi_2])$ over the locus $V_Z$ of hypersurfaces containing $\Pi_1\cup\Pi_2$: it is the kernel of multiplication by $\det M_L$ on the complete intersection ring $\Lambda_L$ of $L=\Pi_1\cap\Pi_2$, except at one special value $\lambda_c$. Applied to two $m$-planes meeting in a $\mathbb P^{m-1}$, it decides the second rung of the classification in~\cite{D2}. Write $c_{\rm lin}=\binom{m+d}{m}-(m+1)^2$ for the codimension of the hypersurfaces containing an $m$-plane, and $c_{\rm quad}=[t^d]\,(1+t)[d-2][d-1]^m$, where $[k]=1+\dots+t^{k-1}$, for those containing a quadric $m$-fold.
+
+\begin{theorem}[three planes]\label{thm:three}
+Let $T_m$ be the family of cubic $2m$-folds $\sum_{i=1}^m y_ig_i+\lambda_1\lambda_2\lambda_3$, which contain the three $m$-planes $V(y,\lambda_j)$ of a $\mathbb P^{m+1}$. Then $\codim T_m=c_{\rm lin}+\binom m2$. For $\tau=a[P_1]+b[P_2]$ with $b/a\notin\{0,1,\infty\}$, at a general point,
+\[
+h_\tau(3)=c_{\rm lin}+\min\Big(\tbinom m2,\tbinom m3\Big).
+\]
+For $m\ge5$ this equals $\codim T_m$, so $\NL(\tau)=T_m$ near a general point, smooth and reduced. For $m=2,3,4$ the excess is $1,2,2$; these are the cases of~\cite{Ha,Kl}.
+\end{theorem}
+
+\begin{proof}
+Here $c=1$ and $d=3$, so $\Lambda_L$ is a complete intersection of $m$ quadrics in $m$ variables, with Hilbert function $\binom mj$, and $\det M_L$ is a linear form. Specialising to $x_i^2$ and $\sum x_i$, the hard Lefschetz property of $(\mathbb P^1)^m$~\cite{St} makes multiplication $\Lambda_2\to\Lambda_3$ of maximal rank, so the excess is $\max(0,\binom m2-\binom m3)$. The formula for $\codim T_m=\binom{m+4}3-(m+1)(m+4)$ is a binomial identity.
+\end{proof}
+
+At $b=a$ the class is $-[P_3]$, of linear type, with $h=c_{\rm lin}$. The lower bound $c_{\rm lin}+\binom{m-1}2$ of~\cite{D2} is reached only at special points such as the Fermat cubic, where the tangent space jumps. These are fake classes of the second rung, in the same way that the fake linear cycles of Duque Franco and Villaflor~\cite{DV} live on the first.
+
+\begin{theorem}[rank-two quadrics]\label{thm:rk2}
+Let $d\ge4$ and level $\ge4$, and let $\Pi_1,\Pi_2\subset X$ be $m$-planes meeting in a $\mathbb P^{m-1}$. Then $\codim V_Z=c_{\rm quad}+\binom{m+1}2$. For $\lambda\ne0,1$, $\NL([\Pi_1]+\lambda[\Pi_2])=V_Z$ near a general point. At $\lambda=1$ the class is that of the rank-two quadric $\Pi_1\cup\Pi_2$: its tangent space has codimension $c_{\rm quad}$, the quadric rung, and $V_Z$ lies in it with codimension $\binom{m+1}2$, the codimension of quadrics of rank at most two.
+\end{theorem}
+
+\begin{proof}
+Now $e=d-(d-2)=2$ and $\Lambda_L$ is a complete intersection of $m$ forms of degree $d-1\ge3$, so $\dim\Lambda_{L,2}=\binom{m+1}2$. This is the excess at $\lambda_c=1$, where the class is that of the complete intersection $Q=\Pi_1\cup\Pi_2$, of tangent codimension $c_{\rm quad}$. In level $\ge4$ the excess vanishes for $\lambda\ne\lambda_c$~\cite[Cor.~L]{D1}.
+\end{proof}
+
+The quadric rung of~\cite{D2} has a natural stratification by the invariant $k=\dim(K'\cap W)$, where $I_\tau=(\ell_1,\dots,\ell_m,q,a,G_1,\dots,G_m)$, $W$ is the cone over $\Pi=V(\ell)$ and
+\[
+K'=\{v:\ (\partial_vf)|_W\in(q,a)\}.
+\] Two strata can now be settled in every degree and dimension.
+
+\begin{theorem}\label{thm:b1}
+Let $d\ge4$ and level $\ge4$, and let $\tau$ be of quadric type.
+\begin{enumerate}
+\item The strata $k\le m$ have codimension $>c_{\rm quad}$: with the incidence bound $\beta(k)$ of~\cite[Prop.~12.12]{D2},
+\[
+\beta(k)-c_{\rm quad}\ \ge\ 2\tbinom{m+3}{3}-8m-5>0\quad(m\ge3),\qquad\ge d^2+2d-25>0\quad(m=2).
+\]
+\item If $K'=W$ and $(q,a)$ is radical, then $\tau$ is a multiple of the class of a quadric $m$-fold $Q\subset X$: for $d\ge5$, $Q=V(\ell,q)$; for $d=4$, $Q=V(\ell,q_1)$ with $q_1$ in the pencil $\langle q,a\rangle$. The same holds without radicality if $q$ divides $f|_\Pi$ and $\operatorname{rank}q\ge3$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(1) Write $E_j=\dim(\mathbb C[\Pi]/q)_j$. Then $\beta(m)-c_{\rm quad}\ge2E_{d-1}-E_{d-2}-\binom{m+3}2-6m-2$, and $2E_{j+1}-E_j$ increases with $j$, since $E$ is increasing and convex. At $d=4$ it equals $2\binom{m+3}3-8m-5$, and for $m=2$ one has $E_j=(j+1)^2$. Finally, $\beta$ decreases in $k$.
+
+(2) $F=f|_\Pi$ lies in $(q,a)$ by Euler, and so do its partials. By Zariski--Nagata~\cite{EH}, $F$ lies in the second symbolic power of the radical ideal $(q,a)$, which is $(q,a)^2$ because powers of complete intersections are unmixed. Comparing degrees: $F=q(sq+ca)$ for $d\ge5$, and $F=q_1q_2$ with $q_i\in\langle q,a\rangle$ for $d=4$. The degenerate cases ($c=0$, or $q_1\sim q_2$) make $F$ divisible by a square, and then $X$ is singular at the nonempty set where that quadric and the $m$ transverse partials vanish. So $F=qr$ with $r\in(q,a)$ and $(q,a)=(q,r)$ (rename $q_1,q_2$ for $d=4$). Writing $f=\sum\ell_ig_i+qr$, the ideal $I_\tau$ contains $\ell,q,r$ and $g_i\equiv\partial_{y_i}f$ modulo $(\ell,q,r)$, hence the Gorenstein ideal $(\ell,q,r,g)$ of the complete intersection $Q$~\cite{Vi}. Both have socle degree $\sigma$, so they are equal, and $[Q]_{\rm prim}\neq0$ since $d\nmid 2$. Without radicality, if $F=qr$ with $\operatorname{rank}q\ge3$, then $r\,\partial_zq\in(q,a)$ for all $z$. The forms $\partial_zq$ cut out the vertex of $q$, of dimension $<m$, so they contain a nonzerodivisor on the Cohen--Macaulay ring $\mathbb C[\Pi]/(q,a)$, and again $r\in(q,a)$.
+\end{proof}
+
+So a fake class of quadric type has $k=m+1$, or $k=m+2$ with a nonradical ideal $(q,a)$; both are finitely many Borel-fixed checks by semicontinuity.
+
+All three theorems were also checked directly, by computing $h_\tau(d)$ from the plane functionals at random points (exact modulo $p$):
+
+\begin{center}\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & $m=3$ & $m=4$ & $m=5$ & $m=6$\\
+\midrule
+$\codim T_m$ & 7 & 16 & 30 & 50\\
+$h_\tau(3)$, general $\lambda$ & 5 & 14 & 30 & 50\\
+$h_{[P_3]}(3)=c_{\rm lin}$ & 4 & 10 & 20 & 35\\
+\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{@{}lcc@{}}
+\toprule
+rank two, $m=3$ & $d=4$ & $d=5$\\
+\midrule
+general $\lambda$ & 32 & 68\\
+$\lambda=1$ (quadric) & 26 & 62\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In each case the three functionals of $\Pi_1,\Pi_2$ and the third plane (or the quadric) span a plane, as they should. The identity of Theorem~\ref{thm:ci} was checked against the Chern classes in all $3391$ cases with $3\le d\le8$ and $m\le5$, and the bound of Theorem~\ref{thm:b1}(1) in all $481$ cases of level $\ge4$ with $d,m\le24$.
+
+\section{Split sections, in every degree}
+
+Theorem~\ref{thm:three} is the first case of a statement in every degree and for any number of components. Let $\Pi=V(y_1,\dots,y_m)\cong\mathbb P^{m+1}$ and
+\[
+f=\sum_{i=1}^m y_ig_i+F_1\cdots F_r,\qquad \deg F_j=a_j,\quad a_1+\dots+a_r=d,
+\]
+so that $X\cap\Pi$ splits into the complete intersections $Z_j=V(y,F_j)$, with $\sum_j[Z_j]=h^m$. Let $V_{\mathbf a}$ be the family of such hypersurfaces. Put $F=\prod F_j$, $G_j=F/F_j$, $B=\mathbb C[\Pi]/(g_1|_\Pi,\dots,g_m|_\Pi)$ and $A_{\mathbf a}=B/(G_1,\dots,G_r)$. The ideal $(G_1,\dots,G_r)=\bigcap_{j<k}(F_j,F_k)$ is a codimension-two star configuration whose Hilbert--Burch matrix has the entries $F_j$, so $A_{\mathbf a}$ is a level algebra with socle degree $\sigma$, socle of dimension $r-1$, and
+\[
+H_{A_{\mathbf a}}(t)=\frac{\big(1-\sum_j t^{\,d-a_j}+(r-1)\,t^{d}\big)(1-t^{d-1})^m}{(1-t)^{m+2}}.
+\]
+
+\begin{theorem}[split sections]\label{thm:split}
+Let $F_j,g_i$ be general and $\tau=\sum_jc_j[Z_j]$ with general $c_j$.
+\begin{enumerate}
+\item In level $\ge4$, $T_f\NL(\tau)=T_fV_{\mathbf a}$. So $\NL(\tau)=V_{\mathbf a}$ near $f$, smooth and reduced, of codimension $h_{A_{\mathbf a}}(d)$.
+\item In level two the excess $\codim V_{\mathbf a}-h_\tau(d)$ is at least $h_{A_{\mathbf a}}(d)-h_{A_{\mathbf a}}(\sigma-d)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Modulo $(y)$ the tangent space of $V_{\mathbf a}$ is $(g|_\Pi,G_1,\dots,G_r)_d$, because $J_f\equiv(g|_\Pi,\partial F)$ and $\partial F\in(G_1,\dots,G_r)$; so $\codim V_{\mathbf a}=h_{A}(d)$. The functional of $Z_j$ is the residue $\delta_j$ of the complete intersection $(F_j,G_j)$ on $B$~\cite{Vi}, and every $G_k$ lies in $(F_j,G_j)$. So $\tau=\sum c_j\delta_j$ factors through $A$ and $h_\tau\le h_A$. Part (2) follows: $h_\tau(d)=h_\tau(\sigma-d)\le h_A(\sigma-d)$.
+
+For (1) we show $h_\tau(d)=h_A(d)$ by induction on $r$, allowing each $F_j$ to be a product of general forms. For $r=2$, $\tau$ is a multiple of $\delta_1$ and $A=B/(F_1,F_2)$ is already Gorenstein. For $r\ge3$ merge the last two components: the configuration $P$ has components $F_1,\dots,F_{r-2},F_{r-1}F_r$, and with $c_{r-1}=c+\varepsilon$, $c_r=c-\varepsilon$,
+\[
+\tau=\tau_P+\varepsilon\eta,\qquad \eta=\delta_{r-1}-\delta_r .
+\]
+Let $H=F_1\cdots F_{r-2}$ and $a'=a_{r-1}+a_r$. The ideal of $P$ is that of $\tau$ plus $(H)$, and the colon by $H$ is $(F_{r-1},F_r)$, so the kernel of $A\to A_P$ is $H\cdot C'$, where $C'=B/(F_{r-1},F_r)$ is a complete intersection of socle degree $\sigma-d+a'$. By induction the left kernel of the pairing $A_d\times A_{\sigma-d}\to\mathbb C$ of $\tau_P$ is exactly $(HC')_d\cong C'_{a'}$, of dimension $h_A(d)-h_{A_P}(d)$. On it the transformation law of residues makes $\eta(Hx\cdot Hy)$ a nonzero multiple of $\operatorname{Res}_{C'}(Hxy)$. So if multiplication by $H$ is injective from $C'_{a'}$ to $C'_d$, then $\eta$ pairs the kernel nondegenerately, and the perturbation bound
+\[
+\operatorname{rank}(\tau_P+\varepsilon\eta)\ \ge\ \operatorname{rank}\tau_P+\operatorname{rank}\big(\eta|_{\ker\times\ker}\big)
+\]
+gives $h_\tau(d)\ge h_{A_P}(d)+\dim C'_{a'}=h_A(d)$. For the injectivity, $a'+d\le\sigma-d+a'$ is exactly the level condition $2d\le\sigma$. Specialise $C'$ to a monomial complete intersection and $H$ to $\ell^{\,d-a'}$; Stanley's theorem~\cite{St} gives maximal rank there, hence injectivity, and maximal rank is an open condition.
+\end{proof}
+
+For $d=3$ and three linear factors this is Theorem~\ref{thm:three}: level $\ge4$ means $m\ge5$. The proof explains why level two behaves differently. Below the middle, multiplication by $H$ is injective by hard Lefschetz. Above it, multiplication must have a kernel, and that kernel becomes excess.
+
+The theorem was tested against direct computation of $h_\tau(d)$ from the component functionals at random points, exact modulo $p$. The first ten level-four rows and the six level-two rows were computed before the theorem, and the five rows marked $\ast$ after it, as blind predictions:
+
+\begin{center}\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+$(d,m)$ & $\mathbf a$ & $\codim V_{\mathbf a}=h_A(d)$ & $h_\tau(d)$\\
+\midrule
+$(4,3)$ & $1,1,1,1$ / $1,2,1$ & 38 / 32 & 38 / 32\\
+$(5,3)$ & $1^5$ / $1,1,1,2$ & 90 / 84 & 90 / 84\\
+$(5,3)$ & $1,2,2$ / $1,1,3$ & 78 / 68 & 78 / 68\\
+$(6,2)$ & $1^6$ / $2,2,2$ & 57 / 48 & 57 / 48\\
+$(6,2)$ & $1,2,3$ / $1,1,2,2$ & 44 / 51 & 44 / 51\\
+$(7,2)^\ast$ & $1^7$ / $1,1,2,3$ & 90 / 77 & 90 / 77\\
+$(6,2)^\ast$, $(4,4)^\ast$ & $1,1,1,1,2$ / $1^4$ & 54 / 81 & 54 / 81\\
+$(8,2)^\ast$ & $1,1,2,4$ & 107 & 107\\
+\bottomrule
+\end{tabular}
+\qquad
+\begin{tabular}{@{}llcc@{}}
+\toprule
+level two & $\mathbf a$ & bound & excess\\
+\midrule
+$(3,3)$ & $1,1,1$ & 2 & 2\\
+$(3,4)$ & $1,1,1$ & 2 & 2\\
+$(4,2)$ & $1^4$ & 4 & 4\\
+$(4,2)$ & $1,2,1$ & 2 & 2\\
+$(5,2)$ & $1^5$ & 4 & 4\\
+$(5,2)$ & $1,2,2$ & 2 & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent In every level-two case the bound of part~(2) is attained. Each step of the induction (the injectivity of $H$ on $C'$) was also checked directly in the ten original level-four cases.
+
+\section{A prediction}
+
+In every family of level $\ge4$ that we know, the codimension of the component equals $h_\tau(d)$. For the scroll $S_4$ on cubic eightfolds this principle predicted, from $h_\tau(3)=28$ against $\codim V_Z=29$, that the scroll family lies inside the Cartan family, and it does~\cite{D1}. Apply it to the Lagrangian Grassmannian $LG(3,6)\subset\mathbb P^{13}$ on cubic twelvefolds. Weyl's formula gives $h^0(\mathcal O(3))=330$, so $\codim V_Z=330-196+22=156$, while $A_{[Z]}=(1,14,70,150,150,70,14,1)$ has $h(3)=150$. So $V_Z$ should lie in a component of codimension $150$. Finding the cycle that fills it is the next test of the picture.
+
+Three facts about this test are now computed. First, $LG(3,6)$ satisfies the length formula with equality. Torus localisation on the eight fixed points gives $\deg Z=16$ and $[Z]^2=\int_Zc_6(N_{Z/X})=242$, so
+\[
+\disc=3\cdot242-16^2=470=\dim A_{[Z]} .
+\]
+It is the first non-toric cycle with $\len=\disc$; Veronese and Segre cycles fall short. Second, at a random cubic through $Z$ the $21$ quadrics $aY-X^\#$, $bX-Y^\#$, $XY-ab\,I$ in the Freudenthal coordinates $(a,X,Y,b)$ generate $I(Z)$, and
+\[
+B=S/(I(Z)+J_f)=(1,14,70,156,151,70,14,1).
+\]
+The pairing $B_3\times B_4\to B_7$ has rank $150$: there are exactly six first-order directions of the Hodge locus that do not move $Z$, and one extra element of $I_\tau$ in degree four. The six directions are socle elements of $B$: each is killed in $B_4$ by every linear form. This is the same mechanism as for the scroll $S_4$, where the single socle element $\operatorname{Pf}(\Lambda)$ of $B$ led into the Cartan family. Here the six socle elements are explicit. Model $\mathbb P^{13}=\mathbb P(V_{14})$ on the primitive $3$-vectors of $(\mathbb C^6,\omega)$; then $I(Z)_2$ is spanned by the moment map quadrics $\omega_V(Az,z)$, $A\in\mathfrak{sp}_6$, and every cubic through $Z$ is $f(z)=\omega_V(L(z)z,z)$ with $L\colon V_{14}\to\mathfrak{sp}_6$ linear. The six cubics
+\[
+c(z)\;=\;z\,\lrcorner\,\big(L(z)^{T}\,\Omega\,L(z)\big)\ \in\ \mathbb C^6
+\]
+(contract the $3$-vector $z$ with the $2$-form $\omega(L\,\cdot,L\,\cdot)$) are killed in $B$ by every linear form and span the socle of $B_3$. Adding them to $I(Z)+J_f$ lowers the Hilbert function in degree $3$ from $156$ to exactly $150$. So the predicted component is, to first order, the family $\omega_V(L(z)z,z)+\langle a,c(z)\rangle$, $a\in(\mathbb C^6)^\vee$: like $\operatorname{Pf}(\Lambda)$, the new term is a natural covariant of $f$, here quadratic in $L$.
+
+Fourth, the six directions are unobstructed at second order. The second Taylor coefficient of the period map is $\psi_1(P)=\langle\tau,\Res(P\Omega/f^{m+2})\rangle$ on $S_{\sigma+d}=S_{10}$. Since $I(Z)$ is generated by quadrics and $B$ vanishes above degree $7$, the module $I(Z)R/I(Z)^2R$ vanishes in degrees $\ge10$, so $S_{10}=I(Z)^2_{10}+(J_f)_{10}$. On $I(Z)^2$, $\psi_1=0$, because lines $f+\varepsilon g$ with $g\in I(Z)_3$ stay in $V_Z$. On $J_f$, $\psi_1$ is given by Griffiths reduction: $\psi_1(\sum A_i\partial_if)=\tfrac17\psi_0(\sum\partial_iA_i)$. So $\psi_1$ is computable. The socle relations $e\,x_k\in I(Z)+J_f$ decompose every product entering the second-order obstruction explicitly. Of the three families of conditions (a basis of $T_f\NL=(I_\tau)_3$ is $I(Z)_3+(J_f)_3$ plus the six $c_i$), two vanish identically for structural reasons. The third, $\psi_1(c\,c'\rho)$ with $\rho$ the extra element of $(I_\tau)_4$, vanished in every random trial through an exact cancellation of two nonzero terms. Hence every tangent direction of the Hodge locus at a general point of $V_Z$ extends to second order, as the prediction requires.
+
+One natural candidate for the cycle is ruled out. Let $W$ be the residual of $Z$ in a complete intersection $X\cap V(q_1,\dots,q_6)$ with $q_i\in I(Z)_2$; then $[W]\equiv-[Z]\bmod h^6$. Since $Z$ is arithmetically Gorenstein with $\omega_Z=\mathcal O_Z(-4)$, linkage gives $I(W)=(f,q_1,\dots,q_6)+(\Delta)$ with $\deg\Delta=5$. So $I(W)_3\subset I(Z)$, every cubic through a deformation of $W$ contains a deformation of $Z$, and $V_W\subset V_Z$. The cycle that fills the predicted component is not obtained by linkage. Third, the only block family of codimension $150$ on cubic twelvefolds is the Cartan block joined with a determinant block, whose Hilbert function also has $h(3)=150$. But its discriminant is $78\cdot6=468\ne470$, and $470/468$ is not a rational square, so the two classes are different. If the component exists, it is a new primitive family, and the class on its general member is a core class (no linear forms in $I_\tau$).
+
+\medskip
+\noindent\emph{Acknowledgements.} Computations, code and drafting were carried out with the assistance of an AI agent under the direction of the author. Code and logs are included with this note.
+
+\begin{thebibliography}{99}\small
+\bibitem{D1} Z.\,D.~Deniz, \emph{Hodge loci of hypersurfaces in every degree and dimension: two linear subspaces, blocks, joins and scrolls}, version 3.7, Zenodo, 2026.
+\bibitem{D2} Z.\,D.~Deniz, \emph{Hodge loci of hypersurfaces: the first rungs of Conjecture B}, Zenodo, 2026.
+\bibitem{DV} J.~Duque Franco, R.~Villaflor Loyola, \emph{On fake linear cycles inside Fermat varieties}, Algebra Number Theory 17 (2023), 1847--1865.
+\bibitem{EH} D.~Eisenbud, M.~Hochster, \emph{A Nullstellensatz with nilpotents and Zariski's main lemma on holomorphic functions}, J.~Algebra 58 (1979), 157--161.
+\bibitem{Ha} B.~Hassett, \emph{Special cubic fourfolds}, Compositio Math.\ 120 (2000), 1--23.
+\bibitem{Kl} R.~Kloosterman, \emph{Hodge loci associated with linear subspaces intersecting in codimension one}.
+\bibitem{La} R.~Laza, \emph{The moduli space of cubic fourfolds via the period map}, Ann.\ of Math.\ 172 (2010), 673--711.
+\bibitem{Lo} E.~Looijenga, \emph{The period map for cubic fourfolds}, Invent.\ Math.\ 177 (2009), 213--233.
+\bibitem{PV} A.~Polishchuk, A.~Vaintrob, \emph{Chern characters and Hirzebruch--Riemann--Roch formula for matrix factorizations}, Duke Math.\ J.\ 161 (2012), 1863--1926.
+\bibitem{SD} B.~Saint-Donat, \emph{Projective models of K3 surfaces}, Amer.\ J.\ Math.\ 96 (1974), 602--639.
+\bibitem{St} R.~Stanley, \emph{Weyl groups, the hard Lefschetz theorem, and the Sperner property}, SIAM J.\ Algebraic Discrete Methods 1 (1980), 168--184.
+\bibitem{Vi} R.~Villaflor Loyola, \emph{Periods of complete intersection algebraic cycles}, Manuscripta Math.\ (2021).
+\end{thebibliography}
+\end{document}

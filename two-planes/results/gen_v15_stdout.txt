@@ -1,0 +1,4 @@
+[16:35:52] 100_certify_generic_s4: python3 certify_exact.py 4 generic --smooth
+[16:38:04] 101_certify_D_s2: python3 certify_exact.py 2 degM --smooth
+[16:40:11] 102_node_check_s1: python3 node_check.py 1
+[16:41:07] 102_node_check_s7: python3 node_check.py 7

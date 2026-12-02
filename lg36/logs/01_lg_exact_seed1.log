@@ -1,0 +1,12 @@
+seed 1: f has 386 terms; c_a nonzero: [True, True, True, True, True, True]
+(1) dim (I(Z)+J_f)_3 = 404   (expect 404, so B_3 = 156)
+(2) with the six c_a: rank 410  -> c independent mod (I+J)_3: True  (B_3 / <c> = 150)
+(3) dim (I+J)_4 = 2229;  adding all 84 products x_k c_a: rank 2229  -> socle relations hold: True
+conclusion at this f: h_tau(3) <= 150   (682s)
+wrote lg_f_seed1.sing
+
+real	11m22.430s
+user	11m14.779s
+sys	0m2.175s
+
+[exited with code 0]

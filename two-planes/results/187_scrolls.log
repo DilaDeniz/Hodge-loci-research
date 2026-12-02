@@ -1,0 +1,28 @@
+# scrolls S(1^{m-2},2,2) on cubic 2m-folds: B, A, socle of B, Pfaffian of Lambda (scroll_series.py m)
+m=2 S(2, 2): B = [1, 6, 9, 1]
+  A = [1, 6, 6, 1]; codim T V_S = 1, codim T NL = 1 -> COMPONENT
+  socle(B)_t for 2 <= t < sigma: [3]; B_t - A_t: [0, 0, 3, 0]
+  Pf(Lambda)|_S: degree 2, nonzero in B: True, in the kernel of B -> A: True
+m=3 S(1, 2, 2): B = [1, 8, 18, 8, 1]
+  A = [1, 8, 16, 8, 1]; codim T V_S = 8, codim T NL = 8 -> COMPONENT
+  socle(B)_t for 2 <= t < sigma: [2, 0]; B_t - A_t: [0, 0, 2, 0, 0]
+m=4 S(1, 1, 2, 2): B = [1, 10, 30, 29, 10, 1]
+  A = [1, 10, 28, 28, 10, 1]; codim T V_S = 29, codim T NL = 28 -> not a component (T NL bigger)
+  socle(B)_t for 2 <= t < sigma: [2, 1, 0]; B_t - A_t: [0, 0, 2, 1, 0, 0]
+  Pf(Lambda)|_S: degree 3, nonzero in B: True, in the kernel of B -> A: True
+m=5 S(1, 1, 1, 2, 2): B = [1, 12, 45, 66, 43, 12, 1]
+  A = [1, 12, 43, 66, 43, 12, 1]; codim T V_S = 66, codim T NL = 66 -> COMPONENT
+  socle(B)_t for 2 <= t < sigma: [2, 0, 0, 0]; B_t - A_t: [0, 0, 2, 0, 0, 0, 0]
+m=6 S(1, 1, 1, 1, 2, 2): B = [1, 14, 63, 123, 124, 61, 14, 1]
+  A = [1, 14, 61, 123, 123, 61, 14, 1]; codim T V_S = 123, codim T NL = 123 -> COMPONENT
+  socle(B)_t for 2 <= t < sigma: [2, 0, 1, 0, 0]; B_t - A_t: [0, 0, 2, 0, 1, 0, 0, 0]
+  Pf(Lambda)|_S: degree 4, nonzero in B: True, in the kernel of B -> A: True
+# squares [S]^2 = int_S c_m(N_{S/X}) (scroll_square.py)
+m=2: [S]^2 = 10, deg S = 4, primitive square [S]^2 - (m+2)^2/3 = 14/3
+m=3: [S]^2 = -3, deg S = 5, primitive square [S]^2 - (m+2)^2/3 = -34/3
+m=4: [S]^2 = 38, deg S = 6, primitive square [S]^2 - (m+2)^2/3 = 26
+m=5: [S]^2 = -43, deg S = 7, primitive square [S]^2 - (m+2)^2/3 = -178/3
+m=6: [S]^2 = 154, deg S = 8, primitive square [S]^2 - (m+2)^2/3 = 398/3
+m=7: [S]^2 = -267, deg S = 9, primitive square [S]^2 - (m+2)^2/3 = -294
+# m = 2: cubics through S(2,2) are Pfaffians (pf_check_m2.py)
+Pfaffians vanish on S(2,2); rank of their span = 28 ; dim I(S)_3 = 56 - 28 = 28

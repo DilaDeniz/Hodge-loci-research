@@ -1,0 +1,14 @@
+d=3 k=3 c=3 seed=5: hypersurface / toric functional = -1 on both planes: True
+d=3 k=3 c=3 seed=6: hypersurface / toric functional = -1 on both planes: True
+d=3 k=3 c=2 seed=5: hypersurface / toric functional = 1 on both planes: True
+d=3 k=3 c=2 seed=6: hypersurface / toric functional = 1 on both planes: True
+d=3 k=2 c=2 seed=5: hypersurface / toric functional = 1 on both planes: True
+d=3 k=2 c=2 seed=6: hypersurface / toric functional = 1 on both planes: True
+d=4 k=2 c=2 seed=5: hypersurface / toric functional = 1 on both planes: True
+d=4 k=2 c=2 seed=6: hypersurface / toric functional = 1 on both planes: True
+d=3 k=4 c=2 seed=5: hypersurface / toric functional = 1 on both planes: True
+d=3 k=4 c=2 seed=6: hypersurface / toric functional = 1 on both planes: True
+d=3 k=4 c=3 seed=5: hypersurface / toric functional = -1 on both planes: True
+d=3 k=4 c=3 seed=6: hypersurface / toric functional = -1 on both planes: True
+d=5 k=2 c=2 seed=5: hypersurface / toric functional = 1 on both planes: True
+d=5 k=2 c=2 seed=6: hypersurface / toric functional = 1 on both planes: True

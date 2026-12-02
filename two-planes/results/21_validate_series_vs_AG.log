@@ -1,0 +1,35 @@
+(1) pole-4 functional of Π1: series vs Artin–Gorenstein
+   eps=0.0   order≤0: decomposition err 4e-16, ratio +0.012346+0.000000i, rel. mismatch 1.42e-15
+   eps=0.01  order≤0: decomposition err 5e-16, ratio +0.012122-0.000179i, rel. mismatch 4.65e-02
+   eps=0.01  order≤1: decomposition err 5e-16, ratio +0.012365-0.000009i, rel. mismatch 5.67e-03
+   eps=0.01  order≤2: decomposition err 5e-16, ratio +0.012346-0.000000i, rel. mismatch 4.21e-04
+   eps=0.01  order≤3: decomposition err 5e-16, ratio +0.012346-0.000000i, rel. mismatch 4.33e-05
+   eps=0.02  order≤0: decomposition err 4e-16, ratio +0.011937-0.000378i, rel. mismatch 9.37e-02
+   eps=0.02  order≤1: decomposition err 4e-16, ratio +0.012426-0.000037i, rel. mismatch 2.20e-02
+   eps=0.02  order≤2: decomposition err 4e-16, ratio +0.012347-0.000002i, rel. mismatch 3.16e-03
+   eps=0.02  order≤3: decomposition err 4e-16, ratio +0.012345-0.000003i, rel. mismatch 6.67e-04
+   eps=0.05  order≤0: decomposition err 4e-16, ratio +0.011587-0.001158i, rel. mismatch 2.57e-01
+   eps=0.05  order≤1: decomposition err 4e-16, ratio +0.012872-0.000301i, rel. mismatch 1.30e-01
+   eps=0.05  order≤2: decomposition err 4e-16, ratio +0.012339-0.000088i, rel. mismatch 4.07e-02
+   eps=0.05  order≤3: decomposition err 4e-16, ratio +0.012307-0.000101i, rel. mismatch 2.37e-02
+   eps=0.1   order≤0: decomposition err 5e-16, ratio +0.010887-0.003413i, rel. mismatch 6.48e-01
+   eps=0.1   order≤1: decomposition err 5e-16, ratio +0.013869-0.001869i, rel. mismatch 5.62e-01
+   eps=0.1   order≤2: decomposition err 5e-16, ratio +0.011621-0.001008i, rel. mismatch 2.98e-01
+   eps=0.1   order≤3: decomposition err 5e-16, ratio +0.011397-0.001106i, rel. mismatch 3.44e-01
+(2) pole-5 Griffiths reduction ψ(Σ C_j ∂_j f) = 1/4 φ(Σ ∂_j C_j)
+   eps=0.01, trial 0, cycle 1: ψ-side -3.191044e+00-1.767788e+00j  φ-side -3.191275e+00-1.765935e+00j  rel.diff 5.1e-04
+   eps=0.01, trial 0, cycle 2: ψ-side 2.990309e+00-5.198262e+00j  φ-side 2.990082e+00-5.197409e+00j  rel.diff 1.5e-04
+   eps=0.01, trial 1, cycle 1: ψ-side -2.119156e+00-4.939094e+00j  φ-side -2.118644e+00-4.938829e+00j  rel.diff 1.1e-04
+   eps=0.01, trial 1, cycle 2: ψ-side 1.817736e-01+4.790713e+00j  φ-side 1.822281e-01+4.791717e+00j  rel.diff 2.3e-04
+   eps=0.01, trial 2, cycle 1: ψ-side -4.462639e+00+6.199306e+00j  φ-side -4.461362e+00+6.199699e+00j  rel.diff 1.7e-04
+   eps=0.01, trial 2, cycle 2: ψ-side 5.551797e+00-4.980389e+00j  φ-side 5.550485e+00-4.979428e+00j  rel.diff 2.2e-04
+   eps=0.05, trial 0, cycle 1: ψ-side 5.229655e-01-1.458435e+00j  φ-side 4.973401e-01-1.784174e+00j  rel.diff 1.8e-01
+   eps=0.05, trial 0, cycle 2: ψ-side -1.083407e+01+9.374486e+00j  φ-side -1.092118e+01+9.057063e+00j  rel.diff 2.3e-02
+   eps=0.05, trial 1, cycle 1: ψ-side 5.111512e+00+2.745200e+00j  φ-side 5.418063e+00+2.108278e+00j  rel.diff 1.2e-01
+   eps=0.05, trial 1, cycle 2: ψ-side -5.527035e+00-1.056057e+00j  φ-side -5.800061e+00-4.406906e-01j  rel.diff 1.2e-01
+   eps=0.05, trial 2, cycle 1: ψ-side -9.252358e-01-4.580079e+00j  φ-side -3.391338e-01-3.543193e+00j  rel.diff 3.3e-01
+   eps=0.05, trial 2, cycle 2: ψ-side 1.821960e+00-5.607172e+00j  φ-side 2.787187e+00-5.657003e+00j  rel.diff 1.5e-01
+
+real	0m39.581s
+user	0m40.297s
+sys	0m0.068s

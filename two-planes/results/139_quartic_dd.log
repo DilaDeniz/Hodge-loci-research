@@ -1,0 +1,5 @@
+predicted [1, 8, 36, 88, 134, 88, 36, 8, 1]
+computed  [1, 8, 36, 88, 134, 0, 0, 0, 0]
+J_3 in I_3: True   codim of family = h_4 = 134
+codim (I_Z + J)_8 = 1
+the functional killing I_Z + J also kills I_8: True   (so the period functional of Z is the socle functional of S/I)

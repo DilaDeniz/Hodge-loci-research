@@ -1,0 +1,9 @@
+[p=16777213 seed=1 lam=2] arc of order 10 in NL(delta) through a point of D, leaving V_Z  (5029s)
+   Theta_(k+1) expanded modulo eps^9 on the 330 quartic monomials  (8452s)
+   dPhi along the arc (8 x 120): elementary divisors eps^a, a = [0, 0, 0, 0, 0, 0, 0, 2]   -> rank >= 8  (8452s)
+   pairing S_2 x S_2 along the arc (36 x 36): exponents {0: 12, 2: 6, 4: 9, 8: 1}   -> rank >= 28   (dim R_2 = 28)  (8452s)
+RESULT lam=2: at the general point of H_lam, rank(R_3 x R_1) >= 8 and rank(R_2 x R_2) >= 28
+
+real	140m52.479s
+user	124m34.350s
+sys	14m49.913s

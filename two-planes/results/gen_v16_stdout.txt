@@ -1,0 +1,4 @@
+[00:27:55] 103_binary_identities: python3 binary_check.py
+[00:27:59] 104_n8_local_steps: python3 n8_local_check.py 1000003 1
+[00:35:02] 105_flag_normality_s1: python3 flag_normality.py 1
+[00:35:14] 105_flag_normality_s2: python3 flag_normality.py 2

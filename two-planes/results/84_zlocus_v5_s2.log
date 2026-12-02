@@ -1,0 +1,11 @@
+[v5, seed 2] Hilbert function h(2), h(3), h(4) = [23, 54, 105]
+   syzygies in degree 3: 10
+   dim Hom(I,S/I)_0 = H^0(N_Z) = 52
+   codim T_X L_Z = 7
+   codim(I_Z(4) + J_4) = 1
+   codim T_X NL([Z]) = 7   (h^(4,2) = 8)
+   T_X L_Z ⊂ T_X NL([Z]): yes
+
+real	0m2.248s
+user	0m2.224s
+sys	0m0.004s

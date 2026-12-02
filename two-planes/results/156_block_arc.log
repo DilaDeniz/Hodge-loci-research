@@ -1,0 +1,10 @@
+quartic: lam = -1: number of P with nonzero t^r coefficient, r = 1..5: [0, 0, 0, 0, 0]
+quartic: lam = 1: number of P with nonzero t^r coefficient, r = 1..5: [1, 10, 21, 21, 21]
+quartic: lam = 2: number of P with nonzero t^r coefficient, r = 1..5: [1, 10, 21, 21, 21]
+cubic: lam = -1: number of P with nonzero t^r coefficient, r = 1..4: [0, 0, 0, 0]
+cubic: lam = 1: number of P with nonzero t^r coefficient, r = 1..4: [2, 8, 8, 8]
+cubic: lam = 2: number of P with nonzero t^r coefficient, r = 1..4: [2, 8, 8, 8]
+
+real	9m11.688s
+user	9m1.755s
+sys	0m0.228s

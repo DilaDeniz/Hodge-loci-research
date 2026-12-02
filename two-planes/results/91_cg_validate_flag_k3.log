@@ -1,0 +1,5 @@
+k = 3: cubics ⊃ W ∪ P: 39-dim;  R(W,P) = 1/64   expected 1/64   (75s)
+
+real	1m26.338s
+user	1m24.352s
+sys	0m1.670s

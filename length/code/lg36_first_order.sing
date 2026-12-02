@@ -1,0 +1,45 @@
+// LG(3,6) in P^13 = P(C+J+J+C), J = Sym_3; cubic 12-fold f = sum l_i q_i through it.
+// Output: Hilbert function of B = S/(I(Z)+J_f), catalecticant B_3 x B_4 -> B_7.
+LIB "random.lib";
+system("random", 20261123);
+ring S=32003,(a,x11,x12,x13,x22,x23,x33,y11,y12,y13,y22,y23,y33,b),dp;
+matrix X[3][3]=x11,x12,x13,x12,x22,x23,x13,x23,x33;
+matrix Y[3][3]=y11,y12,y13,y12,y22,y23,y13,y23,y33;
+proc adj(matrix M){ matrix A[3][3];
+  A[1,1]=M[2,2]*M[3,3]-M[2,3]^2; A[1,2]=M[1,3]*M[2,3]-M[1,2]*M[3,3]; A[1,3]=M[1,2]*M[2,3]-M[1,3]*M[2,2];
+  A[2,2]=M[1,1]*M[3,3]-M[1,3]^2; A[2,3]=M[1,2]*M[1,3]-M[1,1]*M[2,3]; A[3,3]=M[1,1]*M[2,2]-M[1,2]^2;
+  A[2,1]=A[1,2]; A[3,1]=A[1,3]; A[3,2]=A[2,3]; return(A); }
+matrix Xs=adj(X); matrix Ys=adj(Y); matrix XY=X*Y;
+ideal I;
+int i,j;
+for(i=1;i<=3;i++){ for(j=i;j<=3;j++){ I=I,a*Y[i,j]-Xs[i,j]; I=I,b*X[i,j]-Ys[i,j]; } }
+for(i=1;i<=3;i++){ for(j=1;j<=3;j++){ if(i==j){I=I,XY[i,j]-a*b;} else {I=I,XY[i,j];} } }
+I=simplify(I,2);
+"number of quadrics:"; size(I);
+ideal sI=std(I);
+"HF of C[Z] (expect 1,14,84,330,1001):"; 
+for(i=0;i<=4;i++){ size(kbase(sI,i)); }
+poly f=0;
+for(i=1;i<=size(I);i++){ f=f+sparsepoly(1,1,0,1000)*I[i]; }
+ideal Jf=jacob(f);
+// smoothness: general cubic through Z, 2 dim Z < 13 (Bertini)
+ideal sB=std(I+Jf);
+"HF of B:"; intvec hb; for(i=0;i<=8;i++){ hb[i+1]=size(kbase(sB,i)); } hb;
+ideal b3=kbase(sB,3); ideal b4=kbase(sB,4); ideal b7=kbase(sB,7);
+poly m7=b7[1];
+int n3=size(b3); int n4=size(b4);
+link L=":w cat_B3B4.txt";
+write(L, string(n3)+" "+string(n4));
+ideal pr; string row;
+for(i=1;i<=n3;i++){
+  pr=b3[i]*b4; pr=reduce(pr,sB);
+  row="";
+  for(j=1;j<=n4;j++){ if(pr[j]==0){row=row+" 0";} else {row=row+" "+string(leadcoef(pr[j]));} }
+  // coefficient of m7 in pr[j]: pr[j] is in span of kbase(7) = {m7}
+  write(L,row);
+}
+close(L);
+link L2=":w b3_monomials.txt"; for(i=1;i<=n3;i++){ write(L2,string(b3[i])); } close(L2);
+link L3=":w f_and_I.txt"; write(L3,string(f)); for(i=1;i<=size(I);i++){ write(L3,string(I[i])); } close(L3);
+"done";
+quit;

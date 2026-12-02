@@ -1,0 +1,18 @@
+trial 1 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 1 (a-rho) psi1(e e' rho): 0
+trial 1 (b) psi1(rho e t): 0
+trial 2 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 2 (a-rho) psi1(e e' rho): 0
+trial 2 (b) psi1(rho e t): 0
+trial 3 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 3 (a-rho) psi1(e e' rho): 0
+trial 3 (b) psi1(rho e t): 0
+trial 4 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 4 (a-rho) psi1(e e' rho): 0
+trial 4 (b) psi1(rho e t): 0
+trial 5 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 5 (a-rho) psi1(e e' rho): 0
+trial 5 (b) psi1(rho e t): 0
+trial 6 (a) psi1(e e' M q_j): via e: 0   via e': 0
+trial 6 (a-rho) psi1(e e' rho): 0
+trial 6 (b) psi1(rho e t): 0

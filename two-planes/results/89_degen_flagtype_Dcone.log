@@ -1,0 +1,7 @@
+[flagtype, Dcone, seed 2, EMAX 4] dim I_Z0(d): [12, 62, 215]  h(d): [24, 58, 115]
+   generator degrees: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3]
+   dim Hom(I,S/I)_0 = 57
+   codim T_X L_Z0 = 8
+   T V_Z ⊂ T L_Z0: True
+   T L_Z0 ⊂ ker φ2 entirely (no μ determined)
+   Mp rank: 2

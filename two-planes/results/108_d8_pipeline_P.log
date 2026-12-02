@@ -1,0 +1,9 @@
+[p=1000003 seed=2] Π1: ψ unique from 8400 Griffiths equations; system consistent
+[p=1000003 seed=2] Π2: ψ unique from 8400 Griffiths equations; system consistent
+   E-systems consistent (i.e. φ1(P E1) = φ2(P E2) = <J,P|ℓ> holds): True
+   λ-structure II = λ(λ-1)κ (λ=-1 vs 2): True;  nonzero components 0/28;  mismatches with the closed formula: 0  ->  EQUAL
+   X smooth along Π1 (complete intersection Artinian, (S/(h))_6 = 0): True
+   X smooth along Π2 (complete intersection Artinian, (S/(h))_6 = 0): True
+   det M(t) mod p ≡ 0: True;  <J, adj M_ji> ≡ 0 mod p for all i,j: True
+   rank dΦ (λ = 2) = 19
+   rank dΦ (λ = -1) = 19

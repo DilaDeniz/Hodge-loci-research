@@ -1,0 +1,14 @@
+d=4 m=3: c_quad=26  genuine count=26  min fake bound=43 at (k=4,kappa=5)  -> fake strata too small
+     all (k,kappa,bound): [(2, 5, 69), (3, 5, 59), (3, 6, 84), (4, 5, 43), (4, 6, 67), (4, 7, 93), (5, 5, 26), (5, 6, 49), (5, 7, 74), (5, 8, 101)]
+d=4 m=4: c_quad=61  genuine count=61  min fake bound=95 at (k=5,kappa=6)  -> fake strata too small
+     all (k,kappa,bound): [(2, 6, 177), (3, 6, 157), (3, 7, 201), (4, 6, 128), (4, 7, 171), (4, 8, 216), (5, 6, 95), (5, 7, 137), (5, 8, 181), (5, 9, 227), (6, 6, 61), (6, 7, 102), (6, 8, 145), (6, 9, 190), (6, 10, 237)]
+d=5 m=3: c_quad=62  genuine count=62  min fake bound=104 at (k=4,kappa=5)  -> fake strata too small
+     all (k,kappa,bound): [(2, 5, 176), (3, 5, 144), (3, 6, 194), (4, 5, 104), (4, 6, 153), (4, 7, 204), (5, 5, 62), (5, 6, 110), (5, 7, 160), (5, 8, 212)]
+d=6 m=2: c_quad=32  genuine count=32  min fake bound=58 at (k=3,kappa=4)  -> fake strata too small
+     all (k,kappa,bound): [(2, 4, 79), (3, 4, 58), (3, 5, 90), (4, 4, 32), (4, 5, 63), (4, 6, 96)]
+d=7 m=2: c_quad=47  genuine count=47  min fake bound=86 at (k=3,kappa=4)  -> fake strata too small
+     all (k,kappa,bound): [(2, 4, 120), (3, 4, 86), (3, 5, 131), (4, 4, 47), (4, 5, 91), (4, 6, 137)]
+d=6 m=3: c_quad=111  genuine count=111  min fake bound=189 at (k=4,kappa=5)  -> fake strata too small
+     all (k,kappa,bound): [(2, 5, 326), (3, 5, 264), (3, 6, 350), (4, 5, 189), (4, 6, 274), (4, 7, 361), (5, 5, 111), (5, 6, 195), (5, 7, 281), (5, 8, 369)]
+d=4 m=5: c_quad=120  genuine count=120  min fake bound=178 at (k=6,kappa=7)  -> fake strata too small
+     all (k,kappa,bound): [(2, 7, 364), (3, 7, 333), (3, 8, 403), (4, 7, 288), (4, 8, 357), (4, 9, 428), (5, 7, 235), (5, 8, 303), (5, 9, 373), (5, 10, 445), (6, 7, 178), (6, 8, 245), (6, 9, 314), (6, 10, 385), (6, 11, 458), (7, 7, 120), (7, 8, 186), (7, 9, 254), (7, 10, 324), (7, 11, 396), (7, 12, 470)]

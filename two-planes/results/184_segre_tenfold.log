@@ -1,0 +1,16 @@
+dim B_2 = 48  (C[Z]_2 = 60)
+dim B_3 = 80  (C[Z]_3 = 200)
+dim B_4 = 51  (C[Z]_4 = 525)
+dim B_5 = 12  (C[Z]_5 = 1176)
+dim B_6 = 1  (C[Z]_6 = 2352)
+dim B_7 = 0  (C[Z]_7 = 4320)
+codim T_X V_Z = dim B_3 = 80;  codim T_X NL([Z]) = rank of the pairing = 80
+Hilbert function of A_[Z]: [1, 12, 48, 80, 48, 12, 1]
+dim B_2 = 48  (C[Z]_2 = 60)
+dim B_3 = 80  (C[Z]_3 = 200)
+dim B_4 = 51  (C[Z]_4 = 525)
+dim B_5 = 12  (C[Z]_5 = 1176)
+dim B_6 = 1  (C[Z]_6 = 2352)
+dim B_7 = 0  (C[Z]_7 = 4320)
+codim T_X V_Z = dim B_3 = 80;  codim T_X NL([Z]) = rank of the pairing = 80
+Hilbert function of A_[Z]: [1, 12, 48, 80, 48, 12, 1]

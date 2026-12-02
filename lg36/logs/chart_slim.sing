@@ -1,0 +1,8 @@
+// hyperplane H: z0 = 2*z1 - z2 + z3 + 3*z5 - 2*z8 + z11 - z13 ; chart: z0 = 1 + same
+ring S=32003,(z0,z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13),dp;
+< "../lg_f_seed1.sing";
+ideal J=jacob(f);
+ring T=32003,(z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13),dp;
+poly lin=2*z1-z2+z3+3*z5-2*z8+z11-z13;
+map ch=S,1+lin,z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13;
+int t=timer; ideal G=slimgb(ch(J)); "CHART-slimgb (no singular point off H iff G=1):"; size(G); G[1]; "sec:"; timer-t; quit;

@@ -1,0 +1,11 @@
+Hilbert function of W: h(2), h(3), h(4) = [27, 64, 125] (expect 27, 64, 125)
+linear syzygies: 16
+dim Hom(I_W, S/I_W)_0 = H^0(N_W) = 55 (expect 55)
+dim T_X L_W = 111,  codim = 9
+codim of I_W(4) + J_4 in S_4: 1   (1 => φ_W is determined)
+codim T_X NL([W]) = 8   (h^(4,2) = 8;  typical Hodge locus <=> 8)
+T_X L_W ⊂ T_X NL([W]): yes
+
+real	0m0.502s
+user	0m0.476s
+sys	0m0.024s

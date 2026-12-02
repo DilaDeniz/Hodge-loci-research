@@ -1,0 +1,11 @@
+[EF7 seed 1] generators: 43 ; degrees [2, 3]
+   h_Z(2) = 31   h_Z(3) = 82   h_Z(4) = 173   (0s)
+   cubics ⊃ Z ∪ P: 20-dim
+   X smooth (74s)
+   codim(I_Z(4) + J_4) = 1
+   R(Z,P) = 3/8  ->  Z_p^2 = -8,  Z^2 = 40,  D = (d^2 - 3Z^2)/2 = 12
+   codim T_X NL([Z]) = 6
+
+real	1m25.970s
+user	1m24.124s
+sys	0m1.639s

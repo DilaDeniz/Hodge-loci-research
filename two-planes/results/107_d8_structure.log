@@ -1,0 +1,12 @@
+(S1) disc(J) / Res(q8, q9) = 16
+(S2) kernel-type point 0: all 13 components of κ vanish: True;  rank of the Jacobian of κ (24 binary coordinates) = 7
+(S2) kernel-type point 1: all 13 components of κ vanish: True;  rank of the Jacobian of κ (24 binary coordinates) = 7
+(S2) kernel-type point 2: all 13 components of κ vanish: True;  rank of the Jacobian of κ (24 binary coordinates) = 7
+(S3) point 0: rank [M6 M7] = 2 (common cokernel iff 2), rank [M6; M7] = 2 (common kernel iff 2)
+(S3) point 1: rank [M6 M7] = 2 (common cokernel iff 2), rank [M6; M7] = 2 (common kernel iff 2)
+(S3) point 2: rank [M6 M7] = 2 (common cokernel iff 2), rank [M6; M7] = 2 (common kernel iff 2)
+(S4) kernel + cokernel + det N' ⊥ J (symbolic in the remaining entries) => all 13 components of κ vanish: True
+
+real	0m22.222s
+user	0m22.026s
+sys	0m0.060s

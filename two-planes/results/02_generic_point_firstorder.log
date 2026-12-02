@@ -1,0 +1,15 @@
+codim T NL(Π1) = 4  (expected 4)
+codim T NL(Π1)∩T NL(Π2) = 8  (expected 8)
+  λ=1: codim T NL(Π1+λΠ2) = 7
+  λ=-1: codim T NL(Π1+λΠ2) = 7
+  λ=2: codim T NL(Π1+λΠ2) = 7
+  λ=0.5: codim T NL(Π1+λΠ2) = 7
+  λ=-3: codim T NL(Π1+λΠ2) = 7
+  λ=7: codim T NL(Π1+λΠ2) = 7
+  det(L): |conditions of NL(Π1+1Π2) applied| = 2.65e-14   |both| = 1.31e+00
+  det(L): |conditions of NL(Π1+-1Π2) applied| = 1.86e+00   |both| = 1.31e+00
+  det(L): |conditions of NL(Π1+2Π2) applied| = 9.29e-01   |both| = 1.31e+00
+
+real	0m9.638s
+user	0m10.027s
+sys	0m0.032s

@@ -1,0 +1,11 @@
+[W, seed 1, EMAX 4] dim I_Z(d), d=2..4: [9, 56, 205]  h_Z(d): [27, 64, 125]
+   minimal generator degrees: [2, 2, 2, 2, 2, 2, 2, 2, 2]
+   syzygies in degree 3: 16
+   syzygies in degree 4: 119
+   dim Hom(I_Z, S/I_Z)_0 = 55
+   codim T_X L_Z = 9
+   codim T_X NL([W]) = 8;  T L_Z ⊂ T NL: yes;  codim(T L_Z + T NL) = 8
+
+real	0m8.945s
+user	0m8.845s
+sys	0m0.052s

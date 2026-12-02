@@ -1,0 +1,43 @@
+d=4 k=2 c=2 seed=1: rank M1=6 M2=6  codim TV_Z=12  rank dPhi_lam=11  dim coker=10 (common 10)  M_p=[[29724, 23406], [362493, 310787]]
+   lambda-family mod TV_Z: dim 1;  II(lambda) = [l^3, l^2, l, 1] coefficients per cokernel P:
+      (0, 463911, 463911, 0)
+      (0, 435248, 435248, 0)
+      (0, 0, 0, 0)
+      (0, 35966, 35966, 0)
+      (0, 889986, 889986, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 692005, 692005, 0)
+      (0, 0, 0, 0)
+   invariance under TV_Z at lambda=152747: True  (1s)
+d=4 k=2 c=2 seed=2: rank M1=6 M2=6  codim TV_Z=12  rank dPhi_lam=11  dim coker=10 (common 10)  M_p=[[37470, 28778], [534948, 900691]]
+   lambda-family mod TV_Z: dim 1;  II(lambda) = [l^3, l^2, l, 1] coefficients per cokernel P:
+      (0, 979886, 979886, 0)
+      (0, 585817, 585817, 0)
+      (0, 0, 0, 0)
+      (0, 980862, 980862, 0)
+      (0, 18042, 18042, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 737723, 737723, 0)
+      (0, 0, 0, 0)
+   invariance under TV_Z at lambda=609384: True  (1s)
+d=4 k=2 c=2 seed=3: rank M1=6 M2=6  codim TV_Z=12  rank dPhi_lam=11  dim coker=10 (common 10)  M_p=[[245713, 704025], [965841, 896769]]
+   lambda-family mod TV_Z: dim 1;  II(lambda) = [l^3, l^2, l, 1] coefficients per cokernel P:
+      (0, 636057, 636057, 0)
+      (0, 167204, 167204, 0)
+      (0, 0, 0, 0)
+      (0, 163122, 163122, 0)
+      (0, 95957, 95957, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 0, 0, 0)
+      (0, 228476, 228476, 0)
+      (0, 0, 0, 0)
+   invariance under TV_Z at lambda=155370: True  (1s)
+
+real	0m1.978s
+user	0m1.931s
+sys	0m0.024s

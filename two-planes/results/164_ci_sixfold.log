@@ -1,0 +1,6 @@
+c=4 seed=1: 36 cokernel components, II = l (l a + b): constant/cubic terms vanish: True; rank(a, b) = 2  -> II(lambda) != 0 for every lambda != 0: True
+c=3 seed=1: II = l(l-1) kappa in all 36 components: True; kappa nonzero in 10 components
+c=2 seed=1: II = l(l+1) Q in all components: True; 20 nonzero components; resultant of two of them = 453972 (nonzero: True)
+c=4 seed=2: 36 cokernel components, II = l (l a + b): constant/cubic terms vanish: True; rank(a, b) = 2  -> II(lambda) != 0 for every lambda != 0: True
+c=3 seed=2: II = l(l-1) kappa in all 36 components: True; kappa nonzero in 10 components
+c=2 seed=2: II = l(l+1) Q in all components: True; 20 nonzero components; resultant of two of them = 883126 (nonzero: True)

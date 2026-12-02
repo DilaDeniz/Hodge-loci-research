@@ -1,0 +1,11 @@
+[scroll122, seed 1] Hilbert function h(2), h(3), h(4) = [26, 60, 115]
+   syzygies in degree 3: 20
+   dim Hom(I,S/I)_0 = H^0(N_Z) = 52
+   codim T_X L_Z = 8
+   codim(I_Z(4) + J_4) = 1
+   codim T_X NL([Z]) = 8   (h^(4,2) = 8)
+   T_X L_Z ⊂ T_X NL([Z]): yes
+
+real	0m1.578s
+user	0m1.507s
+sys	0m0.028s

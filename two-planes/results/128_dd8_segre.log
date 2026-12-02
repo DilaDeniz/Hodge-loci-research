@@ -1,0 +1,16 @@
+mode segre: codim (I_T(5) + J_5) = 1   (4s)
+   rank S_3 x S_2 -> C: 26  (codim of T NL([T]));   rank S_4 x S_1 -> C: 9
+(S) f in I_S: True;  codim (I_S(5) + J_5) = 1
+    phi_T0 proportional to phi_S: True
+    codim (I_S + J)_3 = 27
+total 8s
+mode segre: codim (I_T(5) + J_5) = 1   (4s)
+   rank S_3 x S_2 -> C: 26  (codim of T NL([T]));   rank S_4 x S_1 -> C: 9
+(S) f in I_S: True;  codim (I_S(5) + J_5) = 1
+    phi_T0 proportional to phi_S: True
+    codim (I_S + J)_3 = 27
+total 7s
+
+real	0m15.379s
+user	0m14.700s
+sys	0m0.570s

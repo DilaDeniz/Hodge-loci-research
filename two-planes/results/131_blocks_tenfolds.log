@@ -1,0 +1,6 @@
+a = 2, b = 2: 12 variables (cubic 10-fold);  Hilbert function of S/I in degrees 1,2,3: [10, 35, 52];  J_2 in I_2: True;  codim of the family = 52
+a = 3, b = 0: 12 variables (cubic 10-fold);  Hilbert function of S/I in degrees 1,2,3: [12, 51, 88];  J_2 in I_2: True;  codim of the family = 88
+
+real	0m0.361s
+user	0m0.323s
+sys	0m0.032s

@@ -1,0 +1,12 @@
+X* smooth: True
+codim T NL(Π1) = 4  codim T V_Z = 8
+   λ' = 1: codim T NL = 7
+   λ' = -1: codim T NL = 7
+   λ' = 2: codim T NL = 7
+   λ' = 5: codim T NL = 7
+   λ' = 7: codim T NL = 7
+R(Π1,Π2) = 1/64 (1/64 <=> planes meet in a point)
+
+real	1m27.581s
+user	1m25.599s
+sys	0m1.671s

@@ -1,0 +1,11 @@
+[16:10:03] 90_cg_validate_planes: python3 validate_cg.py 0
+[16:11:29] 91_cg_validate_flag_k0: python3 validate_flag.py 0 1
+[16:12:56] 91_cg_validate_flag_k1: python3 validate_flag.py 1 1
+[16:14:24] 91_cg_validate_flag_k3: python3 validate_flag.py 3 1
+[16:15:51] 92_rank2_flag_section: python3 rank2_test.py 1
+[16:17:18] 93_split_flag_s1: python3 split_flag.py 1
+[16:19:09] 93_split_flag_s2: python3 split_flag.py 2
+[16:21:00] 94_xstar_rank: python3 xstar_rank.py 3
+[16:22:28] 95_xstar_pipeline_s1: python3 exact_independent_xstar.py 1000000007 1 xstar
+[16:22:30] 95_xstar_pipeline_s2: python3 exact_independent_xstar.py 1000000007 2 xstar
+[16:22:32] 96_toric_cells: python3 toric_inspect.py

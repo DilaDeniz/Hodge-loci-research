@@ -1,0 +1,16 @@
+plane 1: c(p) = det N = 282508;  phi = s * localised sum with s = -1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = -1
+plane 2: c(p) = det N = 282508;  phi = s * localised sum with s = 1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = 1
+rank dPhi = 7, cokernel spanned by y2 x6: True
+kappa = 760838;  -det N / (3 s_1) = 760838;  equal: True;  kappa = det N / 3: True
+plane 1: c(p) = det N = 912161;  phi = s * localised sum with s = -1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = -1
+plane 2: c(p) = det N = 912161;  phi = s * localised sum with s = 1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = 1
+rank dPhi = 7, cokernel spanned by y2 x6: True
+kappa = 637388;  -det N / (3 s_1) = 637388;  equal: True;  kappa = det N / 3: True
+plane 1: c(p) = det N = 816887;  phi = s * localised sum with s = -1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = -1
+plane 2: c(p) = det N = 816887;  phi = s * localised sum with s = 1;  theta1(x6 G) = s'/3 * sum G/(h6^2 c), s' = 1
+rank dPhi = 7, cokernel spanned by y2 x6: True
+kappa = 605630;  -det N / (3 s_1) = 605630;  equal: True;  kappa = det N / 3: True
+
+real	0m0.718s
+user	0m0.663s
+sys	0m0.034s

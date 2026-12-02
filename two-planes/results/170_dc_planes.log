@@ -1,0 +1,16 @@
+double covers of P^(2k) branched in degree 2e, split k-planes meeting in P^(k-c):
+   e=2 k=1 c=1: h^(k+1,k-1)=0, codim TV_Z=0, rank dPhi=0;  formula 0 / 0;  computed 0 / 0  (lambda_c=1)   agree: True
+   e=3 k=1 c=1: h^(k+1,k-1)=1, codim TV_Z=2, rank dPhi=1;  formula 1 / 1;  computed 1 / 1  (lambda_c=1)   agree: True
+   e=4 k=1 c=1: h^(k+1,k-1)=3, codim TV_Z=4, rank dPhi=3;  formula 1 / 1;  computed 1 / 1  (lambda_c=1)   agree: True
+   e=2 k=2 c=1: h^(k+1,k-1)=5, codim TV_Z=6, rank dPhi=4;  formula 2 / 2;  computed 2 / 2  (lambda_c=1)   agree: True
+   e=2 k=2 c=2: h^(k+1,k-1)=5, codim TV_Z=6, rank dPhi=5;  formula 1 / 1;  computed 1 / 1  (lambda_c=-1)   agree: True
+   e=3 k=2 c=1: h^(k+1,k-1)=70, codim TV_Z=23, rank dPhi=21;  formula 2 / 3;  computed 2 / 3  (lambda_c=1)   agree: True
+   e=3 k=2 c=2: h^(k+1,k-1)=70, codim TV_Z=24, rank dPhi=24;  formula 0 / 0;  computed 0 / 0  (lambda_c=-1)   agree: True
+   e=4 k=2 c=1: h^(k+1,k-1)=325, codim TV_Z=46, rank dPhi=45;  formula 1 / 3;  computed 1 / 3  (lambda_c=1)   agree: True
+   e=2 k=3 c=1: h^(k+1,k-1)=77, codim TV_Z=23, rank dPhi=21;  formula 2 / 5;  computed 2 / 5  (lambda_c=1)   agree: True
+   e=2 k=3 c=2: h^(k+1,k-1)=77, codim TV_Z=26, rank dPhi=25;  formula 1 / 1;  computed 1 / 1  (lambda_c=-1)   agree: True
+   e=2 k=3 c=3: h^(k+1,k-1)=77, codim TV_Z=26, rank dPhi=26;  formula 0 / 0;  computed 0 / 0  (lambda_c=1)   agree: True
+   e=3 k=3 c=1: h^(k+1,k-1)=2415, codim TV_Z=92, rank dPhi=92;  formula 0 / 6;  computed 0 / 6  (lambda_c=1)   agree: True
+   e=2 k=4 c=1: h^(k+1,k-1)=882, codim TV_Z=57, rank dPhi=57;  formula 0 / 9;  computed 0 / 9  (lambda_c=1)   agree: True
+   e=2 k=4 c=2: h^(k+1,k-1)=882, codim TV_Z=67, rank dPhi=67;  formula 0 / 1;  computed 0 / 1  (lambda_c=-1)   agree: True
+   e=2 k=4 c=3: h^(k+1,k-1)=882, codim TV_Z=70, rank dPhi=70;  formula 0 / 0;  computed 0 / 0  (lambda_c=1)   agree: True

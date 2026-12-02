@@ -1,0 +1,38 @@
+# join pieces: B vanishes above sigma and agrees with A up to degree d; join test on quartic eightfolds (cycle_criterion.py)
+d=3 2m=10 Seg(1,4): B = [1, 10, 33, 48, 33, 10, 1], dim B_(sigma+1) = 0; codim T V_Z = 48, codim T NL = 48 -> COMPONENT; A_[Z] = [1, 10, 33, 48, 33, 10, 1]
+d=3 2m=10 Seg(2,3): B = [1, 12, 48, 80, 51, 12, 1], dim B_(sigma+1) = 0; codim T V_Z = 80, codim T NL = 80 -> COMPONENT; A_[Z] = [1, 12, 48, 80, 48, 12, 1]
+d=4 2m=6 Seg(1,2): B = [1, 6, 18, 32, 39, 32, 18, 6, 1], dim B_(sigma+1) = 0; codim T V_Z = 39, codim T NL = 39 -> COMPONENT; A_[Z] = [1, 6, 18, 32, 39, 32, 18, 6, 1]
+d=4 2m=6 Seg(1,1,1): B = [1, 8, 27, 56, 71, 56, 29, 8, 1], dim B_(sigma+1) = 0; codim T V_Z = 71, codim T NL = 71 -> COMPONENT; A_[Z] = [1, 8, 27, 56, 71, 56, 27, 8, 1]
+d=4 2m=8 S(0,1,1,1): B = [1, 7, 25, 56, 89, 103, 89, 56, 25, 7, 1], dim B_(sigma+1) = 0; codim T V_Z = 89, codim T NL = 89 -> COMPONENT; A_[Z] = [1, 7, 25, 56, 89, 103, 89, 56, 25, 7, 1]
+# quartic sixfold scan
+d=4 2m=6 P3: B = [1, 4, 10, 16, 19, 16, 10, 4, 1]; codim T V_Z = 19, codim T NL = 19 -> COMPONENT; A_[Z] = [1, 4, 10, 16, 19, 16, 10, 4, 1]
+d=4 2m=6 Seg(1,2): B = [1, 6, 18, 32, 39, 32, 18, 6, 1]; codim T V_Z = 39, codim T NL = 39 -> COMPONENT; A_[Z] = [1, 6, 18, 32, 39, 32, 18, 6, 1]
+d=4 2m=6 S(1,1,2): B = [1, 7, 22, 42, 51, 41, 22, 7, 1]; codim T V_Z = 51, codim T NL = 50 -> not a component (T NL bigger); A_[Z] = [1, 7, 22, 41, 50, 41, 22, 7, 1]
+d=4 2m=6 S(1,2,2): B = [1, 8, 26, 52, 63, 50, 26, 8, 1]; codim T V_Z = 63, codim T NL = 63 -> COMPONENT; A_[Z] = [1, 8, 26, 50, 63, 50, 26, 8, 1]
+d=4 2m=6 S(1,1,3): B = [1, 8, 26, 52, 65, 50, 26, 8, 1]; codim T V_Z = 65, codim T NL = 63 -> not a component (T NL bigger); A_[Z] = [1, 8, 26, 50, 63, 50, 26, 8, 1]
+d=4 2m=6 Seg(1,1,1): B = [1, 8, 27, 56, 71, 56, 29, 8, 1]; codim T V_Z = 71, codim T NL = 71 -> COMPONENT; A_[Z] = [1, 8, 27, 56, 71, 56, 27, 8, 1]
+d=4 2m=6 S(0,1,1): B = [1, 5, 14, 23, 27, 22, 13, 5, 1]; codim T V_Z = 27, codim T NL = 26 -> not a component (T NL bigger); A_[Z] = [1, 5, 13, 22, 26, 22, 13, 5, 1]
+d=4 2m=6 S(0,1,2): B = [1, 6, 18, 33, 40, 32, 18, 6, 1]; codim T V_Z = 40, codim T NL = 39 -> not a component (T NL bigger); A_[Z] = [1, 6, 18, 32, 39, 32, 18, 6, 1]
+d=4 2m=6 S(0,2,2): B = [1, 7, 22, 43, 53, 42, 23, 7, 1]; codim T V_Z = 53, codim T NL = 50 -> not a component (T NL bigger); A_[Z] = [1, 7, 22, 41, 50, 41, 22, 7, 1]
+d=4 2m=6 S(0,1,3): B = [1, 7, 22, 43, 54, 43, 23, 7, 1]; codim T V_Z = 54, codim T NL = 50 -> not a component (T NL bigger); A_[Z] = [1, 7, 22, 41, 50, 41, 22, 7, 1]
+d=4 2m=6 S(0,2,3): B = [1, 8, 26, 53, 66, 53, 29, 9, 2] -> dim B_sigma = 2 (criterion not applicable)
+d=4 2m=6 S(0,1,4): B = [1, 8, 26, 53, 68, 56, 29, 9, 2] -> dim B_sigma = 2 (criterion not applicable)
+d=4 2m=6 S(0,0,2): B = [1, 5, 14, 24, 29, 23, 13, 5, 1]; codim T V_Z = 29, codim T NL = 26 -> not a component (T NL bigger); A_[Z] = [1, 5, 13, 22, 26, 22, 13, 5, 1]
+d=4 2m=6 S(0,0,3): B = [1, 6, 18, 34, 43, 36, 18, 6, 1]; codim T V_Z = 43, codim T NL = 39 -> not a component (T NL bigger); A_[Z] = [1, 6, 18, 32, 39, 32, 18, 6, 1]
+d=4 2m=6 S(0,0,4): B = [1, 7, 22, 44, 57, 49, 28, 10, 4] -> dim B_sigma = 4 (criterion not applicable)
+d=4 2m=6 S(0,0,5): B = [1, 8, 26, 54, 71, 62, 42, 26, 21] -> dim B_sigma = 21 (criterion not applicable)
+# cubic tenfold cones
+d=3 2m=10 S(0,1,1,1,2): B = [1, 10, 34, 49, 33, 10, 1]; codim T V_Z = 49, codim T NL = 48 -> not a component (T NL bigger); A_[Z] = [1, 10, 33, 48, 33, 10, 1]
+d=3 2m=10 S(0,1,1,2,2): B = [1, 11, 40, 59, 39, 11, 1]; codim T V_Z = 59, codim T NL = 56 -> not a component (T NL bigger); A_[Z] = [1, 11, 38, 56, 38, 11, 1]
+d=3 2m=10 S(0,1,1,1,3): B = [1, 11, 40, 62, 39, 11, 1]; codim T V_Z = 62, codim T NL = 56 -> not a component (T NL bigger); A_[Z] = [1, 11, 38, 56, 38, 11, 1]
+d=3 2m=10 S(0,1,2,2,2): B = [1, 12, 46, 69, 46, 13, 2] -> dim B_sigma = 2 (criterion not applicable)
+d=3 2m=10 S(0,1,1,2,3): B = [1, 12, 46, 71, 46, 13, 2] -> dim B_sigma = 2 (criterion not applicable)
+d=3 2m=10 S(0,0,1,1,1): B = [1, 8, 23, 32, 23, 8, 1]; codim T V_Z = 32, codim T NL = 32 -> COMPONENT; A_[Z] = [1, 8, 23, 32, 23, 8, 1]
+d=3 2m=10 S(0,0,1,1,2): B = [1, 9, 29, 41, 27, 9, 1]; codim T V_Z = 41, codim T NL = 38 -> not a component (T NL bigger); A_[Z] = [1, 9, 27, 38, 27, 9, 1]
+d=3 2m=10 S(0,0,1,2,2): B = [1, 10, 35, 52, 33, 10, 1]; codim T V_Z = 52, codim T NL = 48 -> not a component (T NL bigger); A_[Z] = [1, 10, 33, 48, 33, 10, 1]
+d=3 2m=10 S(0,0,0,1,1): B = [1, 7, 18, 21, 15, 6, 1]; codim T V_Z = 21, codim T NL = 20 -> not a component (T NL bigger); A_[Z] = [1, 6, 15, 20, 15, 6, 1]
+d=3 2m=10 S(0,0,0,1,2): B = [1, 8, 24, 33, 23, 8, 1]; codim T V_Z = 33, codim T NL = 32 -> not a component (T NL bigger); A_[Z] = [1, 8, 23, 32, 23, 8, 1]
+# block pieces: the twisted cubic on a cubic surface (B larger than A); cubic scrolls on cubic fourfolds
+d=3 2m=2 S(3): B = [1, 4, 3], dim B_(sigma+1) = 0 -> dim B_sigma = 3 (criterion not applicable)
+d=3 2m=4 S(1,2): B = [1, 5, 6, 1], dim B_(sigma+1) = 0; codim T V_Z = 1, codim T NL = 1 -> COMPONENT; A_[Z] = [1, 5, 5, 1]
+d=3 2m=4 S(0,3): B = [1, 5, 7, 1], dim B_(sigma+1) = 0; codim T V_Z = 1, codim T NL = 1 -> COMPONENT; A_[Z] = [1, 5, 5, 1]

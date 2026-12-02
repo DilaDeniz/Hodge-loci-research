@@ -1,0 +1,11 @@
+S(1, 2, 2): spans P^7, deg 5, Z^2 = -3, d^2-3Z^2 = 34 (=2Db^2), h0(O(3)) = 60, dim Hilb = 52, expected codim L_Z = 8
+S(1, 1, 3): spans P^7, deg 5, Z^2 = -3, d^2-3Z^2 = 34 (=2Db^2), h0(O(3)) = 60, dim Hilb = 50, expected codim L_Z = 10
+S(0, 2, 3): spans P^7, deg 5, Z^2 = -3, d^2-3Z^2 = 34 (=2Db^2), h0(O(3)) = 60, dim Hilb = 49, expected codim L_Z = 11
+S(0, 1, 4): spans P^7, deg 5, Z^2 = -3, d^2-3Z^2 = 34 (=2Db^2), h0(O(3)) = 60, dim Hilb = 47, expected codim L_Z = 13
+S(1, 1, 2): spans P^6, deg 4, Z^2 = -4, d^2-3Z^2 = 28 (=2Db^2), h0(O(3)) = 50, dim Hilb = 52, expected codim L_Z = -2
+S(1, 1, 1): spans P^5, deg 3, Z^2 = -5, d^2-3Z^2 = 24 (=2Db^2), h0(O(3)) = 40, dim Hilb = 52, expected codim L_Z = -12
+{8: [(-1, 0), (0, -1)], 14: [(-1, -1), (1, 1)], 18: [(-1, 1), (1, -1)], 36: [(-2, -1), (-1, -2)], 44: [(-2, 1), (-1, 2)], 74: [(-3, -1), (-1, -3)], 86: [(-3, 1), (-1, 3)], 92: [(-3, -2), (-2, -3)], 116: [(-3, 2), (-2, 3)]}
+
+real	0m1.458s
+user	0m1.417s
+sys	0m0.028s

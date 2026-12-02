@@ -1,0 +1,7 @@
+check sum M_ij df/dM_ij = 3f: True
+polar cubics tr(C adj M), M 4x4 on P^7: dim of tangent space of the family = 113, codimension = 7;  number of cubics through T20 = 16
+   J_3 inside the tangent space: True
+
+real	0m0.156s
+user	0m0.143s
+sys	0m0.012s

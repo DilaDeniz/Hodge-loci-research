@@ -1,0 +1,4 @@
+seed 3: kappa at the point of D: 0
+   kappa/det N reconstructed with degree 3 (20 points, kernel 4): value at t = 0 is 666669 = 1/3: True; kappa/det N constant along the line: True -> kappa = det N / 3, first-order vanishing: True
+seed 5: kappa at the point of D: 0
+   kappa/det N reconstructed with degree 3 (20 points, kernel 4): value at t = 0 is 666669 = 1/3: True; kappa/det N constant along the line: True -> kappa = det N / 3, first-order vanishing: True

@@ -1,0 +1,54 @@
+== P (Pfaffian 6x6, cubic fourfold): N=6 d=3 ranks (6,6) sigma=3  delta^2=f*I: True
+  even t=  0: dim E=    72  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=   432  H^ev=    6  image of S_t=    6
+  even t=  2: dim E=  1512  H^ev=    6  image of S_t=    6
+  even t=  3: dim E=  4032  H^ev=    1  image of S_t=    1
+  odd  t= -2: dim E=    36  H^odd=    0
+  odd  t= -1: dim E=   252  H^odd=    0
+  odd  t=  0: dim E=   972  H^odd=    0
+   Hilbert function of End^ev: [1, 6, 6, 1]   odd: [0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: True   symmetric about sigma: True   PURE: True   (60.3s)
+   expected A_tau: [1, 6, 6, 1]  match: True
+
+   (Serre duality, N=6 even: H^ev_4 = (H^ev_{-1})^* = 0, H^odd_t = (H^odd_{-t})^* for t=1,2)
+== control x^2*x^2 (one variable): N=1 d=4 ranks (1,1) sigma=None  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  2: dim E=     2  H^ev=    0  image of S_t=    0
+  even t=  3: dim E=     2  H^ev=    0  image of S_t=    0
+  odd  t= -4: dim E=     0  H^odd=    0
+  odd  t= -3: dim E=     0  H^odd=    0
+  odd  t= -2: dim E=     2  H^odd=    1
+  odd  t= -1: dim E=     2  H^odd=    1
+  odd  t=  0: dim E=     2  H^odd=    0
+  odd  t=  1: dim E=     2  H^odd=    0
+  odd  t=  2: dim E=     2  H^odd=    0
+  odd  t=  3: dim E=     2  H^odd=    0
+   Hilbert function of End^ev: [1, 1, 0, 0]   odd: [0, 0, 1, 1, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: False   symmetric about sigma: False   PURE: False   (0.0s)
+
+== control x^2*x^3 (one variable): N=1 d=5 ranks (1,1) sigma=None  delta^2=f*I: True
+  even t=  0: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  1: dim E=     2  H^ev=    1  image of S_t=    1
+  even t=  2: dim E=     2  H^ev=    0  image of S_t=    0
+  even t=  3: dim E=     2  H^ev=    0  image of S_t=    0
+  even t=  4: dim E=     2  H^ev=    0  image of S_t=    0
+  odd  t= -5: dim E=     0  H^odd=    0
+  odd  t= -4: dim E=     0  H^odd=    0
+  odd  t= -3: dim E=     1  H^odd=    0
+  odd  t= -2: dim E=     2  H^odd=    1
+  odd  t= -1: dim E=     2  H^odd=    1
+  odd  t=  0: dim E=     2  H^odd=    0
+  odd  t=  1: dim E=     2  H^odd=    0
+  odd  t=  2: dim E=     2  H^odd=    0
+  odd  t=  3: dim E=     2  H^odd=    0
+  odd  t=  4: dim E=     2  H^odd=    0
+   Hilbert function of End^ev: [1, 1, 0, 0, 0]   odd: [0, 0, 0, 1, 1, 0, 0, 0, 0, 0]
+   cyclic (S onto End^ev): True   odd part zero: False   symmetric about sigma: False   PURE: False   (0.0s)
+
+SUMMARY (pure blocks):
+  P (Pfaffian 6x6, cubic fourfold)         pure = True
+
+real	1m1.218s
+user	0m57.887s
+sys	0m1.762s

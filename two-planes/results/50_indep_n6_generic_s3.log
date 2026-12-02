@@ -1,0 +1,16 @@
+seed 3 [generic] Π1: ψ unknowns 456, rank 456 (unique), consistency residual 1.5e-11
+seed 3 [generic] Π2: ψ unknowns 456, rank 456 (unique), consistency residual 1.8e-14
+   dim T V_Z = 112 (expect 112),  residuals |S E1 - rhs| = 1.1e-15
+   κ = -9.000000e+00   |κ|/scale = 1.04e+00   λ=1 identity |κ + (c-2b1)|/scale = 1.1e-10
+   single-cycle identities: |ψ2(x7E1²)|/scale = 2.1e-15, |ψ1(x7E2²)|/scale = 3.1e-11
+   well-defined mod T V_Z: |κ(E+u) - κ(E)|/scale = 6.6e-12
+   λ=   1: II = -7.136514e-10   II / (λ(λ-1)κ) = nan
+   λ=  -1: II = -1.800000e+01   II / (λ(λ-1)κ) = 1.000000
+   λ=   2: II = -1.800000e+01   II / (λ(λ-1)κ) = 1.000000
+   λ= 0.5: II = +2.250000e+00   II / (λ(λ-1)κ) = 1.000000
+   λ=  -3: II = -1.080000e+02   II / (λ(λ-1)κ) = 1.000000
+   det M = +36.000    κ / det M = -2.500000e-01
+
+real	0m13.902s
+user	0m15.077s
+sys	0m0.088s

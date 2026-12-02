@@ -1,0 +1,544 @@
+% ---------------------------------------------------------------------------
+%  Section for NOTE.tex (v3.7): Conjecture B, first rungs.
+%  Environments used: numthm, numprop, lemma, cor, defn, rem (shared counter),
+%  conjBone (starred, "Conjecture B_1").  Bibliography keys at the end.
+%  Code and logs: code/conjB/*.py (run_all.sh), results/conjB/01--12_*.log
+% ---------------------------------------------------------------------------
+\section{Conjecture B, first rungs: linear normal form, fake strata and the ladder}\label{sec:conjB-rungs}
+
+This section climbs the first two rungs of Conjecture~B. The base rung is the
+\emph{linear cycles conjecture}: the components of smallest codimension are the
+loci of hypersurfaces containing an $m$-plane. Fake linear cycles
+\cite{DV-fake,DV-join} show that the Zariski tangent space alone cannot decide this.
+We settle it with three ingredients: a normal form for every class of linear type,
+a dimension count showing that the fake strata are too small, and an order-ideal model
+at points where the Jacobian ideal satisfies the Eisenbud--Green--Harris property, which
+turns the top of the Gorenstein algebra into information about its degree-one part.
+The same mechanism then gives a codimension floor for every rung (the ladder) and the
+complete algebra of the second rung (quadric cycles).
+
+Near the Fermat point the inequality $\operatorname{codim}\ge c_{\mathrm{lin}}$ goes back to Movasati
+\cite{Mov-GM}, the characterization of the components through the Fermat point to
+\cite{Vil-small,DV-fake}, and Otwinowska observed that EGH implies the tangent-space bound
+\cite{Otw02}. The results below extend the characterization from the Fermat point to a
+dense open set containing every hypersurface with split Jacobian ideal, including all the
+hypersurfaces on which \cite{DV-join} construct fake linear cycles.
+
+\paragraph{Notation.}
+$X=V(f)\subset\mathbb P^{2m+1}$ is smooth of degree $d\ge 3$, $S=\mathbb C[x_1,\dots,x_N]$ with
+$N=2m+2$, $e=d-1$, $\sigma=(m+1)(d-2)$ and $R=S/J_f$. For a nonzero class
+$\tau\in H^{m,m}_{\mathrm{prim}}(X)$ we write $I_\tau$ for its Gorenstein ideal
+(Lemma~6), $A_\tau=S/I_\tau$ and $h_\tau$ for its Hilbert function: $A_\tau$ is Artinian
+Gorenstein with socle degree $\sigma$, $J_f\subset I_\tau$, and $T_X\mathrm{NL}(\tau)=(I_\tau)_d$, so
+every component of the Hodge locus through $X$ carrying $\tau$ has codimension at least
+$h_\tau(d)$. Put $[k]=1+t+\dots+t^{k-1}$ and
+\[
+ c_{\mathrm{lin}}=[t^d]\,[e]^{m+1}=\binom{m+d}{m}-(m+1)^2,\qquad
+ c_{\mathrm{quad}}=[t^d]\,[2][e-1][e]^{m}.
+\]
+$U_d$ is the space of smooth forms and $L\subset U_d$ the locus of hypersurfaces
+containing an $m$-plane. The region of validity is
+\[
+ \mathcal R=\{d=3,\ m\ge 3\}\cup\{d\in\{4,5\},\ m\ge 2\}\cup\{d\ge 6,\ m\ge 1\},
+\]
+which contains every case of level $\ge 4$ and coincides with $d\ge 2+6/n$ ($n=2m$) except
+for quintic surfaces.
+
+\subsection{The linear rung: normal form}
+
+\begin{numthm}[Linear normal form]\label{thm:linnormal}
+Let $0\neq\tau\in H^{m,m}_{\mathrm{prim}}(X)$ (rational or not).
+\begin{enumerate}
+\item $h_\tau(1)\ge m+1$.
+\item $h_\tau(1)=m+1$ if and only if $I_\tau=(\ell_1,\dots,\ell_{m+1})+J_f$ for linear forms
+$\ell_i$. In that case (\emph{linear type}) let $P=\mathbb P(W)=V(\ell)\cong\mathbb P^m$ and
+$K=\{v\in\mathbb C^N:(\partial_vf)|_W=0\}$. Then $\dim K=m+1$; put $k_0=\dim(K\cap W)$.
+In coordinates $(x',x'',y',y'')$ with $W=\{y=0\}$, $K\cap W=\langle\partial_{x''}\rangle$,
+$K=\langle\partial_{x''},\partial_{y'}\rangle$ and $|x''|=|y''|=k_0$,
+\[
+ f=f_0(x')+\sum_{j=1}^{k_0}y''_j\,h_j(x',x'')+O(y^2),
+\]
+with $V(f_0)$ smooth and $(h_j|_{x'=0})$ a regular sequence. The section $X\cap P$ is the
+cone over $V(f_0)$ with vertex $\Lambda_\tau=\mathbb P(K\cap W)\cong\mathbb P^{k_0-1}$, and
+$\Lambda_\tau\subset X$.
+\item Conversely, every smooth $f$ of this form carries a class $\tau$, unique up to
+scalar, with $I_\tau=(y)+J_f$.
+\item $\tau$ is a multiple of $[P]_{\mathrm{prim}}$ if and only if $k_0=m+1$, if and only if $P\subset X$.
+\end{enumerate}
+\end{numthm}
+
+A class of linear type with $k_0\le m$ is called \emph{fake}. Let
+$F_{k_0}\subset U_d$ be the locus of $f$ carrying a class of linear type with invariant
+$k_0$; then $F_{m+1}=L$.
+
+\begin{proof}
+(1) Let $k=h_\tau(1)$, $\Pi=V((I_\tau)_1)\cong\mathbb P^{k-1}$ and write
+$A_\tau=\mathbb C[z_1,\dots,z_k]/I'$. The image $J'$ of $J_f$ is generated in degree $e$ and
+$V(J')=V(J_f)\cap\Pi=\emptyset$, so $J'_e$ contains a regular sequence $G$ of $k$ forms.
+$A_\tau$ is a quotient of the complete intersection $\mathbb C[z]/(G)$, whose top degree is
+$k(e-1)$. Hence $\sigma=(m+1)(e-1)\le k(e-1)$.
+
+(2) If $k=m+1$ the top degrees agree. Every nonzero ideal of the Gorenstein ring
+$\mathbb C[z]/(G)$ contains its socle, so $I'=(G)$ and $J'_e=\langle G\rangle$. Thus
+$I_\tau=(\ell)+J_f$ and $v\mapsto(\partial_vf)|_W$ has rank $m+1$, so $\dim K=m+1$. For
+$v\in K\cap W$ we have $\partial_v(f|_W)=0$, so $f|_W$ is pulled back from $W/(K\cap W)$:
+it is a cone with vertex $\mathbb P(K\cap W)$, on which it vanishes. The complement
+$K_1$ of $K\cap W$ in $K$ meets $W$ trivially, so a linear change of coordinates fixing
+$W$ moves it to $\langle\partial_{y'}\rangle$; then $f$ has no $y'$-linear terms and
+$f|_W=f_0(x')$. The restricted partials are $\partial_{x'}f_0$ and $h_j=\partial_{y''_j}f|_W$;
+they span $J'_e$, and being a regular sequence of $m+1$ forms in $m+1$ variables is
+equivalent to $V(f_0)$ smooth and $(h_j|_{x'=0})$ regular.
+
+(3) Read (2) backwards: $S/((y)+J_f)=\mathbb C[x]/(\partial_{x'}f_0,h)$ is a complete
+intersection of $m+1$ forms of degree $e$, Gorenstein with socle degree $\sigma$, and
+contains $J_f$. By Macaulay duality in $R$ and $H^{m,m}_{\mathrm{prim}}(X)\cong R_\sigma$ it is
+$I_\tau$ for a unique class up to scalar.
+
+(4) If $k_0=m+1$ then $K=W$, $f|_W=0$ and $P\subset X$. If $P\subset X$ then
+$(\ell)\subset I_{[P]}$ (the ideal of a cycle lies in its Gorenstein ideal, Lemma cycle), so
+$I_{[P]}=(\ell)+J_f=I_\tau$ by (2), and $\tau\in\mathbb C[P]_{\mathrm{prim}}$. Conversely
+$I_{[P']}=I_\tau$ forces $P'=V((I_\tau)_1)=P$.
+\end{proof}
+
+\subsection{The fake strata are small}
+
+\begin{numthm}[Fake strata]\label{thm:fakestrata}
+For $0\le k_0\le m+1$,
+\[
+ \operatorname{codim}F_{k_0}\ \ge\ \varphi(k_0):=
+ \Bigl[\tbinom{m+d}{m}-\tbinom{m-k_0+d}{m-k_0}\Bigr]+(m+1-k_0)\tbinom{m+d-1}{m}
+ -2(m+1)^2+k_0^2 ,
+\]
+$\varphi(m+1)=c_{\mathrm{lin}}$, and for $(d,m)\in\mathcal R$ one has $\varphi(k_0)>c_{\mathrm{lin}}$
+for every $k_0\le m$.
+\end{numthm}
+
+\begin{proof}
+Consider the incidence of triples $(f,W,K)$ with $\dim W=\dim K=m+1$,
+$\dim(K\cap W)=k_0$ and $(\partial_vf)|_W=0$ for $v\in K$. The pairs $(W,K)$ form a space of
+dimension $(m+1)^2+\bigl((m+1)^2-k_0^2\bigr)$ (a Schubert cell of codimension $k_0^2$ in
+$\mathrm{Gr}(m+1,2m+2)$). For fixed $(W,K)$ the conditions on $f$ are linear and independent:
+$f|_W\in\operatorname{Sym}^d(W/K\cap W)^*$ has codimension
+$\binom{m+d}{m}-\binom{m-k_0+d}{m-k_0}$, and each of the $m+1-k_0$ directions of
+$K_1$, transverse to $W$, fixes the corresponding $y$-linear part of $f$ in
+$S_{d-1}(W^*)$, which is free of the first condition. Hence $\operatorname{codim}F_{k_0}\ge\varphi(k_0)$.
+
+With $j=m+1-k_0\in[1,m+1]$ and $B=\binom{m+d-1}{m}$,
+\[
+ \varphi(k_0)-c_{\mathrm{lin}}=g(j):=j\,(B-2m-2+j)-\tbinom{j+d-1}{d}.
+\]
+The function $j\mapsto\binom{j+d-1}{d}$ is convex (its second difference is
+$\binom{j+d-3}{d-2}\ge 0$), so on $[1,m+1]$ it lies below the chord through
+$(1,1)$ and $(m+1,\binom{m+d}{d})$, while $j(B-2m-2+j)\ge j(B-2m-1)$. Both bounds are
+affine in $j$, so $g>0$ on $[1,m+1]$ as soon as it holds at the endpoints:
+\[
+ B>2m+2\qquad\text{and}\qquad B\cdot\frac{m(d-1)}{d}>(m+1)(2m+1).
+\]
+Both inequalities persist when $d$ or $m$ grows (for $m\mapsto m+1$ the left side grows by
+the factor $(m+d)/m\ge(m+3)/m$, the right side by less). They hold for $d=3,m\ge 5$;
+$d=4,m\ge3$; $d=5,m\ge2$; $d\ge 6,m\ge2$; $d\ge 8,m=1$. The remaining cases of
+$\mathcal R$, namely $(d,m)=(3,3),(3,4),(4,2),(6,1),(7,1)$, are checked directly
+(log 01: the gaps are $2,5,4,1,2$).
+\end{proof}
+
+The bound is sharp: at random points the tangent space of $F_{k_0}=\mathrm{GL}_N\cdot L_{k_0}$
+has codimension exactly $\varphi(k_0)$ in all cases tested (log 02). For cubic tenfolds
+$\varphi=(54,55,52,46,38,29,20)$, for quartic sixfolds $(48,49,42,31,19)$. At random
+points of every stratum the restricted partials span exactly $m+1$ forms and
+$S/((y)+J_f)$ has Hilbert series $[e]^{m+1}$, as Theorem~\ref{thm:linnormal}(3) states (log 07).
+
+\subsection{Order ideals at EGH points}
+
+\begin{defn}
+$f\in U_d$ is an \emph{EGH point} if every homogeneous ideal $I\supseteq J_f$ has the Hilbert
+function of an ideal containing $(x_1^e,\dots,x_N^e)$. By Clements--Lindstr\"om
+\cite{CL} it is then the Hilbert function of $(x_1^e,\dots,x_N^e)+L$ with $L$ a lex
+ideal of $A'=S/(x_1^e,\dots,x_N^e)$. By Abedelfatah \cite{Abe}, $f$ is an EGH point as soon
+as $J_f$ contains a regular sequence of $N$ products of linear forms of degree $e$. Let
+$E\subset U_d$ be this \emph{split locus}: it contains the Fermat and all diagonal
+hypersurfaces, every sum $\sum_{i}F_i(x_{2i-1},x_{2i})$ of binary forms in disjoint pairs of
+variables, every sum of forms in disjoint variables each with split Jacobian, and their
+$\mathrm{GL}_N$-orbits.
+\end{defn}
+
+Order the monomials of $A'$ (exponents $\le e-1$) lexicographically with
+$x_1>\dots>x_N$. The lex-smallest monomial of degree $\sigma$ is
+$\beta_0=(x_{m+2}\cdots x_N)^{e-1}$. Let $u_1<u_2<\cdots$ be the monomials of degree
+$\sigma-1$ in increasing order, so $\{u_1,\dots,u_{m+1}\}=\{\beta_0/x_j\}_{j\ge m+2}$ and,
+for $d\ge4$, $u_{m+2}=x_{m+1}x_{m+2}^{e-3}(x_{m+3}\cdots x_N)^{e-1}$. Define the
+\emph{ladder}
+\[
+ \Lambda(k)=\#\bigcup_{u\in\{\beta_0,u_1,\dots,u_k\}}\operatorname{Div}_d(u),
+\]
+where $\operatorname{Div}_d(u)$ is the set of degree-$d$ monomials dividing $u$. Then
+$\Lambda(k)=c_{\mathrm{lin}}$ for $k\le m+1$, and $\Lambda(m+2)=c_{\mathrm{quad}}$ for $d\ge 4$: the new
+divisors of $u_{m+2}$ are $x_{m+1}v$ with $v$ a degree-$(d-1)$ divisor of
+$u_{m+2}/x_{m+1}$, counted by $[t^{d-1}][e-2][e]^m$, and
+$[e]^{m+1}+t[e-2][e]^m=[2][e-1][e]^m$.
+
+\begin{numprop}[Order-ideal model]\label{prop:orderideal}
+Let $f$ be an EGH point with $\sigma-1\ge d$, let $I\supseteq J_f$ be homogeneous and
+$C=S/I$ with $h_C(\sigma)=1$, $h_C(s)=0$ for $s>\sigma$, and $k=h_C(\sigma-1)$. Then
+\begin{enumerate}
+\item $h_C(d)\ge\Lambda(k)$;
+\item if $h_C(d)\le c_{\mathrm{lin}}$ then $k\le m+1$;
+\item if $d\ge4$, $k\ge m+2$ and $h_C(d)\le c_{\mathrm{quad}}$, then $k=m+2$ and
+$h_C(s)=[t^s]\,[2][e-1][e]^m$ for all $s\ge d$.
+\end{enumerate}
+\end{numprop}
+
+\begin{proof}
+Replace $I$ by $(x^e)+L$ with $L$ lex, and let $O_s$ be the set of monomials of $A'_s$ not
+in $L$. Each $O_s$ is a final lex segment, and $O=\bigcup O_s$ is closed under division
+because $L$ is an ideal. Hence $O_\sigma=\{\beta_0\}$, $O_{\sigma-1}=\{u_1,\dots,u_k\}$ and
+$O_d\supseteq\bigcup\operatorname{Div}_d(u)$, which is (1).
+
+(2) $\operatorname{Div}_d(\beta_0)$ has $c_{\mathrm{lin}}$ elements, so $O_d$ is exactly the set of
+degree-$d$ monomials in $x_{m+2},\dots,x_N$. For $s\ge d$ a monomial of degree $s$
+involving some $x_i$ with $i\le m+1$ has a degree-$d$ divisor involving $x_i$, which is not
+in $O_d$; so $O_{\sigma-1}$ consists of monomials in $x_{m+2},\dots,x_N$ with exponents
+$\le e-1$ and degree $\sigma-1$. There are $m+1$ of them.
+
+(3) Now $O_d=\operatorname{Div}_d(\beta_0)\cup\operatorname{Div}_d(u_{m+2})$ by (1) and counting. Let $s\ge d$
+and $w\in O_s$. Every degree-$d$ divisor of $w$ lies in $O_d$, so $w$ avoids
+$x_1,\dots,x_m$ and $x_{m+1}^2$. If $x_{m+1}\nmid w$ then $w\mid\beta_0$. If $w=x_{m+1}w'$,
+every degree-$(d-1)$ divisor of $w'$ divides $u'=u_{m+2}/x_{m+1}$; if the exponent of
+$x_{m+2}$ in $w'$ were $\ge e-2$, a divisor of degree $d-1$ with that exponent $\ge e-2$
+would exist, so $w'\mid u'$ and $w\mid u_{m+2}$. Thus
+$O_s=\operatorname{Div}_s(\beta_0)\cup\operatorname{Div}_s(u_{m+2})$ for $s\ge d$, which gives $k=m+2$ and the
+stated Hilbert function.
+\end{proof}
+
+\begin{numprop}[Openness]\label{prop:open}
+Let $(d,m)\in\mathcal R$ and let $f_0$ be an EGH point. There is a Zariski open
+$U\ni f_0$ such that for every $f\in U$ and every Artinian Gorenstein $A=S/I$ with
+$J_f\subset I$ and socle degree $\sigma$ (in particular $A=A_\tau$ for every Hodge class
+$\tau$ on $X_f$):
+\begin{enumerate}
+\item $h_A(d)\ge\Lambda(h_A(1))\ge c_{\mathrm{lin}}$;
+\item $h_A(d)=c_{\mathrm{lin}}\Rightarrow h_A(1)=m+1$;
+\item if $d\ge4$ and $\sigma\ge 2d-1$: $h_A(1)\ge m+2$ and $h_A(d)\le c_{\mathrm{quad}}$ imply
+$h_A(1)=m+2$ and $h_A=[2][e-1][e]^m$.
+\end{enumerate}
+\end{numprop}
+
+Let $U_\star$ be the union of these open sets; it is a dense Zariski open subset of $U_d$
+containing the split locus $E$.
+
+\begin{proof}
+Since $R_\sigma(f)=S_\sigma/(J_f)_\sigma$ has constant rank, the classes $\omega\in R_\sigma(f)$ form a
+vector bundle over $U_d$, and $A_\omega=S/\operatorname{ann}(\omega)$ has Hilbert function
+$h(s)=\operatorname{rank}(\omega\cdot\colon R_s\to R_{s+\sigma})$. For each of the finitely many Hilbert
+functions the corresponding locus in $\mathbb P(R_\sigma)$ is locally closed, so the set of $f$
+where (1), (2) or (3) fails is constructible, and it suffices to show that $f_0$ is not in its
+Euclidean closure. Let $(f_n,\omega_n)$ violate one of the conditions with $f_n\to f_0$.
+Pass to a subsequence with constant Hilbert function $H$ and with $(I_n)_s$ converging
+in the Grassmannians for $s\le\sigma+1$. The limit $I_\infty$ is an ideal with
+$h_{S/I_\infty}=H$, and $J_{f_0}\subset I_\infty$ because $J_{f_n}\to J_{f_0}$ degreewise. By
+Gorenstein symmetry of the $A_n$, $H(\sigma-1)=H(1)$, $H(\sigma)=1$ and $H(s)=0$ for $s>\sigma$.
+Proposition~\ref{prop:orderideal} at $f_0$, applied to $S/I_\infty$, contradicts the
+violated condition; in case (3), symmetry and $\sigma-d\ge d-1$ recover $H$ in all degrees.
+\end{proof}
+
+\subsection{The base rung}
+
+\begin{numthm}[Base rung]\label{thm:baserung}
+Let $(d,m)\in\mathcal R$ and let $\mathcal N$ be an irreducible component of the Hodge locus in
+$U_d$ meeting $U_\star$; for instance any component whose closure in $U_d$ contains a
+hypersurface with split Jacobian ideal (Fermat, diagonal, or a sum of binary forms in
+disjoint pairs of variables). Then $\operatorname{codim}\mathcal N\ge c_{\mathrm{lin}}$, with equality if and only if
+$\mathcal N=L$. At a general point of $L$ the class is a multiple of $[P]_{\mathrm{prim}}$.
+\end{numthm}
+
+\begin{proof}
+Let $f\in\mathcal N\cap U_\star$ be general with class $\tau$. Then
+$\operatorname{codim}\mathcal N\ge h_\tau(d)\ge c_{\mathrm{lin}}$ by Proposition~\ref{prop:open}(1). If
+$\operatorname{codim}\mathcal N=c_{\mathrm{lin}}$ then $h_\tau(d)=c_{\mathrm{lin}}$, so $h_\tau(1)=m+1$ by (2): at every general
+point the class is of linear type, and $\mathcal N\subset\overline{L}\cup\bigcup_{k_0\le m}\overline{F_{k_0}}$.
+By Theorem~\ref{thm:fakestrata}, $\operatorname{codim}F_{k_0}>c_{\mathrm{lin}}$, so $\mathcal N\subset\overline L$. The
+incidence $\{(f,P):P\subset X_f\}$ is a vector bundle over $\mathrm{Gr}(m+1,2m+2)$ of dimension
+$\dim U_d-c_{\mathrm{lin}}$, so $\overline L$ is irreducible of codimension $\ge c_{\mathrm{lin}}$ and
+$\mathcal N=\overline L\cap U_d$. A general point of $L$ lies in no $F_{k_0}$ with $k_0\le m$, so its class
+has $k_0=m+1$ and is a multiple of $[P]_{\mathrm{prim}}$ by Theorem~\ref{thm:linnormal}(4). That $L$
+is a component of codimension $c_{\mathrm{lin}}$ is classical.
+\end{proof}
+
+\begin{cor}[Fake linear cycles at split points]\label{cor:fake}
+Let $(d,m)\in\mathcal R$, $f\in E$, and let $\delta$ be a fake linear Hodge class on $X_f$. Every
+component of $\mathrm{NL}(\delta)$ through $f$ has codimension $>c_{\mathrm{lin}}$, while
+$T_f\mathrm{NL}(\delta)$ has codimension $c_{\mathrm{lin}}$; so $\mathrm{NL}(\delta)$ is singular at $f$. This
+covers the fake linear cycles of Fermat varieties of degree $3,4,6$ \cite{DV-fake} and
+the joins of $0$-dimensional fake cycles in sums of binary forms \cite{DV-join}.
+\end{cor}
+
+\begin{proof}
+A component of codimension $c_{\mathrm{lin}}$ through $f$ meets $U_\star\ni f$, so it is $L$ and
+$\delta_{f'}\in\mathbb Q[P_{f'}]_{\mathrm{prim}}$ at general $f'$. Letting $f'\to f$, $P_{f'}\to P_\infty\subset X_f$
+and $\delta\in\mathbb Q[P_\infty]_{\mathrm{prim}}$; then $P_\infty=V((I_\delta)_1)=P$, so $P\subset X_f$ and
+$k_0=m+1$, a contradiction.
+\end{proof}
+
+The second-order computations of \cite{DV-fake} are replaced here by the dimension
+count of Theorem~\ref{thm:fakestrata}: a fake class lives on a stratum that is too small to
+carry a component of minimal codimension. The same argument gives:
+
+\begin{cor}[EGH implies the linear cycles conjecture]\label{cor:EGH}
+If the Jacobian ideal of every smooth form of degree $d$ in $N$ variables has the EGH
+property, then for $(d,m)\in\mathcal R$ every component of the Hodge locus has codimension
+$\ge c_{\mathrm{lin}}$, with equality only for $L$.
+\end{cor}
+
+\subsection{Climbing: the ladder and the quadric rung}
+
+The step from rung $k$ to rung $k+1$ preserves two structures: closure of the order ideal
+under division, and Gorenstein symmetry $h(\sigma-1)=h(1)$. Each new dimension of $A_1$
+forces one new top monomial $u_{k+1}$, and its new degree-$d$ divisors raise the
+codimension floor.
+
+\begin{numthm}[Ladder]\label{thm:ladder}
+For $(d,m)\in\mathcal R$, $f\in U_\star$ and every Hodge class $\tau$ on $X_f$, every component
+through $X_f$ carrying $\tau$ has codimension $\ge h_\tau(d)\ge\Lambda(h_\tau(1))$.
+\end{numthm}
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lll}
+$(d,m)$ & $c_{\mathrm{lin}}$ & $\Lambda(k)$, $k=m+1,m+2,\dots$\\\hline
+$(3,5)$ & 20 & 20, 26, 29, 30\\
+$(3,6)$ & 35 & 35, 45, 49, 50\\
+$(4,3)$ & 19 & 19, 26, 31, 32\\
+$(4,4)$ & 45 & 45, 61, 70, 71\\
+$(5,3)$ & 40 & 40, 62, 68\\
+$(6,2)$ & 19 & 19, 32, 35\\
+$(7,2)$ & 27 & 27, 47, 50
+\end{tabular}
+\caption{The ladder (log 03). Every block and join family satisfies
+$\operatorname{codim}\ge\Lambda(h(1))$ (log 04); among them equality occurs for $L$ and, for $d\ge4$,
+for the quadric rung. For cubics the value $\Lambda(m+2)$ is attained by the classes of
+Proposition~\ref{prop:cubicrung}.}
+\end{table}
+
+All block families of cubic $2m$-folds ($m=5,6,7$) and all joins of binary pieces $P_a$ in
+degrees $4$--$7$ satisfy the ladder, and random non-tensor classes at split points do too
+(logs 04, 05).
+
+\begin{numthm}[Quadric rung]\label{thm:quadric}
+Let $d\ge4$, $\sigma\ge2d-1$ (in particular level $\ge4$), $f\in U_\star$, and let
+$A\supseteq J_f$ be Artinian Gorenstein with socle degree $\sigma$ and $h_A(1)\ge m+2$. Then
+$h_A(d)\ge c_{\mathrm{quad}}$, with equality if and only if $h_A(1)=m+2$ and
+\[
+ I_A=(\ell_1,\dots,\ell_m)+(q,a,G_1,\dots,G_m),\qquad \deg q=2,\ \deg a=d-2,\ \deg G_i=d-1,
+\]
+a complete intersection of type $(1^m,2,d-2,(d-1)^m)$: the type of the Gorenstein ideal of
+a quadric $m$-fold $Q=V(\ell,q)\subset X$. The implication
+``$h_A(1)=m+2$ and $h_A=[2][d-2][d-1]^m\Rightarrow$ complete intersection'' holds for every
+smooth $f$.
+\end{numthm}
+
+\begin{proof}
+The Hilbert-function statement is Proposition~\ref{prop:open}(1),(3). For the second part
+let $\Pi=V((I_A)_1)\cong\mathbb P^{m+1}$ and $A=\mathbb C[z_1,\dots,z_{m+2}]/I'$. Since $h_A(2)<\binom{m+3}{2}$,
+$I'$ contains a quadric $q$. As $(q)+J'$ is $\mathfrak m$-primary, general $G_1,\dots,G_{m+1}\in J'_e$
+form with $q$ a regular sequence, and $B_q=\mathbb C[z]/\mathfrak c$, $\mathfrak c=(q,G_1,\dots,G_{m+1})$, is a complete
+intersection with socle degree $\sigma+1$. Hence $A=B_q/(0:\ell)$ for some $\ell\in(B_q)_1$, that
+is, $I'=\mathfrak c:\mathfrak a$ with $\mathfrak a=\mathfrak c+(\ell)$, and $\mathfrak a=\mathfrak c:I'$. Linkage gives
+\[
+ h_{S/\mathfrak a}(u)=h_{S/\mathfrak c}(u)-h_A(\sigma+1-u)=[t^u]\bigl([2][e]^{m+1}-t[2][e-1][e]^m\bigr)=[t^u]\,[2][e]^m .
+\]
+Modulo $\ell$, $\mathfrak b=(\bar q,\bar G_1,\dots,\bar G_{m+1})$ in $m+1$ variables has the Hilbert function
+of a complete intersection of type $(2,e^m)$. In degree $e\ge3$ this forces one relation
+$\bar G_{m+1}-\sum c_j\bar G_j\in\bar q\,S_{e-2}$, so after renumbering
+$G_{m+1}-\sum c_jG_j=qb+\ell a$ with $\deg a=e-1$, and $\mathfrak b=(\bar q,\bar G_1,\dots,\bar G_m)$
+is Artinian, hence a regular sequence. Thus $\mathfrak a=(\ell,q,G_1,\dots,G_m)$ and
+$\mathfrak c=(q,G_1,\dots,G_m,\ell a)$ are complete intersections with transition matrix of
+determinant $\pm a$, and $I'=\mathfrak c:\mathfrak a=\mathfrak c+(a)=(q,a,G_1,\dots,G_m)$ \cite{PS}.
+\end{proof}
+
+\begin{lemma}[Genuine quadrics]\label{lem:genuinequad}
+In Theorem~\ref{thm:quadric}, let $A=A_\tau$. If $q$ divides $f|_\Pi$ and $\operatorname{rank}q=m+2$,
+then $\tau$ is a multiple of $[Q]_{\mathrm{prim}}$ with $Q=V(\ell,q)\subset X$.
+\end{lemma}
+
+\begin{proof}
+Write $f=qr+\sum_i\ell_ig_i$ with $q,r$ in the coordinates of $\Pi$. Then $I_\tau$ contains
+$\ell$, $q$, $g_i\equiv\partial_{\ell_i}f$ and $\partial_z(qr)\equiv r\,\partial_zq$ modulo $(\ell,q)$. As $q$ is
+smooth, $r\cdot\mathfrak m_\Pi\subset I_\tau$; since the socle of $A_\tau$ sits in degree $\sigma>e-1$, $r\in I_\tau$.
+So $I_\tau\supseteq(\ell,q,r,g)=I_{[Q]}$ \cite{Vil-CI}, and both are Gorenstein with socle
+degree $\sigma$; $[Q]_{\mathrm{prim}}\neq0$ because $d\nmid 2$.
+\end{proof}
+
+For a class of quadric type let $W\subset\mathbb C^N$ be the cone over $\Pi$ and
+\[
+ K'=\{v\in\mathbb C^N:(\partial_vf)|_W\in(q,a)\},\qquad k=\dim(K'\cap W).
+\]
+Since $I'_e=(q,a)_e\oplus\langle G_1,\dots,G_m\rangle$ with $G_i\in J'_e$, the map
+$v\mapsto(\partial_vf)|_W$ modulo $(q,a)$ has rank exactly $m$, so $\dim K'=m+2$ and
+$2\le k\le m+2$. The class is \emph{genuine} if $K'=W$ and $q$ divides $f|_\Pi$, and
+\emph{fake} otherwise; $F^{\mathrm{quad}}_k$ denotes the locus of $f$ carrying a class of
+quadric type with invariant $k$.
+
+\begin{conjBone}
+Let $d\ge4$ and level $\ge4$. The locus of $f$ carrying a fake class of quadric type has
+codimension $>c_{\mathrm{quad}}$.
+\end{conjBone}
+
+With Conjecture~B$_1$, every component meeting $U_\star$ whose general class is not of linear
+type has codimension $\ge c_{\mathrm{quad}}$, with equality exactly for the locus of hypersurfaces
+containing a quadric $m$-fold (Theorem~\ref{thm:quadric}, Lemma~\ref{lem:genuinequad} and the
+argument of Theorem~\ref{thm:baserung}).
+
+\begin{numprop}[Fake quadric strata]\label{prop:fakequad}
+Let $\gamma(n)=\binom{n+e-1}{e}-\binom{n+e-3}{e-2}-n$ be the Hilbert function in degree $e$ of
+a complete intersection of type $(2,e-1)$ in $n$ variables, and let $\iota$ be the dimension
+of the family of ideals $(q,a)$ on $\Pi$. For $2\le k\le m+1$,
+\[
+ \operatorname{codim}F^{\mathrm{quad}}_k\ \ge\ \beta(k):=\sum_{i=1}^{k}\gamma(m+3-i)+(m+2-k)\,\gamma(m+2)
+ -2m(m+2)+k(k-2)-\iota .
+\]
+\end{numprop}
+
+\begin{proof}
+Fix $(W,(q,a),K')$ and coordinates $z_1,\dots,z_{m+2}$ on $W$ with
+$K'\cap W=\langle\partial_{z_1},\dots,\partial_{z_k}\rangle$. The conditions on $F=f|_W$ are that
+$\psi(F)=(\partial_{z_i}F)_{i\le k}$ vanishes in $\bigl(S_e(W^*)/(q,a)_e\bigr)^k$. For
+$G\in\mathbb C[z_i,\dots,z_{m+2}]_e$ there is $F\in\mathbb C[z_i,\dots,z_{m+2}]_d$ with
+$\partial_{z_i}F=G$ and $\partial_{z_j}F=0$ for $j<i$, so $\psi$ is block triangular and its rank is
+at least $\sum_i\dim\bigl(\mathbb C[z_i,\dots]_e/((q,a)\cap\mathbb C[z_i,\dots])_e\bigr)$. The
+elimination ideal lies in the ideal generated by the restrictions of $q$ and $a$, whose degree-$e$
+part has dimension at most $\binom{n+e-3}{e-2}+n$ in $n=m+3-i$ variables; this gives
+$\gamma(m+3-i)$. Each of the $m+2-k$ directions of $K'$ transverse to $W$ imposes
+$\gamma(m+2)$ further independent conditions on the $y$-linear part of $f$. The data
+$(W,(q,a),K')$ depend on $m(m+2)+\iota+\bigl(m(m+2)-k(k-2)\bigr)$ parameters, the last term
+being the dimension of the Schubert variety $\{\dim K'\cap W\ge k\}$ in $\mathrm{Gr}(m+2,2m+2)$.
+\end{proof}
+
+The function $\beta$ is strictly decreasing in $k$, and
+$\sum_{n=3}^{m+2}\gamma(n)=c_{\mathrm{quad}}+m(m+2)$, so that
+$\beta(m)-c_{\mathrm{quad}}=2\gamma(m+2)-4m-\iota$ and
+$\beta(m+1)-c_{\mathrm{quad}}=\gamma(m+2)-2m-1-\iota$. For all $(d,m)$ of level $\ge4$ with
+$4\le d\le40$ and $m\le60$ (logs 08, 09):
+\begin{itemize}
+\item $\beta(k)>c_{\mathrm{quad}}$ for every $k\le m$: the strata $F^{\mathrm{quad}}_k$, $k\le m$, carry no
+component of codimension $\le c_{\mathrm{quad}}$;
+\item $\beta(m+1)>c_{\mathrm{quad}}$ except for
+$(d,m)\in\{(4,3),(4,4),(5,3),(6,2),(7,2),(8,2),(9,2)\}$.
+\end{itemize}
+In general position the exact incidence count, over the same data, reproduces $c_{\mathrm{quad}}$ on
+the stratum $k=m+2$ and separates every stratum $k\le m+1$, the seven cases included
+(logs 06, 12):
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lccc}
+$(d,m)$ & $c_{\mathrm{quad}}$ & genuine count & smallest fake bound\\\hline
+$(4,3)$ & 26 & 26 & 43\\
+$(4,4)$ & 61 & 61 & 95\\
+$(4,5)$ & 120 & 120 & 178\\
+$(5,3)$ & 62 & 62 & 104\\
+$(6,2)$ & 32 & 32 & 58\\
+$(6,3)$ & 111 & 111 & 189\\
+$(7,2)$ & 47 & 47 & 86\\
+$(8,2)$ & 64 & 64 & 118\\
+$(9,2)$ & 83 & 83 & 154
+\end{tabular}
+\caption{Quadric rung, general position: the count on the stratum $k=m+2$ and the smallest
+bound over the strata $k\le m+1$ (attained at $k=m+1$).}
+\end{table}
+
+\subsection{The second rung for cubics: three $m$-planes in a $\mathbb P^{m+1}$}
+
+For $d=3$ the monomials of $A'$ are squarefree and
+$\Lambda(m+2)=c_{\mathrm{lin}}+\binom{m-1}{2}$. A quadric $m$-fold in a cubic is residual to an
+$m$-plane, so the quadric rung of Theorem~\ref{thm:quadric} is replaced by the family
+\[
+ T_m=\Bigl\{f=\sum_{i=1}^{m}y_ig_i+\lambda_1\lambda_2\lambda_3\Bigr\},\qquad
+ P_j=V(y,\lambda_j)\subset X,\quad P_1+P_2+P_3=X\cap\Pi,
+\]
+of cubics containing three $m$-planes in a $\mathbb P^{m+1}$ (two $m$-planes meeting in a
+$\mathbb P^{m-1}$), with the classes $\tau=a[P_1]+b[P_2]$.
+
+\begin{numprop}[Cubic rung]\label{prop:cubicrung}
+\begin{enumerate}
+\item At the Fermat cubic $2m$-fold, $R=\mathbb C[x]/(x_i^2)$ and the class
+$\omega=(x_1+x_2+x_3)\,x_N\prod_{i=1}^{m-1}(x_{2i+2}+x_{2i+3})$ has
+$A_\omega\cong(1,3,1)\otimes(1,1)^{\otimes(m-1)}$. Hence $h_\omega(1)=m+2$ and
+$h_\omega(3)=c_{\mathrm{lin}}+\binom{m-1}{2}=\Lambda(m+2)$: the ladder is sharp at the second rung
+for cubics ($26$ for cubic tenfolds).
+\item $T_m$ is irreducible of codimension $\binom{m+4}{3}-(m+1)(m+4)$
+($2,7,16,30$ for $m=2,3,4,5$), and
+$\operatorname{codim}T_m-\Lambda(m+2)=m-1$.
+\item With $\omega_j=\det\operatorname{Jac}(y,\lambda_j,g,\lambda_k\lambda_l)$ the class of $P_j$
+\cite{Vil-CI}, $\omega_1+\omega_2+\omega_3=0$ in $R$. For $m=3$, at a general point of $T_3$ and
+general $(a,b)$, the class $a\omega_1+b\omega_2$ has $h=(1,5,9,5,1)$, so
+$T_f\mathrm{NL}(\tau)$ has codimension $5=\Lambda(5)$ while $\operatorname{codim}T_3=7$; for
+$b=a$ the class is $-a\omega_3$, of linear type.
+\end{enumerate}
+\end{numprop}
+
+\begin{proof}
+(1) The annihilator of a product of classes in disjoint sets of variables is the sum of the
+annihilators, so $A_\omega$ is the tensor product of the algebras of $x_1+x_2+x_3$ in
+$\mathbb C[x_1,x_2,x_3]/(x_i^2)$, of $x_N$, and of the $m-1$ binary factors: $(1,3,1)$, $(1)$
+and $(1,1)$. Finally $[t^3]\bigl((1+3t+t^2)-(1+t)^2\bigr)(1+t)^{m-1}=\binom{m-1}{2}$.
+(2) The incidence $\{(f,\Pi):f|_\Pi=\lambda_1\lambda_2\lambda_3\}$ is a bundle over
+$\mathrm{Gr}(m+2,2m+2)$ with fibres of codimension $\binom{m+4}{3}-(3m+4)$; the tangent
+computation at random points gives equality for $m\le5$ (log 11), and
+$\binom{m+4}{3}-(m+1)(m+4)-\binom{m+1}{3}-\binom{m-1}{2}=m-1$.
+(3) Exact computation (logs 10, 11).
+\end{proof}
+
+For $m=2$ this is the classical picture on cubic fourfolds: $\mathrm{NL}(\tau)$ is a divisor
+and $T_2$ has codimension $2$. On cubic tenfolds $T_5$ has codimension $30$, below the
+determinantal block family ($32$), and the tangent floor is $26$.
+
+\subsection{Next rungs}
+
+The ladder organizes the remaining steps of Conjecture~B.
+\begin{enumerate}
+\item \emph{Cubic second rung.} The second-order form $\mathrm{II}(\lambda)$, $\lambda=b/a$, of
+$a[P_1]+b[P_2]$ on $T_m$ in the excess directions, with $\lambda_c=1$ the third plane, as
+in Theorem~E for pairs meeting in codimension one. For $m\ge5$ it decides between
+$\mathrm{NL}(\tau)=T_m$ and a component of codimension between $\Lambda(m+2)$ and
+$\operatorname{codim}T_m$.
+\item \emph{Conjecture~B$_1$.} The stratum $k=m+1$ in the seven cases of
+Proposition~\ref{prop:fakequad}; the stratum $k=m+2$ for special ideals $(q,a)$, where
+$K'=W$ should force $q\mid f|_\Pi$; the inequalities $\beta(k)>c_{\mathrm{quad}}$ in closed form for
+all $(d,m)$.
+\item \emph{Singular quadrics.} Lemma~\ref{lem:genuinequad} for $\operatorname{rank}q<m+2$. Rank
+two is the degree-$d$ analogue of $T_m$: $f|_\Pi=\lambda_1\lambda_2r$ and
+$\tau=a[P_1]+b[P_2]$, again a pair meeting in codimension one.
+\item \emph{Higher rungs.} For $h(1)=k\ge m+3$ the ladder gives the floor $\Lambda(k)$; the
+classification of the classes attaining it, starting with $\Lambda(m+3)$ ($31$ for quartic
+sixfolds, $68$ for quintic sixfolds, $35$ and $50$ for sextic and septic fourfolds).
+\item \emph{All components.} The Eisenbud--Green--Harris property for the Jacobian ideal of
+every smooth form (Corollary~\ref{cor:EGH}), which removes the hypothesis that the
+component meets $U_\star$.
+\end{enumerate}
+
+\begin{rem}[How the pieces fit Conjecture~B]
+The base of Conjecture~B (the linear rung) holds on $U_\star$, and everywhere under EGH for
+Jacobian ideals; the sieve for pseudo-linear classes is the stratification by the vertex
+dimension $k_0$; the climb is the ladder; the second rung is identified algebraically, with
+its fake strata governed by Conjecture~B$_1$ for $d\ge4$ and by the family $T_m$ for cubics. In
+the language of the three strategies: the flat limit is the minimal counterexample, $h(1)$
+with its top monomials is the invariant, and the degeneration to split hypersurfaces (sums
+of binary forms) is the unfolding.
+\end{rem}
+
+% --- bibliography entries to add -------------------------------------------
+% \bibitem{Abe} A.~Abedelfatah, On the Eisenbud--Green--Harris conjecture,
+%   Proc. Amer. Math. Soc. 143 (2015), 105--115.
+% \bibitem{CL} G.~F.~Clements, B.~Lindstr\"om, A generalization of a combinatorial
+%   theorem of Macaulay, J. Combin. Theory 7 (1969), 230--238.
+% \bibitem{DV-fake} J.~Duque Franco, R.~Villaflor Loyola, On fake linear cycles inside
+%   Fermat varieties, Algebra Number Theory 17 (2023), 1847--1865.
+% \bibitem{DV-join} J.~Duque Franco, R.~Villaflor Loyola, Periods of join algebraic
+%   cycles, Ann. Sc. Norm. Super. Pisa Cl. Sci., arXiv:2312.17222.
+% \bibitem{PS} C.~Peskine, L.~Szpiro, Liaison des vari\'et\'es alg\'ebriques I,
+%   Invent. Math. 26 (1974), 271--302.
+% \bibitem{Mov-GM} H.~Movasati, Gauss--Manin connection in disguise: Noether--Lefschetz
+%   and Hodge loci, Asian J. Math. 21 (2017), no. 3, doi:10.4310/AJM.2017.v21.n3.a3.
+% \bibitem{Vil-small} R.~Villaflor Loyola, Small codimension components of the Hodge locus
+%   containing the Fermat variety, arXiv:2001.01019.
+% \bibitem{Vil-CI} R.~Villaflor Loyola, Periods of complete intersection algebraic cycles,
+%   Manuscripta Math. (2021), doi:10.1007/s00229-021-01290-x.
+% \bibitem{Otw02} A.~Otwinowska, Sur la fonction de Hilbert des alg\`ebres gradu\'ees de
+%   dimension 0, J. Reine Angew. Math. 545 (2002), 97--119.

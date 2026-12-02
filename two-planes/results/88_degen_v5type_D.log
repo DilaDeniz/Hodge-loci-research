@@ -1,0 +1,13 @@
+[v5type, D, seed 1, EMAX 4] dim I_Z0(d): [13, 66, 225]  h(d): [23, 54, 105]
+   generator degrees: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]
+   syzygies in degree 3: 39
+   syzygies in degree 4: 251
+   dim Hom(I,S/I)_0 = 52
+   codim T_X L_Z0 = 8
+   T V_Z ⊂ T L_Z0: True
+   T L_Z0 ⊂ ker φ2 entirely (no μ determined)
+   Mp rank: 2
+
+real	0m29.139s
+user	0m25.932s
+sys	0m3.080s

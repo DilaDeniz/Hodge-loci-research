@@ -1,0 +1,39 @@
+blocks LLLLL: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 5, 10, 10, 5, 1]
+  computed Hilbert function in degrees 1..5: [5, 10, 10, 5, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 10
+  cycle Z (degree 1): codim (I_Z + J)_5 = 1;  codim (I_Z + J + I)_5 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (18s)
+blocks LLLD: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 7, 16, 16, 7, 1]
+  computed Hilbert function in degrees 1..5: [7, 16, 16, 7, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 16
+  cycle Z (degree 3): codim (I_Z + J)_5 = 1;  codim (I_Z + J + I)_5 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (16s)
+blocks LLP: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 8, 19, 19, 8, 1]
+  computed Hilbert function in degrees 1..5: [8, 19, 19, 8, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 19
+  cycle Z (degree 5): codim (I_Z + J)_5 = 1;  codim (I_Z + J + I)_5 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (17s)
+blocks LDD: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 9, 26, 26, 9, 1]
+  computed Hilbert function in degrees 1..5: [9, 26, 26, 9, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 26
+  cycle Z (degree 9): codim (I_Z + J)_5 = 1;  codim (I_Z + J + I)_5 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (16s)
+blocks C: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 10, 28, 28, 10, 1]
+  computed Hilbert function in degrees 1..5: [10, 28, 28, 10, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 28
+  (6s)
+blocks DP: 10 variables, cubic 8-fold, m = 4
+  predicted Hilbert series [1, 10, 31, 31, 10, 1]
+  computed Hilbert function in degrees 1..5: [10, 31, 31, 10, 1]   agrees: True
+  J_2 in I_2: True;   codimension of the family = h_3 = 31
+  cycle Z (degree 15): codim (I_Z + J)_5 = 1;  codim (I_Z + J + I)_5 = 1   (1 and 1: the class of Z has Gorenstein ideal I)
+  (16s)
+
+real	1m30.933s
+user	1m27.708s
+sys	0m2.763s

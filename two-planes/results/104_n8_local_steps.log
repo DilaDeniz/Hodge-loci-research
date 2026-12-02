@@ -1,0 +1,12 @@
+[p=1000003 seed=1] Π1: ψ unique from 8400 Griffiths equations; system consistent
+[p=1000003 seed=1] Π2: ψ unique from 8400 Griffiths equations; system consistent
+   E-systems consistent (i.e. φ1(P E1) = φ2(P E2) = <J,P|ℓ> holds): True
+   λ-structure II = λ(λ-1)κ (λ=-1 vs 2): True;  nonzero components 13/28;  mismatches with the closed formula: 0  ->  EQUAL
+(i)   φ1(P D1) = r<J,P|ℓ> and φ2(P D2) = -r<J,P|ℓ> for all 55 monomials P in S_2: True
+(ii)  ψ1(x9 m D1²) and ψ1(x8 m D1²) for m = x6, x7: True
+(iii) ψ1(x_i x_(3+j) D1²) = -(8/5)<J, adj M_ji>/disc for all 9 (i,j): True
+(iv)  ψ2(x_i x_(3+j) E D2) = 0 for E in the AG ideal of Π2: True
+
+real	7m3.729s
+user	6m7.293s
+sys	0m55.602s

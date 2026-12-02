@@ -1,0 +1,74 @@
+== cubic 2m-folds: block families (partitions of m+1 into 1,2,3,5) ==
+  m=5 LLLLLL   h(1)=  6  codim=  20  Lambda(h(1))=  20  OK  (equality)
+  m=5 DLLLL    h(1)=  8  codim=  32  Lambda(h(1))=  29  OK
+  m=5 PLLL     h(1)=  9  codim=  38  Lambda(h(1))=  30  OK
+  m=5 DDLL     h(1)= 10  codim=  52  Lambda(h(1))=  30  OK
+  m=5 CL       h(1)= 11  codim=  56  Lambda(h(1))=  30  OK
+  m=5 PDL      h(1)= 11  codim=  62  Lambda(h(1))=  30  OK
+  m=5 PP       h(1)= 12  codim=  74  Lambda(h(1))=  33  OK
+  m=5 DDD      h(1)= 12  codim=  88  Lambda(h(1))=  33  OK
+  m=6 LLLLLLL  h(1)=  7  codim=  35  Lambda(h(1))=  35  OK  (equality)
+  m=6 DLLLLL   h(1)=  9  codim=  55  Lambda(h(1))=  49  OK
+  m=6 PLLLL    h(1)= 10  codim=  65  Lambda(h(1))=  50  OK
+  m=6 DDLLL    h(1)= 11  codim=  87  Lambda(h(1))=  50  OK
+  m=6 CLL      h(1)= 12  codim=  94  Lambda(h(1))=  50  OK
+  m=6 PDLL     h(1)= 12  codim= 103  Lambda(h(1))=  50  OK
+  m=6 PPL      h(1)= 13  codim= 122  Lambda(h(1))=  50  OK
+  m=6 DDDL     h(1)= 13  codim= 139  Lambda(h(1))=  50  OK
+  m=6 CD       h(1)= 14  codim= 150  Lambda(h(1))=  54  OK
+  m=6 PDD      h(1)= 14  codim= 165  Lambda(h(1))=  54  OK
+  m=7 LLLLLLLL h(1)=  8  codim=  56  Lambda(h(1))=  56  OK  (equality)
+  m=7 DLLLLLL  h(1)= 10  codim=  86  Lambda(h(1))=  76  OK
+  m=7 PLLLLL   h(1)= 11  codim= 101  Lambda(h(1))=  77  OK
+  m=7 DDLLLL   h(1)= 12  codim= 132  Lambda(h(1))=  77  OK
+  m=7 CLLL     h(1)= 13  codim= 143  Lambda(h(1))=  77  OK
+  m=7 PDLLL    h(1)= 13  codim= 155  Lambda(h(1))=  77  OK
+  m=7 PPLL     h(1)= 14  codim= 182  Lambda(h(1))=  77  OK
+  m=7 DDDLL    h(1)= 14  codim= 202  Lambda(h(1))=  77  OK
+  m=7 CDL      h(1)= 15  codim= 219  Lambda(h(1))=  77  OK
+  m=7 PDDL     h(1)= 15  codim= 237  Lambda(h(1))=  77  OK
+  m=7 CP       h(1)= 16  codim= 257  Lambda(h(1))=  82  OK
+  m=7 PPD      h(1)= 16  codim= 278  Lambda(h(1))=  82  OK
+  m=7 DDDD     h(1)= 16  codim= 304  Lambda(h(1))=  82  OK
+
+== degree d: joins of binary pieces P_a (sums of binary forms), h=[a][d-a] ==
+  d=4 m=3 a=(1, 1, 1, 1) h(1)=4 codim=19 Lambda=19 OK  (equality)
+  d=4 m=3 a=(1, 1, 1, 2) h(1)=5 codim=26 Lambda=26 OK  (equality)
+  d=4 m=3 a=(1, 1, 2, 2) h(1)=6 codim=36 Lambda=31 OK
+  d=4 m=3 a=(1, 2, 2, 2) h(1)=7 codim=50 Lambda=32 OK
+  d=4 m=3 a=(2, 2, 2, 2) h(1)=8 codim=70 Lambda=32 OK
+  d=4 m=4 a=(1, 1, 1, 1, 1) h(1)=5 codim=45 Lambda=45 OK  (equality)
+  d=4 m=4 a=(1, 1, 1, 1, 2) h(1)=6 codim=61 Lambda=61 OK  (equality)
+  d=4 m=4 a=(1, 1, 1, 2, 2) h(1)=7 codim=83 Lambda=70 OK
+  d=4 m=4 a=(1, 1, 2, 2, 2) h(1)=8 codim=113 Lambda=71 OK
+  d=4 m=4 a=(1, 2, 2, 2, 2) h(1)=9 codim=154 Lambda=71 OK
+  d=4 m=4 a=(2, 2, 2, 2, 2) h(1)=10 codim=210 Lambda=71 OK
+  d=5 m=3 a=(1, 1, 1, 1) h(1)=4 codim=40 Lambda=40 OK  (equality)
+  d=5 m=3 a=(1, 1, 1, 2) h(1)=5 codim=62 Lambda=62 OK  (equality)
+  d=5 m=3 a=(1, 1, 2, 2) h(1)=6 codim=96 Lambda=68 OK
+  d=5 m=3 a=(1, 2, 2, 2) h(1)=7 codim=149 Lambda=68 OK
+  d=5 m=3 a=(2, 2, 2, 2) h(1)=8 codim=232 Lambda=68 OK
+  d=6 m=2 a=(1, 1, 1) h(1)=3 codim=19 Lambda=19 OK  (equality)
+  d=6 m=2 a=(1, 1, 2) h(1)=4 codim=32 Lambda=32 OK  (equality)
+  d=6 m=2 a=(1, 1, 3) h(1)=4 codim=37 Lambda=32 OK
+  d=6 m=2 a=(1, 2, 2) h(1)=5 codim=54 Lambda=35 OK
+  d=6 m=2 a=(1, 2, 3) h(1)=5 codim=62 Lambda=35 OK
+  d=6 m=2 a=(1, 3, 3) h(1)=5 codim=71 Lambda=35 OK
+  d=6 m=2 a=(2, 2, 2) h(1)=6 codim=92 Lambda=35 OK
+  d=6 m=2 a=(2, 2, 3) h(1)=6 codim=106 Lambda=35 OK
+  d=7 m=2 a=(1, 1, 1) h(1)=3 codim=27 Lambda=27 OK  (equality)
+  d=7 m=2 a=(1, 1, 2) h(1)=4 codim=47 Lambda=47 OK  (equality)
+  d=7 m=2 a=(1, 1, 3) h(1)=4 codim=58 Lambda=47 OK
+  d=7 m=2 a=(1, 2, 2) h(1)=5 codim=82 Lambda=50 OK
+  d=7 m=2 a=(1, 2, 3) h(1)=5 codim=101 Lambda=50 OK
+  d=7 m=2 a=(1, 3, 3) h(1)=5 codim=124 Lambda=50 OK
+  d=7 m=2 a=(2, 2, 2) h(1)=6 codim=144 Lambda=50 OK
+  d=7 m=2 a=(2, 2, 3) h(1)=6 codim=178 Lambda=50 OK
+  d=6 m=3 a=(1, 1, 1, 1) h(1)=4 codim=68 Lambda=68 OK  (equality)
+  d=6 m=3 a=(1, 1, 1, 2) h(1)=5 codim=111 Lambda=111 OK  (equality)
+  d=6 m=3 a=(1, 1, 1, 3) h(1)=5 codim=126 Lambda=111 OK
+  d=6 m=3 a=(1, 1, 2, 2) h(1)=6 codim=181 Lambda=117 OK
+  d=6 m=3 a=(1, 1, 2, 3) h(1)=6 codim=205 Lambda=117 OK
+  d=6 m=3 a=(1, 1, 3, 3) h(1)=6 codim=232 Lambda=117 OK
+  d=6 m=3 a=(1, 2, 2, 2) h(1)=7 codim=295 Lambda=117 OK
+  d=6 m=3 a=(1, 2, 2, 3) h(1)=7 codim=334 Lambda=117 OK

@@ -1,0 +1,81 @@
+[16:18:24] 00_validate_locus_fermat: python3 validate_locus.py
+[16:18:26] 01_calibrate_ag_81: python3 calibrate_ag.py
+[16:18:27] 02_generic_point_firstorder: python3 generic_point.py 0
+[16:18:37] 03_root_cause_A_lambda: python3 root_cause.py
+[16:19:15] 10_nodes_seed0: python3 nodes.py 0
+[16:19:28] 11_min_support: python3 min_support.py 0
+[16:19:40] 12_defect_gram: python3 defect_check.py
+[16:19:43] 20_series_generic_s0_M3: python3 series_run.py 0 3 generic
+[16:19:43] 20_series_generic_s0_M5: python3 series_run.py 0 5 generic
+[16:19:54] 20_series_generic_s1_M4: python3 series_run.py 1 4 generic
+[16:19:57] 20_series_generic_s2_M4: python3 series_run.py 2 4 generic
+[16:20:00] 20_series_split_s0_M4: python3 series_run.py 0 4 split
+[16:20:02] 20_series_split_s1_M4: python3 series_run.py 1 4 split
+[16:20:04] 21_validate_series_vs_AG: python3 validate_series.py 0 3
+[16:20:44] 22_II_taylor_coeffs: python3 main_II.py 0 5 0.01
+[16:20:47] 23_kappa_generic_s0: python3 kappa.py generic 0 5 0.01
+[16:20:48] 24_kappa_generic_s1: python3 kappa.py generic 1 4 0.005
+[16:20:48] 25_kappa_generic_s2: python3 kappa.py generic 2 4 0.005
+[16:20:49] 26_kappa_split_s0: python3 kappa.py split 0 4 0.005
+[16:20:49] 27_kappa_split_s1: python3 kappa.py split 1 4 0.005
+[16:20:49] 28_direct_real_eps: python3 direct_check.py
+[16:20:50] 30_exact_kappa_p1_s0: python3 exact_kappa.py 2147483647 0 4 generic
+[16:20:54] 31_exact_kappa_p2_s1: python3 exact_kappa.py 1000000009 1 4 generic
+[16:20:57] 32_exact_kappa_M6: python3 exact_kappa.py 2147483647 3 6 generic
+[16:21:29] 33_exact_kappa_mode_q_only: python3 exact_kappa.py 2147483647 4 5 q_only
+[16:21:36] 33_exact_kappa_mode_cone: python3 exact_kappa.py 2147483647 4 5 cone
+[16:21:49] 33_exact_kappa_mode_m_split: python3 exact_kappa.py 2147483647 4 5 m_split
+[16:21:56] 33_exact_kappa_mode_m_mix: python3 exact_kappa.py 2147483647 4 5 m_mix
+[16:22:01] 33_exact_kappa_mode_m_mix_rank2: python3 exact_kappa.py 2147483647 4 5 m_mix_rank2
+[16:22:07] 34_exact_kappa_detM_s3: python3 exact_kappa.py 2147483647 3 4 m_mix
+[16:22:08] 34_exact_kappa_detM_s4: python3 exact_kappa.py 2147483647 4 4 m_mix
+[16:22:10] 34_exact_kappa_detM_s5: python3 exact_kappa.py 2147483647 5 4 m_mix
+[16:22:12] 40_exact_obstr_n6: python3 exact_obstruction.py 6 2147483647 0 4 generic 1,-1,2,1/2,-3
+[16:22:16] 41_exact_obstr_n6_split: python3 exact_obstruction.py 6 2147483647 0 4 split 1,-1,2
+[16:22:18] 42_exact_obstr_n6_pair112: python3 exact_obstruction.py 6 1000000009 7 4 generic 1,-1,2,5/3
+[16:22:22] 42_exact_obstr_n6_pair122: python3 exact_obstruction.py 6 1000000009 7 4 generic 1,-1,2,5/3
+[16:22:26] 42_exact_obstr_n6_pair222: python3 exact_obstruction.py 6 1000000009 7 4 generic 1,-1,2,5/3
+[16:22:29] 42_exact_obstr_n6_pair121: python3 exact_obstruction.py 6 1000000009 7 4 generic 1,-1,2,5/3
+[16:22:33] 43_exact_obstr_n8_s0: python3 exact_obstruction.py 8 2147483647 0 3 generic 1,-1,2,1/2
+[16:22:51] 44_exact_obstr_n8_s1: python3 exact_obstruction.py 8 1000000009 1 3 generic 1,-1,3/2
+[16:23:11] 45_exact_obstr_n8_split: python3 exact_obstruction.py 8 2147483647 0 3 split 1,-1,2
+[16:23:20] 50_indep_n6_generic_s0: python3 independent_check.py 0 generic
+[16:23:34] 50_indep_n6_generic_s1: python3 independent_check.py 1 generic
+[16:23:47] 50_indep_n6_generic_s2: python3 independent_check.py 2 generic
+[16:24:01] 50_indep_n6_generic_s3: python3 independent_check.py 3 generic
+[16:24:15] 50_indep_n6_generic_s4: python3 independent_check.py 4 generic
+[16:24:28] 50_indep_n6_generic_s5: python3 independent_check.py 5 generic
+[16:24:43] 50_indep_n6_generic_s6: python3 independent_check.py 6 generic
+[16:24:57] 50_indep_n6_generic_s7: python3 independent_check.py 7 generic
+[16:25:10] 50_indep_n6_generic_s8: python3 independent_check.py 8 generic
+[16:25:24] 51_indep_n6_degM_s1: python3 independent_check.py 1 degM
+[16:25:37] 51_indep_n6_degM_s2: python3 independent_check.py 2 degM
+[16:25:51] 51_indep_n6_degM_s3: python3 independent_check.py 3 degM
+[16:26:05] 51_indep_n6_degM_s4: python3 independent_check.py 4 degM
+[16:26:19] 52_exact_indep_p1_s0: python3 exact_independent.py 2147483647 0
+[16:26:23] 52_exact_indep_p1_s1: python3 exact_independent.py 2147483647 1
+[16:26:26] 52_exact_indep_p1_s2: python3 exact_independent.py 2147483647 2
+[16:26:30] 52_exact_indep_p1_s3: python3 exact_independent.py 2147483647 3
+[16:26:34] 52_exact_indep_p1_s4: python3 exact_independent.py 2147483647 4
+[16:26:38] 52_exact_indep_p1_s5: python3 exact_independent.py 2147483647 5
+[16:26:38] 52_exact_indep_p1_s6: python3 exact_independent.py 2147483647 6
+[16:26:42] 52_exact_indep_p1_s7: python3 exact_independent.py 2147483647 7
+[16:26:46] 52_exact_indep_p1_s8: python3 exact_independent.py 2147483647 8
+[16:26:49] 52_exact_indep_p1_s9: python3 exact_independent.py 2147483647 9
+[16:26:50] 52_exact_indep_p1_s10: python3 exact_independent.py 2147483647 10
+[16:26:53] 52_exact_indep_p1_s11: python3 exact_independent.py 2147483647 11
+[16:26:57] 52_exact_indep_p1_s12: python3 exact_independent.py 2147483647 12
+[16:27:01] 53_exact_indep_p2_s13: python3 exact_independent.py 1000000009 13
+[16:27:05] 53_exact_indep_p2_s14: python3 exact_independent.py 1000000009 14
+[16:27:09] 53_exact_indep_p2_s15: python3 exact_independent.py 1000000009 15
+[16:27:13] 54_exact_indep_degM_s1: python3 exact_independent.py 1000000009 1 degM
+[16:27:16] 54_exact_indep_degM_s2: python3 exact_independent.py 1000000009 2 degM
+[16:27:20] 54_exact_indep_degM_s3: python3 exact_independent.py 1000000009 3 degM
+[16:27:24] 54_exact_indep_degM_s4: python3 exact_independent.py 1000000009 4 degM
+[16:27:28] 54_exact_indep_degM_s5: python3 exact_independent.py 1000000009 5 degM
+[16:27:28] 54_exact_indep_degM_s6: python3 exact_independent.py 1000000009 6 degM
+[16:27:31] 60_validate_n8_vs_AG: python3 validate_n8.py
+[16:28:10] 61_indep_n8_s0: python3 independent_check_n8.py 0
+[16:28:50] 61_indep_n8_s1: python3 independent_check_n8.py 1
+[16:29:30] 61_indep_n8_s2: python3 independent_check_n8.py 2
+done. Summaries: grep -h -E 'EQUAL|DIFFERENT|nonzero obstruction|κ =|II / ' ../results/*.log

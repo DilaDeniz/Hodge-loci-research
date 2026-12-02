@@ -1,0 +1,9 @@
+X = V(tr adj M) is smooth  (75s)
+codim (I_T20(4) + J_4) = 1
+Hilbert function of the Gorenstein algebra of [T20]: (1, 7, 12, 7, 1)   (type LP: (1, 7, 12, 7, 1))
+linear forms in the ideal: 1;  it is tr M up to scale: True
+total 75s
+
+real	1m26.561s
+user	1m24.349s
+sys	0m1.867s

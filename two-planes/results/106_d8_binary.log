@@ -1,0 +1,7 @@
+W0( s**2 ) = -(c2*s - c3*u)/20   coefficients: [-c2/20, c3/20]
+W0( u**2 ) = (c0*s - c1*u)/20   coefficients: [c0/20, -c1/20]
+T(A,B) entry (0,0): a4*b8 - a5*b7 - a7*b5 + a8*b4
+
+real	0m0.429s
+user	0m0.400s
+sys	0m0.020s

@@ -1,0 +1,26 @@
+degs=(2, 3) k=4 c=4 seed=1: codim TV_Z=40, rank dPhi={7: 39, 11: 39}, coker 325 (common 325)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   using 8 of the 325 cokernel basis vectors
+   P0 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + 430199 l + -414366 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + -52007 l + -123671 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {-303864, 41228}
+   invariance under TV_Z: True  (70s)
+degs=(2, 3) k=4 c=5 seed=1: codim TV_Z=40, rank dPhi={7: 39, 11: 39}, coker 325 (common 325)
+   ker dPhi / TV_Z: 1 directions lambda E1^a - E2^a
+   using 8 of the 325 cokernel basis vectors
+   P0 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P1 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P2 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P3 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P4 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P5 (a,b)=(0,0): II = 0 + 0 l + 0 l^2 + 0 l^3
+   P6 (a,b)=(0,0): II = 0 + -189781 l + -147163 l^2 + 0 l^3
+   P7 (a,b)=(0,0): II = 0 + 105943 l + 108937 l^2 + 0 l^3
+   II(lambda) = lambda (lambda - l0) Q with l0 in {117627, 53742}
+   invariance under TV_Z: True  (56s)

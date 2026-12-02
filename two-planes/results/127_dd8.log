@@ -1,0 +1,20 @@
+mode generic: codim (I_T(5) + J_5) = 1   (4s)
+   rank S_3 x S_2 -> C: 26  (codim of T NL([T]));   rank S_4 x S_1 -> C: 9
+(1) Hilbert function of S/(x9, Q, I_A, I_B) in degrees 1..5: [9, 26, 26, 9, 1];  J_2 in I_2: True
+(2) dim I_3 = 194: codimension of the family = 26
+(3) codim I_5 = 1;  phi_T is the socle functional of S/I: True
+(4) T_X NL([T]) = I_3: True
+(5) Hilbert function of C[x0..x8]/(I_A + I_B): [9, 27, 35, 36, 36]  (stabilises at 36 = number of nodes of the hyperplane section)
+total 17s
+mode generic: codim (I_T(5) + J_5) = 1   (4s)
+   rank S_3 x S_2 -> C: 26  (codim of T NL([T]));   rank S_4 x S_1 -> C: 9
+(1) Hilbert function of S/(x9, Q, I_A, I_B) in degrees 1..5: [9, 26, 26, 9, 1];  J_2 in I_2: True
+(2) dim I_3 = 194: codimension of the family = 26
+(3) codim I_5 = 1;  phi_T is the socle functional of S/I: True
+(4) T_X NL([T]) = I_3: True
+(5) Hilbert function of C[x0..x8]/(I_A + I_B): [9, 27, 35, 36, 36]  (stabilises at 36 = number of nodes of the hyperplane section)
+total 17s
+
+real	0m33.655s
+user	0m32.493s
+sys	0m1.099s

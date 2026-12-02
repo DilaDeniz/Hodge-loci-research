@@ -1,0 +1,11 @@
+nodes on Π1: 8 (incl. p) ; on Π2: 8 (incl. p)  -> total distinct = 15
+det(L)          : minimal # smoothed nodes = 1; #minimal sets = 1; (contains p, #Π1, #Π2) patterns: {(True, 0, 0): 1}
+E1 (keeps Π2)   : minimal # smoothed nodes = 4; #minimal sets = 35; (contains p, #Π1, #Π2) patterns: {(False, 4, 0): 35}
+E2 (keeps Π1)   : minimal # smoothed nodes = 4; #minimal sets = 35; (contains p, #Π1, #Π2) patterns: {(False, 0, 4): 35}
+A_λ, λ=-1       : minimal # smoothed nodes = 5; #minimal sets = 70; (contains p, #Π1, #Π2) patterns: {(True, 4, 0): 35, (True, 0, 4): 35}
+A_λ, λ=2        : minimal # smoothed nodes = 5; #minimal sets = 70; (contains p, #Π1, #Π2) patterns: {(True, 4, 0): 35, (True, 0, 4): 35}
+A_λ, λ=0.5      : minimal # smoothed nodes = 5; #minimal sets = 70; (contains p, #Π1, #Π2) patterns: {(True, 4, 0): 35, (True, 0, 4): 35}
+
+real	0m12.667s
+user	0m13.032s
+sys	0m0.044s

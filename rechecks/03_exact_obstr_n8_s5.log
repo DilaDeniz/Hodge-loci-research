@@ -1,0 +1,9 @@
+n=8, Π2=P(1, 1, 1, 0, 0), p=1000000009, seed=5, M=3, mode=generic: |g|=214, #equations=45, dim S3=220, rank TVZ(0)=200
+  λ=    1: rank dΦ=19, coker=26, A∉TVZ: True, nonzero obstruction components per order eps^0..3: [0, 0, 0, 0]   [well-definedness on T V_Z: OK]
+  λ=   -1: rank dΦ=19, coker=26, A∉TVZ: True, nonzero obstruction components per order eps^0..3: [0, 0, 9, 14]   [well-definedness on T V_Z: OK]
+  λ=    2: rank dΦ=19, coker=26, A∉TVZ: True, nonzero obstruction components per order eps^0..3: [0, 0, 9, 14]   [well-definedness on T V_Z: OK]
+  λ=  1/3: rank dΦ=19, coker=26, A∉TVZ: True, nonzero obstruction components per order eps^0..3: [0, 0, 9, 14]   [well-definedness on T V_Z: OK]
+
+real	0m22.155s
+user	0m21.242s
+sys	0m0.690s

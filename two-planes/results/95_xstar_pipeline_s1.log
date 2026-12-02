@@ -1,0 +1,8 @@
+seed 1 [xstar] Π1: ψ system (456 unknowns, 6336 eqs): consistent=True, unique=True
+seed 1 [xstar] Π2: ψ system (456 unknowns, 6336 eqs): consistent=True, unique=True
+   κ mod p = 0,  -det(M)/4 mod p = 0  (det M = 0)  ->  EQUAL
+   λ=1 identity (c-2b1)+κ ≡ 0: True;  ψ2(x7E1²) ≡ 0: True;  ψ1(x7E2²) ≡ 0: True
+
+real	0m2.081s
+user	0m1.928s
+sys	0m0.048s

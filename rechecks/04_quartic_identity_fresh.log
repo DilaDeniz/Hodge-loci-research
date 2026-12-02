@@ -1,0 +1,5 @@
+seed 700: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 787163; c'/c = 883964
+seed 701: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 976621; c'/c = 408877
+seed 702: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 52728; c'/c = 455806
+seed 703: x5*x_i parts zero: True; one constant c for the four adj entries: True; c = 200510; c'/c = 242770
+identity holds at 4/4 random points

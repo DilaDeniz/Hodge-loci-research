@@ -1,0 +1,10 @@
+[p=16777213 seed=1 lam=2] arc of order 6 in NL(delta) through a point of D, leaving V_Z  (53s)
+   Theta_(k+1) expanded modulo eps^5 on the 330 quartic monomials  (68s)
+solutions modulo eps^5: 93;  span of the leading terms q_0: dim 9;  dim J_2 = 8;  span(q_0) + J_2: dim 9
+x7^2 in span(q_0) + J_2: True
+x7*x0 in span: False; x7*x1 in span: False; x7*x2 in span: False; x7*x3 in span: False; x7*x4 in span: False; x7*x5 in span: False; x7*x6 in span: False; 
+a representative q_0 outside J_2: nonzero on Pi1: True  nonzero on Pi2: True  number of terms: 36
+
+real	1m7.971s
+user	0m59.804s
+sys	0m6.432s

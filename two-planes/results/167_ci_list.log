@@ -1,0 +1,108 @@
+cases with positive excess at generic lambda (degs, k, c, excess, excess at lambda_c):
+   (3,) k=2 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (3,) k=2 c=2: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (3,) k=2 c=3: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (3,) k=3 c=1: excess 2, at lambda_c 3  h^(k+1,k-1)=8, codim V_Z=7, rank dPhi=5: ATYPICAL (borderline)
+   (3,) k=3 c=2: excess 2, at lambda_c 2  h^(k+1,k-1)=8, codim V_Z=8, rank dPhi=6: ATYPICAL (borderline)
+   (3,) k=3 c=3: excess 1, at lambda_c 1  h^(k+1,k-1)=8, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (3,) k=4 c=1: excess 2, at lambda_c 6  h^(k+1,k-1)=45, codim V_Z=16, rank dPhi=14: ATYPICAL (borderline)
+   (3,) k=4 c=2: excess 2, at lambda_c 3  h^(k+1,k-1)=45, codim V_Z=19, rank dPhi=17: ATYPICAL (borderline)
+   (3,) k=4 c=3: excess 1, at lambda_c 1  h^(k+1,k-1)=45, codim V_Z=20, rank dPhi=19: ATYPICAL (borderline)
+   (4,) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (4,) k=1 c=2: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (4,) k=2 c=1: excess 2, at lambda_c 3  h^(k+1,k-1)=21, codim V_Z=11, rank dPhi=9: ATYPICAL (borderline)
+   (4,) k=2 c=2: excess 1, at lambda_c 1  h^(k+1,k-1)=21, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (5,) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=4, codim V_Z=4, rank dPhi=3: ATYPICAL (borderline)
+   (5,) k=2 c=1: excess 1, at lambda_c 3  h^(k+1,k-1)=120, codim V_Z=22, rank dPhi=21: ATYPICAL (borderline)
+   (2, 3) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (2, 3) k=1 c=2: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (2, 3) k=2 c=1: excess 2, at lambda_c 3  h^(k+1,k-1)=8, codim V_Z=7, rank dPhi=5: ATYPICAL (borderline)
+   (2, 3) k=2 c=2: excess 2, at lambda_c 2  h^(k+1,k-1)=8, codim V_Z=8, rank dPhi=6: ATYPICAL (borderline)
+   (2, 3) k=2 c=3: excess 1, at lambda_c 1  h^(k+1,k-1)=8, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (2, 3) k=3 c=1: excess 2, at lambda_c 6  h^(k+1,k-1)=45, codim V_Z=16, rank dPhi=14: ATYPICAL (borderline)
+   (2, 3) k=3 c=2: excess 2, at lambda_c 3  h^(k+1,k-1)=45, codim V_Z=19, rank dPhi=17: ATYPICAL (borderline)
+   (2, 3) k=3 c=3: excess 1, at lambda_c 1  h^(k+1,k-1)=45, codim V_Z=20, rank dPhi=19: ATYPICAL (borderline)
+   (2, 3) k=3 c=4: excess 1, at lambda_c 1  h^(k+1,k-1)=45, codim V_Z=20, rank dPhi=19: ATYPICAL (borderline)
+   (2, 3) k=4 c=4: excess 1, at lambda_c 1  h^(k+1,k-1)=220, codim V_Z=40, rank dPhi=39: ATYPICAL (borderline)
+   (2, 3) k=4 c=5: excess 1, at lambda_c 1  h^(k+1,k-1)=220, codim V_Z=40, rank dPhi=39: ATYPICAL (borderline)
+   (2, 3) k=5 c=5: excess 1, at lambda_c 1
+   (2, 3) k=5 c=6: excess 1, at lambda_c 1
+   (2, 3) k=6 c=6: excess 1, at lambda_c 1
+   (2, 3) k=6 c=7: excess 1, at lambda_c 1
+   (2, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=5, codim V_Z=4, rank dPhi=3: ATYPICAL (borderline)
+   (2, 4) k=2 c=1: excess 1, at lambda_c 3  h^(k+1,k-1)=77, codim V_Z=16, rank dPhi=15: ATYPICAL (borderline)
+   (2, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=14, codim V_Z=6, rank dPhi=5: ATYPICAL (borderline)
+   (3, 3) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=5, codim V_Z=4, rank dPhi=3: ATYPICAL (borderline)
+   (3, 3) k=2 c=1: excess 1, at lambda_c 3  h^(k+1,k-1)=49, codim V_Z=14, rank dPhi=13: ATYPICAL (borderline)
+   (3, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=15, codim V_Z=6, rank dPhi=5: ATYPICAL (borderline)
+   (3, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=34, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (4, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=35, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (4, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=69, codim V_Z=10, rank dPhi=9: ATYPICAL (borderline)
+   (5, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=124, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (2, 2, 2) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (2, 2, 2) k=1 c=2: excess 1, at lambda_c 1  h^(k+1,k-1)=1, codim V_Z=2, rank dPhi=1: typical
+   (2, 2, 2) k=2 c=1: excess 2, at lambda_c 3  h^(k+1,k-1)=3, codim V_Z=5, rank dPhi=3: typical
+   (2, 2, 2) k=2 c=2: excess 3, at lambda_c 3  h^(k+1,k-1)=3, codim V_Z=6, rank dPhi=3: typical
+   (2, 2, 2) k=2 c=3: excess 3, at lambda_c 3  h^(k+1,k-1)=3, codim V_Z=6, rank dPhi=3: typical
+   (2, 2, 2) k=3 c=1: excess 3, at lambda_c 6  h^(k+1,k-1)=6, codim V_Z=9, rank dPhi=6: typical
+   (2, 2, 2) k=3 c=2: excess 5, at lambda_c 6  h^(k+1,k-1)=6, codim V_Z=11, rank dPhi=6: typical
+   (2, 2, 2) k=3 c=3: excess 6, at lambda_c 6  h^(k+1,k-1)=6, codim V_Z=12, rank dPhi=6: typical
+   (2, 2, 2) k=3 c=4: excess 6, at lambda_c 6  h^(k+1,k-1)=6, codim V_Z=12, rank dPhi=6: typical
+   (2, 2, 2) k=4 c=1: excess 4, at lambda_c 10  h^(k+1,k-1)=10, codim V_Z=14, rank dPhi=10: typical
+   (2, 2, 2) k=4 c=2: excess 7, at lambda_c 10  h^(k+1,k-1)=10, codim V_Z=17, rank dPhi=10: typical
+   (2, 2, 2) k=4 c=3: excess 9, at lambda_c 10  h^(k+1,k-1)=10, codim V_Z=19, rank dPhi=10: typical
+   (2, 2, 2) k=4 c=4: excess 10, at lambda_c 10  h^(k+1,k-1)=10, codim V_Z=20, rank dPhi=10: typical
+   (2, 2, 2) k=4 c=5: excess 10, at lambda_c 10  h^(k+1,k-1)=10, codim V_Z=20, rank dPhi=10: typical
+   (2, 2, 2) k=5 c=1: excess 5, at lambda_c 15
+   (2, 2, 2) k=5 c=2: excess 9, at lambda_c 15
+   (2, 2, 2) k=5 c=3: excess 12, at lambda_c 15
+   (2, 2, 2) k=5 c=4: excess 14, at lambda_c 15
+   (2, 2, 2) k=5 c=5: excess 15, at lambda_c 15
+   (2, 2, 2) k=5 c=6: excess 15, at lambda_c 15
+   (2, 2, 2) k=6 c=1: excess 6, at lambda_c 21
+   (2, 2, 2) k=6 c=2: excess 11, at lambda_c 21
+   (2, 2, 2) k=6 c=3: excess 15, at lambda_c 21
+   (2, 2, 2) k=6 c=4: excess 18, at lambda_c 21
+   (2, 2, 2) k=6 c=5: excess 20, at lambda_c 21
+   (2, 2, 2) k=6 c=6: excess 21, at lambda_c 21
+   (2, 2, 2) k=6 c=7: excess 21, at lambda_c 21
+   (2, 2, 3) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=6, codim V_Z=4, rank dPhi=3: ATYPICAL (borderline)
+   (2, 2, 3) k=2 c=1: excess 1, at lambda_c 3  h^(k+1,k-1)=42, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (2, 2, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=19, codim V_Z=6, rank dPhi=5: ATYPICAL (borderline)
+   (2, 2, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=44, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (2, 3, 3) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=20, codim V_Z=6, rank dPhi=5: ATYPICAL (borderline)
+   (2, 3, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=49, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (2, 3, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=99, codim V_Z=10, rank dPhi=9: ATYPICAL (borderline)
+   (2, 4, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=103, codim V_Z=10, rank dPhi=9: ATYPICAL (borderline)
+   (2, 4, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=189, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (2, 5, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=324, codim V_Z=14, rank dPhi=13: ATYPICAL (borderline)
+   (3, 3, 3) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=53, codim V_Z=8, rank dPhi=7: ATYPICAL (borderline)
+   (3, 3, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=113, codim V_Z=10, rank dPhi=9: ATYPICAL (borderline)
+   (3, 3, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=209, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (3, 4, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=219, codim V_Z=12, rank dPhi=11: ATYPICAL (borderline)
+   (3, 4, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=379, codim V_Z=14, rank dPhi=13: ATYPICAL (borderline)
+   (3, 5, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=624, codim V_Z=16, rank dPhi=15: ATYPICAL (borderline)
+   (4, 4, 4) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=399, codim V_Z=14, rank dPhi=13: ATYPICAL (borderline)
+   (4, 4, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=659, codim V_Z=16, rank dPhi=15: ATYPICAL (borderline)
+   (4, 5, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1049, codim V_Z=18, rank dPhi=17: ATYPICAL (borderline)
+   (5, 5, 5) k=1 c=1: excess 1, at lambda_c 1  h^(k+1,k-1)=1624, codim V_Z=20, rank dPhi=19: ATYPICAL (borderline)
+skipped (too large): [((4,), 6, 1), ((5,), 6, 1), ((5,), 6, 2), ((2, 4), 6, 1), ((2, 4), 6, 2), ((2, 5), 5, 1), ((2, 5), 6, 1), ((2, 5), 6, 2), ((3, 3), 6, 1), ((3, 4), 5, 1), ((3, 4), 6, 1), ((3, 4), 6, 2), ((3, 5), 5, 1), ((3, 5), 6, 1), ((3, 5), 6, 2), ((3, 5), 6, 3), ((4, 4), 5, 1), ((4, 4), 6, 1), ((4, 4), 6, 2), ((4, 4), 6, 3), ((4, 5), 5, 1), ((4, 5), 5, 2), ((4, 5), 6, 1), ((4, 5), 6, 2), ((4, 5), 6, 3), ((5, 5), 4, 1), ((5, 5), 5, 1), ((5, 5), 5, 2), ((5, 5), 6, 1), ((5, 5), 6, 2), ((5, 5), 6, 3), ((2, 2, 4), 5, 1), ((2, 2, 4), 6, 1), ((2, 2, 4), 6, 2), ((2, 2, 5), 5, 1), ((2, 2, 5), 5, 2), ((2, 2, 5), 6, 1), ((2, 2, 5), 6, 2), ((2, 2, 5), 6, 3), ((2, 3, 3), 6, 1), ((2, 3, 3), 6, 2), ((2, 3, 4), 5, 1), ((2, 3, 4), 6, 1), ((2, 3, 4), 6, 2), ((2, 3, 4), 6, 3), ((2, 3, 5), 5, 1), ((2, 3, 5), 5, 2), ((2, 3, 5), 6, 1), ((2, 3, 5), 6, 2), ((2, 3, 5), 6, 3), ((2, 4, 4), 5, 1), ((2, 4, 4), 5, 2), ((2, 4, 4), 6, 1), ((2, 4, 4), 6, 2), ((2, 4, 4), 6, 3), ((2, 4, 5), 4, 1), ((2, 4, 5), 5, 1), ((2, 4, 5), 5, 2), ((2, 4, 5), 6, 1), ((2, 4, 5), 6, 2), ((2, 4, 5), 6, 3), ((2, 5, 5), 4, 1), ((2, 5, 5), 5, 1), ((2, 5, 5), 5, 2), ((2, 5, 5), 6, 1), ((2, 5, 5), 6, 2), ((2, 5, 5), 6, 3), ((2, 5, 5), 6, 4), ((3, 3, 3), 5, 1), ((3, 3, 3), 6, 1), ((3, 3, 3), 6, 2), ((3, 3, 3), 6, 3), ((3, 3, 4), 5, 1), ((3, 3, 4), 5, 2), ((3, 3, 4), 6, 1), ((3, 3, 4), 6, 2), ((3, 3, 4), 6, 3), ((3, 3, 5), 4, 1), ((3, 3, 5), 5, 1), ((3, 3, 5), 5, 2), ((3, 3, 5), 6, 1), ((3, 3, 5), 6, 2), ((3, 3, 5), 6, 3), ((3, 4, 4), 4, 1), ((3, 4, 4), 5, 1), ((3, 4, 4), 5, 2), ((3, 4, 4), 6, 1), ((3, 4, 4), 6, 2), ((3, 4, 4), 6, 3), ((3, 4, 5), 4, 1), ((3, 4, 5), 5, 1), ((3, 4, 5), 5, 2), ((3, 4, 5), 6, 1), ((3, 4, 5), 6, 2), ((3, 4, 5), 6, 3), ((3, 4, 5), 6, 4), ((3, 5, 5), 4, 1), ((3, 5, 5), 5, 1), ((3, 5, 5), 5, 2), ((3, 5, 5), 6, 1), ((3, 5, 5), 6, 2), ((3, 5, 5), 6, 3), ((3, 5, 5), 6, 4), ((4, 4, 4), 4, 1), ((4, 4, 4), 5, 1), ((4, 4, 4), 5, 2), ((4, 4, 4), 6, 1), ((4, 4, 4), 6, 2), ((4, 4, 4), 6, 3), ((4, 4, 4), 6, 4), ((4, 4, 5), 4, 1), ((4, 4, 5), 5, 1), ((4, 4, 5), 5, 2), ((4, 4, 5), 6, 1), ((4, 4, 5), 6, 2), ((4, 4, 5), 6, 3), ((4, 4, 5), 6, 4), ((4, 5, 5), 4, 1), ((4, 5, 5), 5, 1), ((4, 5, 5), 5, 2), ((4, 5, 5), 5, 3), ((4, 5, 5), 6, 1), ((4, 5, 5), 6, 2), ((4, 5, 5), 6, 3), ((4, 5, 5), 6, 4), ((5, 5, 5), 4, 1), ((5, 5, 5), 5, 1), ((5, 5, 5), 5, 2), ((5, 5, 5), 5, 3), ((5, 5, 5), 6, 1), ((5, 5, 5), 6, 2), ((5, 5, 5), 6, 3), ((5, 5, 5), 6, 4)]
+
+dimension 10 and 12: h^(k+1,k-1) and codim V_Z
+(2, 2, 2) 5 1 excess 5 h 15 codim 20 rank 15 typical
+(2, 2, 2) 5 2 excess 9 h 15 codim 24 rank 15 typical
+(2, 2, 2) 5 3 excess 12 h 15 codim 27 rank 15 typical
+(2, 2, 2) 5 4 excess 14 h 15 codim 29 rank 15 typical
+(2, 2, 2) 5 5 excess 15 h 15 codim 30 rank 15 typical
+(2, 2, 2) 5 6 excess 15 h 15 codim 30 rank 15 typical
+(2, 2, 2) 6 1 excess 6 h 21 codim 27 rank 21 typical
+(2, 2, 2) 6 2 excess 11 h 21 codim 32 rank 21 typical
+(2, 2, 2) 6 3 excess 15 h 21 codim 36 rank 21 typical
+(2, 2, 2) 6 4 excess 18 h 21 codim 39 rank 21 typical
+(2, 2, 2) 6 5 excess 20 h 21 codim 41 rank 21 typical
+(2, 2, 2) 6 6 excess 21 h 21 codim 42 rank 21 typical
+(2, 2, 2) 6 7 excess 21 h 21 codim 42 rank 21 typical
+(2, 3) 5 5 excess 1 h 1001 codim 70 rank 69 ATYPICAL
+(2, 3) 5 6 excess 1 h 1001 codim 70 rank 69 ATYPICAL
+(2, 3) 6 6 excess 1 h 4368 codim 112 rank 111 ATYPICAL
+(2, 3) 6 7 excess 1 h 4368 codim 112 rank 111 ATYPICAL

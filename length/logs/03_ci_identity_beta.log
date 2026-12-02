@@ -1,0 +1,2 @@
+CI identity: 3391 cases (3<=d<=8, 1<=m<=5, all degree tuples), failures=0
+beta closed form: 481 level>=4 cases (4<=d<=24, 2<=m<=24): violations=0; beta strictly decreasing in k: failures=0

@@ -1,0 +1,97 @@
+Gr(2,5)∩(2, 2) ss-cv-c1: excess 2; cokernel = 12 (I∩I) + 2 extra directions, polynomial basis of degrees [0, 0]; first-order exceptional [402806]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 6
+  candidate roots in F_p: [(0, 3), (402806, 3)]; irreducible factors of higher degree: []
+  lambda=402806: excess 4, cokernel 12+4, quotient dims [10, 20, 35, 56, 84, 120, 165] -> no nonzero zero: False
+Gr(2,5)∩(2, 2) rr-pt: excess 2; cokernel = 10 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 4
+  candidate roots in F_p: [(-478373, 1), (0, 3)]; irreducible factors of higher degree: []
+  lambda=-478373: excess 2, cokernel 10+0, quotient dims [1, 0, 0, 0, 0] -> no nonzero zero: True
+Gr(2,5)∩(2, 2) sr-line: excess 1; cokernel = 12 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional [-6152]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (-6152, 1)]; irreducible factors of higher degree: []
+  lambda=-6152: excess 3, cokernel 12+2, quotient dims [6, 10, 15, 21, 28, 36] -> no nonzero zero: False
+Gr(2,5)∩(2, 2) sr-pt: excess 2; cokernel = 10 (I∩I) + 1 extra directions, polynomial basis of degrees [0]; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 6
+  candidate roots in F_p: [(0, 3), (-190655, 3)]; irreducible factors of higher degree: []
+  lambda=-190655: excess 2, cokernel 10+1, quotient dims [3, 4, 5, 6, 7] -> no nonzero zero: False
+Gr(2,5)∩(1, 3) ss-cv-c1: excess 2; cokernel = 46 (I∩I) + 2 extra directions, polynomial basis of degrees [0, 0]; first-order exceptional [84182]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 6
+  candidate roots in F_p: [(0, 3), (84182, 3)]; irreducible factors of higher degree: []
+  lambda=84182: excess 4, cokernel 46+4, quotient dims [10, 20, 35, 56, 84, 120, 165] -> no nonzero zero: False
+Gr(2,5)∩(1, 3) rr-pt: excess 2; cokernel = 44 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 3
+  candidate roots in F_p: [(0, 3)]; irreducible factors of higher degree: []
+Gr(2,5)∩(1, 3) rr-dj1: excess 1; cokernel = 43 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (133653, 1)]; irreducible factors of higher degree: []
+  lambda=133653: excess 1, cokernel 43+0, quotient dims [1, 1, 1, 1] -> no nonzero zero: False
+Gr(2,5)∩(1, 3) sr-line: excess 1; cokernel = 46 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional [-264463]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (-264463, 1)]; irreducible factors of higher degree: []
+  lambda=-264463: excess 3, cokernel 46+2, quotient dims [6, 10, 15, 21, 28, 36] -> no nonzero zero: False
+Gr(2,5)∩(1, 3) sr-pt: excess 2; cokernel = 44 (I∩I) + 1 extra directions, polynomial basis of degrees [0]; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 6
+  candidate roots in F_p: [(0, 3), (496768, 3)]; irreducible factors of higher degree: []
+  lambda=496768: excess 2, cokernel 44+1, quotient dims [3, 4, 5, 6, 7] -> no nonzero zero: False
+Gr(2,6)∩(1, 1, 1, 2) ss-cv-c1: excess 2; cokernel = 11 (I∩I) + 3 extra directions, polynomial basis of degrees [0, 0, 0]; first-order exceptional [-1]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 6
+  candidate roots in F_p: [(0, 3), (-1, 3)]; irreducible factors of higher degree: []
+  lambda=-1: excess 4, cokernel 11+5, quotient dims [10, 20, 35, 56, 84, 120, 165] -> no nonzero zero: False
+Gr(2,6)∩(1, 1, 1, 2) rr-pt: excess 4; cokernel = 10 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [8, 12, 16, 20, 24, 28, 32], direct [8, 12, 16, 20, 24, 28, 32]
+  check lambda=907798: quotient dims polynomial model [8, 12, 16, 20, 24, 28, 32], direct [8, 12, 16, 20, 24, 28, 32]
+  generic lambda: common zero
+Gr(2,6)∩(1, 1, 1, 2) rr-dj1: excess 3; cokernel = 9 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [5, 7, 9, 11, 13, 15], direct [5, 7, 9, 11, 13, 15]
+  check lambda=907798: quotient dims polynomial model [5, 7, 9, 11, 13, 15], direct [5, 7, 9, 11, 13, 15]
+  generic lambda: common zero
+Gr(2,6)∩(1, 1, 1, 2) rr-dj0: excess 3; cokernel = 9 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0, 0, 0], direct [0, 0, 0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 12
+  candidate roots in F_p: [(0, 6), (230997, 6)]; irreducible factors of higher degree: []
+  lambda=230997: excess 3, cokernel 9+0, quotient dims [6, 10, 15, 21, 28, 36] -> no nonzero zero: False
+Gr(2,6)∩(1, 1, 1, 2) sr-line: excess 1; cokernel = 11 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional [177525]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (177525, 1)]; irreducible factors of higher degree: []
+  lambda=177525: excess 3, cokernel 11+2, quotient dims [6, 10, 15, 21, 28, 36] -> no nonzero zero: False
+Gr(2,6)∩(1, 1, 1, 2) sr-pt: excess 3; cokernel = 10 (I∩I) + 1 extra directions, polynomial basis of degrees [0]; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [4, 4, 4, 4, 4, 4], direct [4, 4, 4, 4, 4, 4]
+  check lambda=907798: quotient dims polynomial model [4, 4, 4, 4, 4, 4], direct [4, 4, 4, 4, 4, 4]
+  generic lambda: common zero
+Gr(2,6)∩(1, 1, 1, 2) sr-dj2: excess 1; cokernel = 9 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [1, 1, 1, 1], direct [1, 1, 1, 1]
+  check lambda=907798: quotient dims polynomial model [1, 1, 1, 1], direct [1, 1, 1, 1]
+  generic lambda: common zero
+Gr(2,6)∩(1, 1, 1, 2) sr-dj1: excess 1; cokernel = 9 (I∩I) + 0 extra directions, polynomial basis of degrees []; first-order exceptional []
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  check lambda=907798: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (-125587, 1)]; irreducible factors of higher degree: []
+  lambda=-125587: excess 1, cokernel 9+0, quotient dims [1, 1, 1, 1] -> no nonzero zero: False
+Gr(2,7)∩(1, 1, 1, 2) ss-cv-c1: excess 1; cokernel = 265 (I∩I) + 26 extra directions, polynomial basis of degrees [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]; first-order exceptional [-1]
+  check lambda=474356: quotient dims polynomial model [0, 0, 0, 0], direct [0, 0, 0, 0]
+  Artinian in degree 2 for generic lambda; entries of degree <= 2; gcd of three random maximal-minor combinations: degree 2
+  candidate roots in F_p: [(0, 1), (-1, 1)]; irreducible factors of higher degree: []

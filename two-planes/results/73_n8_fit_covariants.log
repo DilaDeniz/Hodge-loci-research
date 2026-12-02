@@ -1,0 +1,4 @@
+a = x8: 20 equations, 20 library terms
+   EXACT FIT (2 terms, residual 1.8e-10): -0.010417·(C,qb)2*<JJ>  +  -0.004167·((C,J)1,(J,qb)1)2
+a = x9: 20 equations, 20 library terms
+   EXACT FIT (2 terms, residual 1.8e-10): +0.010417·(C,qb)2*<JJ>  +  +0.004167·((C,J)1,(J,qb)1)2
