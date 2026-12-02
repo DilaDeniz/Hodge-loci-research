@@ -6,6 +6,7 @@ Zeynep Dila Deniz · Independent researcher
 
 | folder | content |
 |---|---|
+| `summary/` | Two-page summary of all results (start here). |
 | `two-planes/` | Main note (v3.7): Hodge loci in every degree and dimension; two linear subspaces, blocks, joins, scrolls. Movasati's conjecture for cubic sixfolds and eightfolds. Code and logs. |
 | `conjecture-B/` | Conjecture B, first rungs: linear cycles conjecture on a dense open set containing the Fermat hypersurface; codimension ladder. |
 | `length/` | The length of a Hodge class; degenerate Hodge classes; LG(3,6) on cubic 12-folds. |

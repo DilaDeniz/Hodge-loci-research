@@ -1,0 +1,41 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amssymb,booktabs,enumitem,hyperref}
+\newcommand{\NL}{\operatorname{NL}}\newcommand{\QQ}{\mathbb Q}\newcommand{\PP}{\mathbb P}\newcommand{\II}{\mathrm{II}}
+\title{Hodge loci of hypersurfaces: summary of results}
+\author{Zeynep Dila Deniz}
+\address{Independent researcher}
+\date{December 2026}
+\begin{document}
+\maketitle
+\noindent This is a two-page guide to the note \emph{Hodge loci of hypersurfaces in every degree and dimension} (v3.7, \texttt{two-planes/NOTE.pdf}) and its companions in \url{https://github.com/DilaDeniz/hodge-loci-research}. Theorem numbers refer to the note. Throughout, $\delta=[\Pi_1]+\lambda[\Pi_2]$, $V_Z$ is the locus of hypersurfaces containing a deformation of $\Pi_1\cup\Pi_2$, and statements are near a very general point $X\in V_Z$.
+
+\section{Two linear subspaces: Movasati's conjecture}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Theorem A} ($d=3$, $n=6$, $\Pi_1\cap\Pi_2$ a point). For $\lambda\in\QQ\setminus\{0,1\}$: $\NL(\delta)_{\mathrm{red}}=V_Z$ and $\dim T_X\NL(\delta)=\dim T_XV_Z+1$. So $\NL(\delta)$ is nonreduced of codimension $8$, and Movasati's Conjecture 0.1 fails for these $\lambda$.
+\item \textbf{Theorem B} ($d=3$, $n=8$, $\Pi_1\cap\Pi_2$ a line). The same, with codimension $20$.
+\item \textbf{Theorem C} (the obstruction). On cubics containing $\Pi_1\cup\Pi_2$ ($n=6$), the second-order obstruction is
+\[\II(\lambda)=\lambda(\lambda-1)\,\kappa,\qquad \kappa=-\tfrac14\det M_p,\]
+with $M_p$ the tangent-cone matrix at the common point; it vanishes only at $\lambda=0,1$ when $\det M_p\ne0$. The proof localises at the nodes of the associated nodal degeneration; for $n=8$ the obstruction is given by binary invariants along the line (Theorem E for $n=8$, Theorem E$'$).
+\item \textbf{Theorem A$_4$} ($d=4$, $n=4$, two planes meeting in a point). For $\lambda\notin\{0,-1\}$, $\NL(\delta)$ is nonreduced of codimension $12$; $\II(\lambda)=\lambda(\lambda+1)\kappa$ (Theorem C$_4$).
+\item \textbf{Theorem A$_c$} ($d=3$, $c=2$: $3$-planes meeting in a line on sixfolds, $4$-planes meeting in a plane on eightfolds; computer-assisted). For $\lambda\notin\{0,-1\}$, $\dim T_X\NL(\delta)=\dim T_XV_Z+2$ and $\NL(\delta)_{\mathrm{red}}=V_Z$: the two extra directions are killed by a quadratic map with no nonzero zero.
+\item With \cite[Thm.~1.2, 1.3, Prop.~6.5]{Klo25} this settles every borderline case of two linear subspaces on cubic and quartic hypersurfaces (table after Theorem A$_c$).
+\item \textbf{Theorem E} (excess formula, every degree and dimension). The excess of $\NL(\delta)$ over $V_Z$ is the kernel of multiplication by $\det M_L$ in $\mathbb C[L]/(Q|_L)$ in degree $\sigma-d$, $L=\Pi_1\cap\Pi_2$; the borderline cases are listed in Corollary L. Extended to complete intersections, double covers and $\mathrm{Gr}(2,n)$ (\S\S6--11).
+\item \textbf{Second components} (Theorem D, Corollary S). Where $\det M_p=0$ a second component $H_\lambda$ of the expected codimension branches off ($n=6$); for $n=8$ the second components are Eckardt cones.
+\end{enumerate}
+\noindent\emph{Verification.} The sixfold case is certified in exact rational arithmetic at an explicit cubic (\texttt{rechecks/01}); the eightfold and quartic cases were rerun mod large primes at fresh points (\texttt{rechecks/03, 04}). A paper by u/lelong\_ridge on rStation (v5, 18 Oct 2026) independently claims failure for $n=6,8$ for $\lambda$ outside an unspecified finite set; we learned of it after this work.
+
+\section{Other results}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Blocks, joins, scrolls} (Theorems W, X, 3--4, scrolls). In level $\ge4$, sums of linear$\cdot$quadric, determinantal, Pfaffian and Cartan-cubic blocks, joins of cycle pieces, and the scrolls $S(1^{m-2},2,2)$ in every degree give smooth reduced components of the Hodge locus with explicit cycles and Gorenstein algebras.
+\item \textbf{LG$(3,6)$ on cubic $12$-folds} (\texttt{lg36/}). At an explicit integer cubic, $h_\tau(3)=150$, while cubics containing a copy of LG$(3,6)$ have codimension $156$ (exact integer ranks, reduction mod $p$, smoothness certificate).
+\item \textbf{Conjecture B, first rungs} (\texttt{conjecture-B/}). The linear cycles conjecture holds for every component of the Hodge locus meeting a dense Zariski open set containing the Fermat hypersurface (level $\ge4$).
+\item \textbf{Length of a Hodge class} (\texttt{length/}). Length equals discriminant for complete-intersection cycles; conjecture: length $\le$ discriminant.
+\item \textbf{Theorem P.} Every Hodge class on a smooth cubic sixfold or eightfold is algebraic, represented by threefolds swept out by planes. This also follows from results on Chow groups (Paranjape, Esnault--Levine--Viehweg, Otwinowska, via Bloch--Srinivas).
+\end{enumerate}
+
+\begin{thebibliography}{9}
+\bibitem{Klo25} R.~Kloosterman, \emph{On a conjecture on Hodge loci of linear combinations of linear subvarieties}, Rend.\ Circ.\ Mat.\ Palermo (2025), arXiv:2312.12363.
+\end{thebibliography}
+\noindent\emph{Computations and drafting were carried out with the assistance of an AI agent under the direction of the author.}
+\end{document}
