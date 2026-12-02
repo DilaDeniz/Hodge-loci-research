@@ -21,7 +21,7 @@ Example: `cd code && python3 three_planes.py 5 7` (about a minute); `python3 cyc
 ## Added 24 Nov 2026
 | file | content |
 |---|---|
-| tex/degenerate.tex, .pdf | Degenerate Hodge classes on hypersurfaces: Theorem A (line), Theorem B (support), Cor C, Props D–G, Conjecture P1, Example (tests of (G)) |
+| tex/degenerate.tex (PDF in ../notes) | Degenerate Hodge classes on hypersurfaces: Theorem A (line), Theorem B (support), Cor C, Props D–G, Conjecture P1, Example (tests of (G)) |
 | code/lg_disc2.py | disc of LG(3,6) on cubic 12-folds by torus localisation: 470 |
 | code/lg36_first_order.sing, kernel_B3.py | B = (1,14,70,156,151,70,14,1), catalecticant rank 150, 6 extra directions (Freudenthal model) |
 | code/lg36_wedge_model.py (+ generated .sing) | wedge model; the 6 directions = components of z ⌟ (L^T Ω L) |

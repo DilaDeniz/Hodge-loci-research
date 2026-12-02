@@ -2,7 +2,7 @@
 
 Companion to "Spreading Hodge classes" and "The length of a Hodge class".
 
-- tex/tight.tex, tex/tight.pdf: the note (Theorem R: tight => NL smooth; purity and joins;
+- tex/tight.tex: the note (PDF in notes/tight-points.pdf) (Theorem R: tight => NL smooth; purity and joins;
   block purity; Conjecture T for block families; isolated classes; Dwork pencil).
 - code/mf_end.py: End^*(Q) of a graded matrix factorization over F_32003 (all degrees, both parities).
 - code/blocks_purity.py [seed] [all|small|pfaff|d5]: purity of P_a, D_3, D_4, D_5, Pfaffian, one-variable control.

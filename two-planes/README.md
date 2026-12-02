@@ -38,7 +38,7 @@ Consequences (computer-assisted):
      - The flag threefold (λ = −1) fills only a divisor of its typical codim-8 Hodge locus, even after gluing on cubic threefolds.
      - Quintic scrolls `S(1,2,2)` fill a typical codim-8 Hodge locus completely.
 
-See `NOTE.pdf` for the statements, proofs and normalisations.
+See `../notes/hodge-loci-two-linear-subspaces-v3.7.pdf` for the statements, proofs and normalisations.
 
 **New in v3.7: other Grassmannians and the natural value of λ\*.**
 - **Gr(k,n), k ≥ 3** (`hodge_ci_grk.py`, logs 197, 198): the abelian/non-abelian bridge holds for every k (`J = J_T ∩ S`, `R = R_T^{SL_k}`); Hodge numbers of complete intersections by Koszul and Borel–Weil–Bott; the level ≤ 2 list on Gr(3,n) (e.g. Gr(3,6) ∩ (1⁵), h^{3,1} = 5; Gr(3,10) ∩ (1), K3 type) and the residual Bott terms `H¹(Ω³(2)) = 35, 140, 420`, `H³(Ω⁶(2)) = 1, 7, 28` on Gr(3,6), Gr(3,7), Gr(3,8). On Gr(3,6) ∩ (1⁵) the planes form two families of dimension 11 and the plane loci have codimension 4, while V_Z has codimension 8 > h^{3,1} = 5.
@@ -250,7 +250,7 @@ See `NOTE.pdf` for the statements, proofs and normalisations.
 ## Contents
 | Path | What it is |
 |---|---|
-| `NOTE.pdf`, `note/NOTE.tex` | The technical note (34 pages). |
+| `tex/NOTE.tex` | Source of the note; the PDF is `notes/hodge-loci-two-linear-subspaces-v3.7.pdf` at the top level. |
 | `run_all.sh` | Reproduces every computation. `./run_all.sh quick` takes about 15 min; `./run_all.sh full` takes about 2 h on 2 cores. |
 | `code/` | Python sources (numpy; sympy only for the node analysis). |
 | `results/` | Logs produced by `./run_all.sh full` from exactly this code. |
