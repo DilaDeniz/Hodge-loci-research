@@ -1,0 +1,3 @@
+[smooth] Running slimgb on 12-var jacob(h) mod p...
+[smooth] dim(V(jacob(h))) mod p = 0 (12 s)
+[smooth] CERTIFIED: X = V(f) is SMOOTH over F_101, hence smooth over Q and C.

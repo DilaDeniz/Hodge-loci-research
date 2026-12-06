@@ -1,0 +1,27 @@
+=== LG(3,6) G_8-ISOTYPIC HMF COMPUTATION over F_536870909 ===
+[lg36] Catalecticant (156, 151) rank = dim (S/I_tau)_3 = 150 (0.0s)
+[eval] Loaded meta: F_degs=[0, 2, 3, 4, 6, 7, 8, 10], Betti=[1, 21, 64, 70, 70, 64, 21, 1]
+[eval] Standard monomial counts deg 0..5: [1, 14, 84, 330, 1001, 2548]
+[eval] Unisolvency check deg 3: 5760 orbit pts, rk=330/330 (0.5s)
+[eval] Unisolvency check deg 4: 5760 orbit pts, rk=1001/1001 (2.8s)
+[eval] Unisolvency check deg 5: 5760 orbit pts, rk=2548/2548 (9.9s)
+[eval] Prefix 144 pts (1152 orbit pts) certified unisolvent for C^8 deg 3
+[eval] Compiled 23 polynomial matrices (10.6s)
+[eval] Computed G-isotypic decompositions for 8 characters (12.6s)
+  [1/8] chi=(1, 1, 1): C7=480, V0=60, V246=5592 | ker_high=432, rk7_high=432 => scalar=26, nonscalar=0, H8=26 (137.7s)
+  [2/8] chi=(1, 1, -1): C7=468, V0=60, V246=5604 | ker_high=424, rk7_high=424 => scalar=28, nonscalar=0, H8=28 (135.7s)
+  [3/8] chi=(1, -1, 1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (145.8s)
+  [4/8] chi=(1, -1, -1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (150.8s)
+  [5/8] chi=(-1, 1, 1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (155.4s)
+  [6/8] chi=(-1, 1, -1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (144.4s)
+  [7/8] chi=(-1, -1, 1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (148.6s)
+  [8/8] chi=(-1, -1, -1): C7=451, V0=35, V246=5798 | ker_high=414, rk7_high=414 => scalar=16, nonscalar=0, H8=16 (144.7s)
+
+=== FINAL LG(3,6) RESULT ===
+  dim Hom_HMF(M, M(3)) mod 536870909 = 150 (scalar=150, nonscalar=0)
+  Total Python time: 1176.2s
+CERTIFIED (pending check_smooth_lg36.sing): dim_Q Hom_HMF(M, M(3)) = 150 -> M is tight in deg 3; NL(tau) is smooth of codim 150 at X and tau stays algebraic.
+
+real	19m36.390s
+user	17m57.538s
+sys	1m33.639s

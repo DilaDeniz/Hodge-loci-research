@@ -1,0 +1,174 @@
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+// ** redefining qi (    poly qi = 0;) p6_shamash.sing:68
+[p6.sing] Resolution computed, Betti=1,7,21,35,35,21,7,1 (0 s)
+// ** redefining SBi (    ideal SBi = simplify(reduce(maxideal(i), LM), 2);) p6_shamash.sing:113
+// ** redefining SBi (    ideal SBi = simplify(reduce(maxideal(i), LM), 2);) p6_shamash.sing:113
+// ** redefining SBi (    ideal SBi = simplify(reduce(maxideal(i), LM), 2);) p6_shamash.sing:113
+// ** redefining Tj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Mj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Gj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Tj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Mj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Gj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Tj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Mj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Gj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Tj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Mj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Gj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Tj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Mj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+// ** redefining Gj (    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);) p6_shamash.sing:124
+[p6.sing] liftstd cached (0 s)
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+[p6.sing] k=1 homotopies done & verified (0 s)
+// ** redefining Sk (    list Sk;) p6_shamash.sing:135
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+[p6.sing] k=2 homotopies done & verified (1 s)
+// ** redefining Sk (    list Sk;) p6_shamash.sing:135
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+[p6.sing] k=3 homotopies done & verified (4 s)
+// ** redefining Sk (    list Sk;) p6_shamash.sing:135
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining X (            matrix X[b[tgt + 1]][b[i + 1]];) p6_shamash.sing:155
+// ** redefining RHS (        matrix RHS[b[rhs_idx + 1]][b[i + 1]];) p6_shamash.sing:140
+// ** redefining MS ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining MD ( matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; ) p6_shamash.sing:141
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining LB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MA ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+// ** redefining MB ( S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB;) p6_shamash.sing:148
+[p6.sing] k=4 homotopies done & verified (6 s)
+[p6.sing] ALL DONE in 6 s

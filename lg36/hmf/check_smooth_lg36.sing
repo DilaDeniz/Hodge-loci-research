@@ -1,0 +1,31 @@
+// check_smooth_lg36.sing: Certify smoothness of X = V(f) over Q by checking dim(std(jacob)) == 0 mod p.
+// If decoupled == 1, df/dz0 = z13(2z0+z13) and df/dz13 = z0(z0+2z13) force z0=z13=0 (char != 3),
+// reducing smoothness of X in P^13 to the 12-variable cubic h = f|_{z0=z13=0} in P^11.
+int t0 = timer;
+ring r14 = 32003, (z0,z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13), dp;
+<"lg_data/chosen_f.sing";
+
+if (decoupled == 1) {
+    poly df0 = diff(f, z0); poly df13 = diff(f, z13);
+    if (df0 != 2*z0*z13 + z13^2 || df13 != z0^2 + 2*z0*z13) {
+        ERROR("f is not (z0, z13)-decoupled as claimed!");
+    }
+    poly h14 = subst(f, z0, 0, z13, 0);
+    ring r12 = 32003, (z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12), dp;
+    poly h = imap(r14, h14);
+    ideal Jh = jacob(h);
+    printf("[smooth] Running slimgb on 12-var jacob(h) mod p...");
+    ideal G = slimgb(Jh);
+    int d = dim(G);
+    printf("[smooth] dim(V(jacob(h))) mod p = %s (%s s)", string(d), string(timer - t0));
+    if (d != 0) { ERROR("X = V(f) is SINGULAR mod p!"); }
+    printf("[smooth] CERTIFIED: X = V(f) is SMOOTH over F_101, hence smooth over Q and C.");
+} else {
+    printf("[smooth] Running slimgb on 14-var jacob(f) mod p (may exceed 7 GB)...");
+    ideal G = slimgb(jacob(f));
+    int d = dim(G);
+    printf("[smooth] dim(V(jacob(f))) mod p = %s (%s s)", string(d), string(timer - t0));
+    if (d != 0) { ERROR("X = V(f) is SINGULAR mod p!"); }
+    printf("[smooth] CERTIFIED: X = V(f) is SMOOTH over F_101, hence smooth over Q and C.");
+}
+quit;

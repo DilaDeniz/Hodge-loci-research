@@ -1,0 +1,269 @@
+LIB "matrix.lib";
+// lg36_shamash.sing: Freudenthal LG(3,6) + G_8-invariant cubic f, B Hilbert check, catalecticant,
+// G_8-equivariant minimal S-resolution F_0..F_7 and Reynolds-averaged Shamash homotopies s_1..s_4.
+system("random", 42);
+int t_all = timer;
+ring r = 536870909, (z0,z1,z2,z3,z4,z5,z6,z7,z8,z9,z10,z11,z12,z13), dp;
+short = 0;
+
+// Coordinates: z0=u, (z1,z2,z3)=(x11,x22,x33), (z4,z5,z6)=(x12,x13,x23),
+//              (z7,z8,z9)=(y11,y22,y33), (z10,z11,z12)=(y12,y13,y23), z13=v.
+// G_8 = <s1, s2, tau> = (Z/2)^3 preserving Z = LG(3,6):
+map phi_s1  = r, z0, z1, z2, z3, -z4, -z5, z6, z7, z8, z9, -z10, -z11, z12, z13;
+map phi_s2  = r, z0, z1, z2, z3, -z4, z5, -z6, z7, z8, z9, -z10, z11, -z12, z13;
+map phi_tau = r, z13, z7, z8, z9, z10, z11, z12, z1, z2, z3, z4, z5, z6, z0;
+
+proc export_mat(string fname, matrix M) {
+    short = 0;
+    link l = ":w " + fname;
+    int nr = nrows(M); int nc = ncols(M);
+    write(l, string(nr) + " " + string(nc));
+    int i, j;
+    for (i = 1; i <= nr; i = i + 1) {
+        for (j = 1; j <= nc; j = j + 1) {
+            if (M[i, j] != 0) {
+                write(l, string(i - 1) + " " + string(j - 1) + " " + string(M[i, j]));
+            }
+        }
+    }
+    close(l);
+}
+
+proc export_ideal(string fname, ideal J) {
+    short = 0;
+    link l = ":w " + fname;
+    int n = size(J);
+    write(l, string(n));
+    int j;
+    for (j = 1; j <= ncols(J); j = j + 1) {
+        if (J[j] != 0) { write(l, string(J[j])); }
+    }
+    close(l);
+}
+
+int okk = system("sh", "mkdir -p lg_data");
+
+// 21 quadrics of I(LG(3,6)) in Freudenthal coordinates
+poly Q11 = z0*z7  - (z2*z3 - z6^2);
+poly Q22 = z0*z8  - (z1*z3 - z5^2);
+poly Q33 = z0*z9  - (z1*z2 - z4^2);
+poly Q12 = z0*z10 + (z4*z3 - z5*z6);
+poly Q13 = z0*z11 - (z4*z6 - z5*z2);
+poly Q23 = z0*z12 + (z1*z6 - z4*z5);
+poly D1  = z1*z7  + z4*z10 + z5*z11 - z0*z13;
+poly D2  = z4*z10 + z2*z8  + z6*z12 - z0*z13;
+poly D3  = z5*z11 + z6*z12 + z3*z9  - z0*z13;
+poly E12 = z1*z10 + z4*z8  + z5*z12;
+poly E21 = z4*z7  + z2*z10 + z6*z11;
+poly E13 = z1*z11 + z4*z12 + z5*z9;
+poly E31 = z5*z7  + z6*z10 + z3*z11;
+poly E23 = z4*z11 + z2*z12 + z6*z9;
+poly E32 = z5*z10 + z6*z8  + z3*z12;
+ideal I = Q11, Q22, Q33, Q12, Q13, Q23,
+          phi_tau(Q11), phi_tau(Q22), phi_tau(Q33), phi_tau(Q12), phi_tau(Q13), phi_tau(Q23),
+          D1, D2, D3, E12, E21, E13, E31, E23, E32;
+
+ideal stdI = std(I);
+ideal LM = lead(stdI); attrib(LM, "isSB", 1);
+ideal SB0 = 1; export_ideal("lg_data/sb_0.txt", SB0);
+int i, j;
+for (i = 1; i <= 5; i = i + 1) {
+    ideal SBi = simplify(reduce(maxideal(i), LM), 2);
+    export_ideal("lg_data/sb_" + string(i) + ".txt", SBi);
+}
+printf("[lg36.sing] std(I) & SB[0..5] exported (%s s)", string(timer - t_all));
+
+// Construct G_8-invariant cubics in I(Z)_3: first try (z0, z13)-decoupled family for fast 12-var smoothness
+poly detX = z1*z2*z3 + 2*z4*z5*z6 - z1*z6^2 - z2*z5^2 - z3*z4^2;
+poly detY = phi_tau(detX);
+poly f_uv = (z0^2*z13 - detX) + (z13^2*z0 - detY);
+list g_dec = (z1+z7)*(D1-D2), (z2+z8)*(D1-D2), (z3+z9)*(D1-D2),
+             (z1+z7)*(D2-D3), (z2+z8)*(D2-D3), (z3+z9)*(D2-D3),
+             (z4+z10)*(E12+E21), (z4-z10)*(E12-E21),
+             (z5+z11)*(E13+E31), (z5-z11)*(E13-E31),
+             (z6+z12)*(E23+E32), (z6-z12)*(E23-E32);
+list g_cpl = (z0+z13)*(D1+D2+D3), z0*Q11+z13*phi_tau(Q11), z0*Q22+z13*phi_tau(Q22),
+             z0*Q33+z13*phi_tau(Q33), z1*Q11+z7*phi_tau(Q11), z2*Q22+z8*phi_tau(Q22),
+             z3*Q33+z9*phi_tau(Q33), z10*Q12+z4*phi_tau(Q12), z11*Q13+z5*phi_tau(Q13),
+             z12*Q23+z6*phi_tau(Q23);
+
+intvec target_hb = 1, 14, 70, 156, 151, 70, 14, 1, 0;
+poly f = 0;
+int decoupled = 0;
+int found_f = 0;
+int trial, mode;
+for (mode = 0; mode <= 1; mode = mode + 1) {
+    if (found_f) { break; }
+    for (trial = 1; trial <= 5; trial = trial + 1) {
+        f = f_uv;
+        for (i = 1; i <= size(g_dec); i = i + 1) { f = f + random(1, 15) * g_dec[i]; }
+        if (mode == 1) {
+            for (i = 1; i <= size(g_cpl); i = i + 1) { f = f + random(1, 15) * g_cpl[i]; }
+        }
+        if (reduce(f, stdI) != 0) { ERROR("f not in I!"); }
+        if (phi_s1(f) != f || phi_s2(f) != f || phi_tau(f) != f) { ERROR("f not G_8-invariant!"); }
+        ideal JB = std(I + jacob(f));
+        if (dim(JB) == 0) {
+            intvec hb;
+            for (i = 0; i <= 8; i = i + 1) { hb[i + 1] = size(kbase(JB, i)); }
+            printf("[lg36.sing] mode=%s trial=%s hilb(B)=%s", string(mode), string(trial), string(hb));
+            if (hb == target_hb) {
+                found_f = 1;
+                decoupled = (mode == 0);
+                // Export B_3 x B_4 -> B_7 catalecticant (156 x 151)
+                ideal B3 = kbase(JB, 3);
+                ideal B4 = kbase(JB, 4);
+                ideal B7 = kbase(JB, 7);
+                poly soc = B7[1];
+                matrix Cat[156][151];
+                for (i = 1; i <= 156; i = i + 1) {
+                    for (j = 1; j <= 151; j = j + 1) {
+                        poly rem = reduce(B3[i] * B4[j], JB);
+                        if (rem != 0) {
+                            if (leadmonom(rem) != soc) { ERROR("Unexpected socle monomial!"); }
+                            Cat[i, j] = leadcoef(rem);
+                        }
+                    }
+                }
+                export_mat("lg_data/catalecticant.txt", Cat);
+                break;
+            }
+        }
+    }
+}
+if (!found_f) { ERROR("Failed to find G_8-invariant f with expected Hilbert function!"); }
+printf("[lg36.sing] Selected f (decoupled=%s), exported catalecticant (%s s)", string(decoupled), string(timer - t_all));
+
+// Save f (and 12-var h if decoupled) for smoothness check script
+link lf = ":w lg_data/chosen_f.sing";
+write(lf, "poly f = " + string(f) + ";");
+write(lf, "int decoupled = " + string(decoupled) + ";");
+close(lf);
+
+// Minimal S-free resolution of S/I
+resolution MR = minres(res(I, 0));
+list F = MR;
+intvec b = 1;
+intvec Fdeg = 0, 2, 3, 4, 6, 7, 8, 10;
+list dmat;
+for (i = 1; i <= 7; i = i + 1) {
+    dmat[i] = matrix(F[i]);
+    b = b, ncols(dmat[i]);
+    export_mat("lg_data/d_" + string(i) + ".txt", dmat[i]);
+}
+printf("[lg36.sing] Minimal S-resolution Betti=%s (%s s)", string(b), string(timer - t_all));
+
+link lm = ":w lg_data/meta.txt";
+string sdeg = string(Fdeg[1]); string sbet = string(b[1]);
+for (i = 2; i <= 8; i = i + 1) { sdeg = sdeg + " " + string(Fdeg[i]); sbet = sbet + " " + string(b[i]); }
+write(lm, sdeg); write(lm, sbet); close(lm);
+
+// Cache liftstd(F[j], T[j]) with degBound = 5 (all RHS degrees <= 4)
+degBound = 5;
+list Gsb, Tmat;
+matrix T1; ideal G1 = liftstd(I, T1);
+Gsb[1] = G1; Tmat[1] = T1;
+for (j = 2; j <= 7; j = j + 1) {
+    matrix Tj; module Mj = dmat[j]; module Gj = liftstd(Mj, Tj);
+    Gsb[j] = Gj; Tmat[j] = Tj;
+}
+degBound = 0;
+printf("[lg36.sing] liftstd cached with degBound=5 (%s s)", string(timer - t_all));
+
+// Recover constant involution matrices rho_g[i] for g = 0 (s1), 1 (s2), 2 (tau), i = 0..7
+list rho0, rho1, rho2;
+rho0[1] = unitmat(1); rho1[1] = unitmat(1); rho2[1] = unitmat(1);
+export_mat("lg_data/rho_0_0.txt", rho0[1]);
+export_mat("lg_data/rho_1_0.txt", rho1[1]);
+export_mat("lg_data/rho_2_0.txt", rho2[1]);
+for (i = 1; i <= 7; i = i + 1) {
+    list D0, D1l, D2l;
+    matrix DMi = dmat[i]; matrix P0 = phi_s1(DMi); matrix P1 = phi_s2(DMi); matrix P2 = phi_tau(DMi);
+    matrix RH0 = rho0[i]; matrix RH1 = rho1[i]; matrix RH2 = rho2[i];
+    matrix R0 = RH0 * P0;
+    matrix R1 = RH1 * P1;
+    matrix R2 = RH2 * P2;
+    if (i == 1) {
+        ideal R0i = ideal(R0); D0 = division(R0i, Gsb[1]);
+        ideal R1i = ideal(R1); D1l = division(R1i, Gsb[1]);
+        ideal R2i = ideal(R2); D2l = division(R2i, Gsb[1]);
+    } else {
+        module R0m = R0; D0 = division(R0m, Gsb[i]);
+        module R1m = R1; D1l = division(R1m, Gsb[i]);
+        module R2m = R2; D2l = division(R2m, Gsb[i]);
+    }
+    matrix m0 = jet(lift(DMi, R0), 0);
+    matrix m1 = jet(lift(DMi, R1), 0);
+    matrix m2 = jet(lift(DMi, R2), 0);
+    if (size(module(DMi * m0 - R0)) + size(module(DMi * m1 - R1)) + size(module(DMi * m2 - R2)) != 0) { "RHO EQUIVARIANCE FAILED i=" + string(i); quit; }
+    matrix UU = unitmat(b[i+1]); if (size(module(m0*m0 - UU)) + size(module(m1*m1 - UU)) + size(module(m2*m2 - UU)) != 0) { "RHO SQUARE FAILED i=" + string(i); quit; }
+    rho0[i + 1] = m0; rho1[i + 1] = m1; rho2[i + 1] = m2;
+    export_mat("lg_data/rho_0_" + string(i) + ".txt", m0);
+    export_mat("lg_data/rho_1_" + string(i) + ".txt", m1);
+    export_mat("lg_data/rho_2_" + string(i) + ".txt", m2);
+}
+printf("[lg36.sing] G_8 action matrices rho_0..7 verified & exported (%s s)", string(timer - t_all));
+
+// Compute Shamash higher homotopies s_1..s_4 via division + Reynolds averaging over G_8
+number inv2 = number(1) / number(2);
+list S;
+int k, a, bidx, mid, tgt, rhs_idx, degX;
+for (k = 1; k <= 4; k = k + 1) {
+    list Sk;
+    for (i = 0; i <= 7; i = i + 1) {
+        tgt = i + 2*k - 1;
+        rhs_idx = i + 2*k - 2;
+        if (rhs_idx > 7) { break; }
+        matrix RHS[b[rhs_idx + 1]][b[i + 1]];
+        if (k == 1) { RHS = f * unitmat(b[i + 1]); }
+        if (i > 0) {
+            if (i <= size(Sk)) { matrix MS = Sk[i]; matrix MD = dmat[i]; RHS = RHS - MS * MD; }
+        }
+        for (a = 1; a < k; a = a + 1) {
+            bidx = k - a;
+            mid = i + 2*bidx - 1;
+            if (mid <= 7) { list LA = S[a]; list LB = S[bidx]; matrix MA = LA[mid + 1]; matrix MB = LB[i + 1]; RHS = RHS - MA * MB; }
+        }
+        if (tgt > 7) {
+            if (size(module(RHS)) != 0) { "BOUNDARY IDENTITY FAILED k=" + string(k) + " i=" + string(i); quit; }
+        } else {
+            degX = 3*k + Fdeg[i + 1] - Fdeg[tgt + 1];
+            matrix X[b[tgt + 1]][b[i + 1]];
+            if (size(module(RHS)) != 0) {
+                X = lift(dmat[tgt], RHS);
+                if (size(module(dmat[tgt] * X - RHS)) != 0) { "LIFT CHECK FAILED k=" + string(k) + " i=" + string(i); quit; }
+            }
+            Sk[i + 1] = X;
+        }
+    }
+    // Reynolds-average the entire degree-k family Sk over G_8 = <s1, s2, tau>
+    for (i = 0; i <= 7; i = i + 1) {
+        tgt = i + 2*k - 1;
+        if (tgt > 7) { break; }
+        matrix M = Sk[i + 1];
+        matrix A0 = rho0[tgt + 1]; matrix B0 = rho0[i + 1]; matrix A1 = rho1[tgt + 1]; matrix B1 = rho1[i + 1]; matrix A2 = rho2[tgt + 1]; matrix B2 = rho2[i + 1];
+        matrix PM = phi_s1(M); M = inv2 * (M + A0 * PM * B0);
+        PM = phi_s2(M); M = inv2 * (M + A1 * PM * B1);
+        PM = phi_tau(M); M = inv2 * (M + A2 * PM * B2);
+        Sk[i + 1] = M;
+        export_mat("lg_data/s_" + string(k) + "_" + string(i) + ".txt", M);
+    }
+    // Re-verify all equations for averaged Sk
+    for (i = 0; i <= 7; i = i + 1) {
+        tgt = i + 2*k - 1; rhs_idx = i + 2*k - 2;
+        if (rhs_idx > 7) { break; }
+        matrix LHS[b[rhs_idx + 1]][b[i + 1]];
+        if (tgt <= 7) { matrix T1 = dmat[tgt]; matrix T2 = Sk[i + 1]; LHS = LHS + T1 * T2; }
+        if (i > 0 && i <= size(Sk)) { matrix T3 = Sk[i]; matrix T4 = dmat[i]; LHS = LHS + T3 * T4; }
+        for (a = 1; a < k; a = a + 1) {
+            bidx = k - a; mid = i + 2*bidx - 1;
+            if (mid <= 7) { list LA2 = S[a]; list LB2 = S[bidx]; matrix T5 = LA2[mid + 1]; matrix T6 = LB2[i + 1]; LHS = LHS + T5 * T6; }
+        }
+        if (k == 1) { LHS = LHS - f * unitmat(b[i + 1]); }
+        if (size(module(LHS)) != 0) { "POST-AVERAGING CHECK FAILED k=" + string(k) + " i=" + string(i); quit; }
+    }
+    S[k] = Sk;
+    printf("[lg36.sing] k=%s Reynolds-averaged homotopies verified & exported (%s s)", string(k), string(timer - t_all));
+}
+printf("[lg36.sing] ALL DONE in %s s", string(timer - t_all));
+quit;

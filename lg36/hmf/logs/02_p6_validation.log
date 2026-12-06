@@ -1,0 +1,17 @@
+=== VALIDATION: Z' = P^6 in X' over F_536870909 ===
+[val] Independent B' Hilbert function: [1, 7, 21, 35, 35, 21, 7, 1, 0]
+[val] Independent rank(B'_3 x B'_4 -> B'_7) = dim (S/I_tau')_3 = 35 (19.1s)
+[eval] Loaded meta: F_degs=[0, 1, 2, 3, 4, 5, 6, 7], Betti=[1, 7, 21, 35, 35, 21, 7, 1]
+[eval] Standard monomial counts deg 0..4: [1, 7, 28, 84, 210]
+[eval] Unisolvency check deg 3: 240 orbit pts, rk=84/84 (0.0s)
+[eval] Unisolvency check deg 4: 240 orbit pts, rk=210/210 (0.0s)
+[eval] Prefix 95 pts (95 orbit pts) certified unisolvent for C^8 deg 3
+[eval] Compiled 23 polynomial matrices (0.4s)
+[eval] Computed G-isotypic decompositions for 1 characters (0.4s)
+  [1/1] chi=(): C7=84, V0=84, V246=840 | ker_high=35, rk7_high=35 => scalar=35, nonscalar=0, H8=35 (2.3s)
+[val] HMF result: dim_H8=35, scalar=35, nonscalar=0 (2.9s)
+VALIDATION PASSED: dim Hom_HMF(M', M'(3)) = 35 == dim (S/I_tau')_3 in 22.0s total.
+
+real	0m22.235s
+user	0m20.939s
+sys	0m1.048s
