@@ -1,0 +1,1356 @@
+\documentclass[11pt,reqno]{amsart}
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\CH}{\mathrm{CH}}
+\newcommand{\Pic}{\mathrm{Pic}}
+\newcommand{\Gr}{\mathrm{Gr}}
+\newcommand{\BM}{\mathrm{BM}}
+\newcommand{\prim}{\mathrm{prim}}
+\newcommand{\alg}{\mathrm{alg}}
+\newcommand{\sm}{\mathrm{sm}}
+\newcommand{\res}{\mathrm{res}}
+\newcommand{\ord}{\mathrm{ord}}
+\newcommand{\supp}{\mathrm{supp}}
+\newcommand{\Bl}{\mathrm{Bl}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\fa}{\mathfrak{A}}
+\newcommand{\fb}{\mathfrak{B}}
+\newcommand{\sh}{\mathbin{\#}}
+\newcommand{\dsh}{\mathbin{\#\#}}
+
+\title{The Hodge conjecture for the Fermat sixfold of degree 44}
+\author{Zeynep Dila Deniz}
+\address{Independent researcher}
+
+\begin{document}
+
+\begin{abstract}
+We prove the Hodge conjecture for the smooth Fermat sixfold
+$X_{44}^6 = V(\sum_{i=0}^7 x_i^{44}) \subset \PP^7_{\CC}$.
+By Stickelberger--Fourier analysis on $(\ZZ/44\ZZ)^\times$, all rational
+Hodge classes on $X_{44}^6$ reduce via Shioda's inductive structure and
+base cases of lower degree and dimension to seven primitive pair-free
+Galois orbits $O_1,\dots,O_7$.
+For $O_6$, a $(1+3)$-join split $5\cdot O_6 = (25,29,34) * (1,5,13,33,36)$
+isolates a cyclic quotient threefold $Y_\eta = X_{44}^3/K_\eta$
+($\eta=(1,5,13,33,36)$).
+Using six primitive toric valuations and an explicit dominant four-parameter
+family of degree-$4$ rational curves in $\PP^3$, we prove that a smooth
+resolution $\widetilde{Y}_\eta$ has Kodaira dimension
+$\kappa(\widetilde{Y}_\eta) = -\infty$.
+The threefold minimal model program, combined with Bloch--Srinivas in the
+rationally connected Mori fiber space cases and Deligne's weight filtration
+in the conic bundle case, yields an algebraic correspondence from a smooth
+curve surjecting onto $H^3(\widetilde{Y}_\eta,\QQ)$ and hence onto
+$H^3(X_{44}^3,\QQ)^{K_\eta}$.
+Lefschetz $(1,1)$ on a product of curves and Shioda's $(1+3)$-join prove
+that $O_6$ is algebraic.
+Finally, a Double-$\sh$ propagation lemma transports algebraicity from
+$O_6$ across $O_1,\dots,O_6$ and reduces $O_7$ to a standard Shioda class.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Let $X_d^n = V(x_0^d + \dots + x_{n+1}^d) \subset \PP^{n+1}_{\CC}$ be the
+smooth Fermat hypersurface of degree $d \ge 3$ and dimension $n \ge 0$.
+Since the foundational work of Shioda \cite{Sh79,Sh82}, Katsura--Shioda
+\cite{KS79}, Ran \cite{Ra81}, Aoki--Shioda \cite{AS83}, Aoki \cite{Ao87},
+and Schoen \cite{Sc88,Sc96}, the Hodge conjecture for Fermat varieties has
+been established for many families of degrees and dimensions by combining
+Shioda's inductive correspondences, Lefschetz $(1,1)$, and explicit
+constructions of algebraic cycles on quotient varieties.
+Among Fermat sixfolds of composite degree $d = 4p$, the degree $d = 44$
+exhibits six primitive pair-free Hodge orbits that fail all standard
+join and single-$\sh$ decompositions and are obstructed from the
+inductive character lattice by an index-$2$ parity invariant.
+
+The main result of this paper is the following theorem.
+
+\begin{theorem}\label{thm:main}
+The Hodge conjecture holds for the Fermat sixfold $X_{44}^6$: every
+rational Hodge class in $H^{3,3}(X_{44}^6, \QQ)$ is the cohomology class
+of an algebraic $3$-cycle with $\QQ$-coefficients.
+\end{theorem}
+
+The proof proceeds in four stages.
+In Section~\ref{sec:prelim}, we recall the Katsura--Shioda inductive
+structure and give a self-contained Stickelberger--Fourier classification
+(Proposition~\ref{prop:reduction}) proving that the Hodge conjecture holds
+for $X_d^4$ ($d \mid 44$) and $X_d^6$ ($d \mid 44$, $d < 44$), and reducing
+Theorem~\ref{thm:main} to seven explicit primitive pair-free Galois orbits
+$O_1,\dots,O_7$ of $X_{44}^6$.
+In Section~\ref{sec:kappa}, we introduce the cyclic quotient threefold
+$Y_\eta = X_{44}^3/K_\eta$ attached to the $(1+3)$-split
+$5\cdot O_6 = (25,29,34) * (1,5,13,33,36)$ and prove that any smooth
+projective resolution $\widetilde{Y}_\eta$ satisfies
+$\kappa(\widetilde{Y}_\eta) = -\infty$ (Proposition~\ref{prop:kappa}) by
+combining six primitive toric valuation inequalities with a dominant
+family of degree-$4$ rational curves on $\PP^3$.
+In Section~\ref{sec:mmp}, we deduce from $\kappa(\widetilde{Y}_\eta) = -\infty$
+and $h^{1,0}(\widetilde{Y}_\eta) = h^{2,0}(\widetilde{Y}_\eta) = 0$ that
+$H^3(\widetilde{Y}_\eta,\QQ)$ is dominated by $H^1(C_{\mathrm{tot}},\QQ)(-1)$
+via an algebraic correspondence from a smooth $1$-dimensional variety
+$C_{\mathrm{tot}}$ (Proposition~\ref{prop:curve-dom}).
+Because uniruledness alone does not imply $\CH_0 = \ZZ$, we run the
+threefold minimal model program to a Mori fiber space $Y' \to B$:
+when $\dim B \in \{0,1\}$, a smooth resolution $\widetilde{Y}'$ is
+rationally connected and the transpose of Bloch--Srinivas yields coniveau~$1$;
+when $\dim B = 2$, we bypass rational connectedness and prove coniveau~$1$
+unconditionally via Leray--Hirsch and Deligne's weight filtration,
+followed by birational transfer across exceptional curves.
+In Section~\ref{sec:transport}, we transport this surjection to
+$H^3(X_{44}^3,\QQ)^{K_\eta}$ and apply Lefschetz $(1,1)$ together with
+Shioda's $(1+3)$-join to prove algebraicity of $O_6$
+(Proposition~\ref{prop:O6}), prove a general Double-$\sh$ propagation
+lemma (Lemma~\ref{lem:dsh}), and exhibit six explicit degree-$1$
+Double-$\sh$ edges reaching $O_1,\dots,O_7$.
+Appendix~\ref{app:cert} describes an independent Python verification
+script certifying all finite computations, including exact plurigenera
+$P_1 = \dots = P_8 = 0$ via linear algebra over $\FF_{10^9+7}$.
+
+\medskip
+\noindent\textbf{Acknowledgements.}
+Some of the combinatorial searches and verification scripts were developed
+with the assistance of an AI agent; all mathematical proofs and finite
+computations have been independently checked.
+
+% ==============================================================================
+\section{Preliminaries and Stickelberger--Fourier Reduction}\label{sec:prelim}
+% ==============================================================================
+
+\subsection{Characters and Katsura--Shioda inductive structure}
+
+For $d \ge 2$ and $n \ge 0$, the finite abelian group
+$G_n = (\mu_d)^{n+2}/\Delta$ acts on $X_d^n$ by coordinatewise scaling.
+By Shioda \cite{Sh79}, the primitive cohomology decomposes into
+$1$-dimensional $G_n$-eigenspaces
+\[
+H^n_{\prim}(X_d^n, \CC) = \bigoplus_{\alpha \in \fa_d^n} V_\alpha,
+\]
+where
+$\fa_d^n = \{(a_0,\dots,a_{n+1}) \in (\ZZ/d\ZZ)^{n+2} : a_i \neq 0,\ \sum_{i=0}^{n+1} a_i = 0\}$.
+For $x \in \ZZ/d\ZZ \setminus \{0\}$, let $\langle x \rangle_d \in \{1,\dots,d-1\}$
+denote its representative modulo $d$.
+The Hodge type of $V_\alpha$ is $(n-q, q)$ where
+$q = d^{-1}\sum_{i=0}^{n+1}\langle a_i \rangle_d - 1$.
+For even $n = 2m$, the set of Hodge characters is
+\[
+\fb_d^{2m} = \Bigl\{\alpha \in \fa_d^{2m} : \sum_{i=0}^{2m+1} \langle t a_i \rangle_d = (m+1)d
+\quad \text{for all } t \in (\ZZ/d\ZZ)^\times \Bigr\}.
+\]
+Each $(\ZZ/d\ZZ)^\times$-orbit $O(\alpha) \subset \fb_d^{2m}$ spans a
+$\QQ$-Hodge substructure $V_{O(\alpha)} \subset H^{m,m}_{\prim}(X_d^{2m},\QQ)$
+with $V_{O(\alpha)} \otimes_{\QQ} \CC = \bigoplus_{t \in (\ZZ/d\ZZ)^\times} V_{t\alpha}$.
+Since
+$H^{m,m}_{\alg}(X_d^{2m},\QQ) \otimes_{\QQ} \CC = \mathrm{Im}\bigl(\CH^m(X_d^{2m})_{\CC} \to H^{2m}(X_d^{2m},\CC)\bigr)$,
+a substructure $V_{O(\alpha)}$ is algebraic over $\QQ$ if and only if
+$V_{t\alpha} \subset H^{m,m}_{\alg}(X_d^{2m},\CC)$ for every
+$t \in (\ZZ/d\ZZ)^\times$.
+A character $\alpha \in \fb_d^{2m}$ is \emph{pair-free} if $a_i + a_j \not\equiv 0 \pmod d$
+for all $i \neq j$, and \emph{primitive} if $\gcd(a_0,\dots,a_{2m+1},d) = 1$.
+Up to coordinate permutations in $S_{2m+2}$ (which act by automorphisms of $X_d^{2m}$
+and preserve algebraicity), we write characters as sorted tuples in $\{1,\dots,d-1\}^{2m+2}$.
+
+We use the inductive construction of Katsura--Shioda \cite[§1, Thm.~1.7]{KS79}
+and Shioda \cite[Thm.~I]{Sh79}.
+Fix $d \ge 3$, integers $r, s \ge 0$, and $\zeta \in \CC$ with $\zeta^d = -1$.
+Consider the rational map
+\[
+\Phi_{r,s} : X_d^{r+1} \times X_d^{s+1} \dashrightarrow X_d^{r+s+2}, \qquad
+([y_0:\dots:y_{r+1}:u], [z_0:\dots:z_{s+1}:v]) \mapsto [v y_0:\dots:v y_{r+1}:\zeta u z_0:\dots:\zeta u z_{s+1}].
+\]
+Its indeterminacy locus is the smooth codimension-$2$ subvariety
+$X_d^r \times X_d^s = \{u = v = 0\}$.
+Let $Z_{r,s} := \Bl_{X_d^r \times X_d^s}(X_d^{r+1} \times X_d^{s+1})$ with
+exceptional divisor
+$E_{r,s} \cong \PP_{\mathrm{sub}}(\OO_{X_d^r}(-1) \boxplus \OO_{X_d^s}(-1)) \xrightarrow{\pi} X_d^r \times X_d^s$.
+Then $\Phi_{r,s}$ resolves to a morphism $\widetilde{\Phi}_{r,s} : Z_{r,s} \to X_d^{r+s+2}$.
+The group $\mu_d$ acts on $X_d^{r+1} \times X_d^{s+1}$ via
+$\omega \cdot ([y:u],[z:v]) = ([y:\omega u],[z:\omega v])$, lifting to $Z_{r,s}$
+with fixed locus equal to the disjoint union of the smooth divisors
+$E_{r,s}$ and the strict transforms $\widetilde{D}_u, \widetilde{D}_v$ of
+$\{u=0\}$ and $\{v=0\}$.
+Hence $Z_{r,s}/\mu_d$ is smooth, and $\widetilde{\Phi}_{r,s}$ factors as
+\[
+Z_{r,s} \xrightarrow{\;q_{\mu_d}\;} Z_{r,s}/\mu_d \xrightarrow{\;\beta_{r,s}\;} X_d^{r+s+2},
+\]
+where $q_{\mu_d}$ is a finite $\mu_d$-quotient ramified along the smooth
+divisors $E_{r,s}, \widetilde{D}_u, \widetilde{D}_v$, and $\beta_{r,s}$ is
+the blow-up of $X_d^{r+s+2}$ along $X_d^r \sqcup X_d^s$ contracting the
+images of $\widetilde{D}_u$ (onto $X_d^r$) and $\widetilde{D}_v$ (onto $X_d^s$).
+By \cite[Thm.~1.7]{KS79} and \cite[Thm.~I]{Sh79}, this geometry induces an
+isomorphism of $G_{r+s+2}$-modules
+\begin{equation}\label{eq:KS}
+\bigl(H^{r+1}_{\prim}(X_d^{r+1}) \otimes H^{s+1}_{\prim}(X_d^{s+1})\bigr)^{\mu_d}
+\;\oplus\;
+\bigl(H^r_{\prim}(X_d^r) \otimes H^s_{\prim}(X_d^s)(-1)\bigr)
+\xrightarrow{\;\sim\;} H^{r+s+2}_{\prim}(X_d^{r+s+2}),
+\end{equation}
+realized by algebraic correspondences:
+\begin{itemize}[leftmargin=2em]
+\item On the first summand (\emph{Shioda $\sh$-operation}): for
+$\gamma_1 = (a_0,\dots,a_{r+1},c) \in \fa_d^{r+1}$ and
+$\gamma_2 = (b_0,\dots,b_{s+1},-c) \in \fa_d^{s+1}$ ($c \neq 0$),
+$(\widetilde{\Phi}_{r,s})_*$ maps $V_{\gamma_1} \otimes V_{\gamma_2}$
+isomorphically onto $V_{\gamma_1 \sh \gamma_2}$, where
+$\gamma_1 \sh \gamma_2 = (a_0,\dots,a_{r+1},b_0,\dots,b_{s+1})$.
+\item On the second summand (\emph{Shioda $*$-join}): letting
+$\sigma := \widetilde{\Phi}_{r,s}|_{E_{r,s}} : E_{r,s} \to X_d^{r+s+2}$ be
+$([y],[z],[s:t]) \mapsto [s y : \zeta t z]$, the correspondence
+$J_{r,s} := (\pi,\sigma)_*[E_{r,s}]$ induces an isomorphism
+$J_{r,s*} = \sigma_* \pi^* : V_\beta \otimes V_\eta(-1) \xrightarrow{\sim} V_{\beta * \eta}$
+for all $\beta \in \fa_d^r$, $\eta \in \fa_d^s$.
+For $s = 0$, $H^0_{\prim}(X_d^0,\CC)$ is spanned by
+$\sum_{\zeta^d=-1} \zeta^{-c} [p_\zeta]$ ($c \in \{1,\dots,d-1\}$,
+$p_\zeta = [0:\dots:0:1:\zeta]$), and $J_{r,0}$ is the projective cone
+correspondence sending $V_\beta \xrightarrow{\sim} V_{(\beta, c, -c)}$.
+\end{itemize}
+
+Following Shioda \cite{Sh79,Sh82}, we record the standard inductive levels:
+for fourfolds ($2m = 4$), a character passes \emph{Level~A} if it splits
+as $\beta_1 * \beta_2$ ($\beta_i \in \fa_d^1$), \emph{Level~B} if it
+splits as $\gamma_1 \sh \gamma_2$ ($\gamma_i \in \fb_d^2$), and
+\emph{Level~C} if it arises by iterated $\sh$ from $(X_d^1)^4$ via
+$\widetilde{\Phi}_{1,1*} \circ (\widetilde{\Phi}_{0,0*} \times \widetilde{\Phi}_{0,0*})$
+on a product of two $(1,1)$-classes on $X_d^1 \times X_d^1$.
+For sixfolds ($2m = 6$), a character passes \emph{Level~A6} if it splits
+as $\gamma_1 * \gamma_2$ ($\gamma_i \in \fb_d^2$) and \emph{Level~B6} if
+it splits as $\gamma_1 \sh \gamma_2$ ($\gamma_1 \in \fb_d^2$,
+$\gamma_2 \in \fb_d^4$).
+By Lefschetz $(1,1)$ on $X_d^2$ and $X_d^1 \times X_d^1$ together with
+\eqref{eq:KS}, every orbit passing Level~A, B, or C on $X_d^4$, or
+Level~A6 on $X_d^6$, is algebraic; every orbit passing Level~B6 on $X_d^6$
+is algebraic once the Hodge conjecture holds for $X_d^4$.
+
+\subsection{Stickelberger--Fourier classification for $d \mid 44$}
+
+For $\alpha \in \fa_d^{2m}$, setting
+$\phi_d(x) := \langle x \rangle_d/d - 1/2$ gives
+$\alpha \in \fb_d^{2m} \iff \sum_{a \in \alpha} \phi_d(t a) = 0$ for all
+$t \in (\ZZ/d\ZZ)^\times$.
+Since $\phi_d(-x) = -\phi_d(x)$, Fourier inversion on $(\ZZ/d\ZZ)^\times$
+shows that $\alpha \in \fb_d^{2m}$ if and only if
+\[
+\sum_{a \in \alpha} \sum_{t \in (\ZZ/d\ZZ)^\times} \chi(t)\,\phi_d(t a) = 0
+\]
+for every odd Dirichlet character $\chi$ of $(\ZZ/d\ZZ)^\times$.
+For a primitive odd character $\chi$ of conductor $f_\chi \mid d$ and
+$a \in \ZZ/d\ZZ \setminus \{0\}$ with $g = \gcd(a,d)$, $m = d/g$, and
+$b = a/g \in (\ZZ/m\ZZ)^\times$, the inner sum vanishes if $f_\chi \nmid m$
+and equals
+\[
+\frac{\varphi(d)}{\varphi(m)}\,\bar{\chi}(b)\,
+\Bigl(\prod_{p \mid m,\ p \nmid f_\chi} (1 - \chi(p))\Bigr) B_{1,\chi}
+\]
+if $f_\chi \mid m$, where $B_{1,\chi} \neq 0$ is the first generalized
+Bernoulli number.
+
+We specialize to $d = 44$ (and its divisors $d' \in \{2,4,11,22\}$).
+Let $\chi_4$ denote the unique odd character of conductor $4$.
+In the odd part of the group ring of $(\ZZ/11\ZZ)^\times$,
+$M^- := \ZZ[(\ZZ/11\ZZ)^\times] / \langle [-x] + [x] \rangle \cong \ZZ^5$,
+set $v_k := [6^k]$ for $k = 0,1,2,3,4$ (since $6 \equiv 2^{-1} \pmod{11}$
+has order $10$ and $6^5 \equiv -1 \pmod{11}$).
+The basis $\{v_0,v_1,v_2,v_3,v_4\}$ corresponds to $\{[1],[6],[3],[7],[9]\}$,
+with opposites $\{-v_0,\dots,-v_4\} = \{[10],[5],[8],[4],[2]\}$.
+Define the linear operator $T : M^- \to M^-$ by $T([x]) := [x] - [6x]$, so
+\[
+T(v_0) = v_0 - v_1,\quad T(v_1) = v_1 - v_2,\quad T(v_2) = v_2 - v_3,\quad
+T(v_3) = v_3 - v_4,\quad T(v_4) = v_4 + v_0.
+\]
+Note that $\det(T) = 2$, so $T$ is injective on $M^-$.
+Viewing the ten signed basis vectors as a directed $10$-cycle $C_{10}$
+($v_0 \to v_1 \to v_2 \to v_3 \to v_4 \to -v_0 \to \dots \to v_0$), each
+$T(w)$ represents a directed edge of $C_{10}$, and for any
+$x = \sum_{k=0}^4 x_k v_k \in M^-$ (setting $x_5 := -x_0$) we have
+\begin{equation}\label{eq:L1-bound}
+2|x_j| = |x_j - (-x_j)| = \Bigl|\sum_{k=0}^4 (x_{j+k} - x_{j+k+1})\Bigr|
+\le \sum_{k=0}^4 |x_k - x_{k+1}| = \|T(x)\|_1
+\end{equation}
+for every $j \in \{0,1,2,3,4\}$.
+
+For $d = 44$, the $10$ odd characters of $(\ZZ/44\ZZ)^\times$ consist of
+$\chi_4$ (conductor $4$), the $5$ odd characters of conductor $11$, and
+the $4$ characters $\chi_4\psi$ of conductor $44$ ($\psi$ nontrivial even
+modulo $11$).
+Partition a tuple $\alpha \subset \{1,\dots,43\}$ into
+$A_g = \{a \in \alpha : \gcd(a,44) = g\}$ for $g \in \{1,2,4,11,22\}$.
+Using $\varphi(44)/\varphi(m) = 1, 2, 2, 10$ for $m = 44, 22, 11, 4$ and
+$1 - \chi_4(11) = 2$, the three odd-character families give:
+\begin{enumerate}[label=($C_{\arabic*}$),leftmargin=3em]
+\setcounter{enumi}{3}
+\item\label{cond:C4}
+$2\sum_{a \in A_1} \chi_4(a) + 10\bigl(\#(11 \in \alpha) - \#(33 \in \alpha)\bigr) = 0$;
+\end{enumerate}
+\begin{enumerate}[label=($C_{11}$),leftmargin=3em]
+\item\label{cond:C11}
+$\sum_{a \in A_1} T([a]) + 2\sum_{2b \in A_2} T([b]) + 2\sum_{4b \in A_4} [b] = 0$
+in $M^-$;
+\end{enumerate}
+\begin{enumerate}[label=($C_{44}$),leftmargin=3em]
+\item\label{cond:C44}
+there exists $c \in \ZZ$ such that
+$\sum_{a \in A_1,\ a \equiv \pm r \pmod{11}} \chi_4(a) = c$ for every
+$r \in \{1,2,3,4,5\}$.
+\end{enumerate}
+Note that \ref{cond:C44} implies $\sum_{a \in A_1} \chi_4(a) = 5c$, so
+\ref{cond:C4} simplifies to
+\begin{equation}\label{eq:C4-simp}
+\#(33 \in \alpha) - \#(11 \in \alpha) = c.
+\end{equation}
+Similarly, for $d = 22$, partitioning $\alpha = B_1 \sqcup B_2 \sqcup B_{11}$
+by $\gcd(a,22) \in \{1,2,11\}$, the unique odd-character family (conductor $11$)
+yields
+\begin{equation}\label{eq:C22}
+\sum_{a \in B_1} T([a]) + \sum_{2b \in B_2} [b] = 0 \qquad \text{in } M^-.
+\end{equation}
+
+\begin{proposition}\label{prop:reduction}
+Assume Lemma~\ref{lem:dsh} (Double-$\sh$ propagation). Then:
+\begin{enumerate}[label=(\arabic*),leftmargin=2em]
+\item The Hodge conjecture holds for $X_d^4$ for all $d \in \{2, 4, 11, 22, 44\}$.
+\item The Hodge conjecture holds for $X_d^6$ for all $d \in \{2, 4, 11, 22\}$.
+\item On $X_{44}^6$, every Hodge orbit in $\fb_{44}^6$ is algebraic except
+possibly the seven primitive pair-free Galois orbits:
+\begin{align*}
+O_1 &= (1, 4, 5, 13, 33, 37, 41, 42), &
+O_2 &= (1, 5, 12, 13, 33, 34, 37, 41), \\
+O_3 &= (1, 5, 13, 22, 24, 33, 37, 41), &
+O_4 &= (1, 5, 8, 9, 33, 37, 41, 42), \\
+O_5 &= (1, 5, 9, 24, 26, 33, 37, 41), &
+O_6 &= (1, 5, 9, 16, 29, 33, 41, 42), \\
+O_7 &= (1, 6, 17, 23, 26, 28, 36, 39).
+\end{align*}
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+We first note that for any $d \ge 3$, pair-containing characters in
+$\fb_d^{2m}$ reduce via the cone correspondence $J_{2m-2,0}$ to
+$\fb_d^{2m-2}$ (and hence to Lefschetz $(1,1)$ on $X_d^2$ when $2m = 4$,
+and to $X_d^4$ when $2m = 6$).
+Imprimitive characters $\alpha = g\alpha' \in \fb_d^{2m}$ ($g \mid d$,
+$g > 1$) reduce to $\fb_{d/g}^{2m}$ via finite flat pullback along
+$\pi_g : X_d^{2m} \to X_{d/g}^{2m}$, $[x_i] \mapsto [x_i^g]$ (since
+$\pi_{g*}\pi_g^* = g^{2m+1}\id$, $\pi_g^*$ maps
+$V_{\alpha'} \xrightarrow{\sim} V_{g\alpha'}$).
+
+\medskip
+\noindent\emph{Step 1: Degrees $d \in \{2,4,11,22\}$.}
+For $d = 2$, $X_2^4$ and $X_2^6$ are smooth quadrics, whose middle
+cohomology is generated by linear subspaces (and no pair-free characters
+exist modulo $2$).
+For $d = 4$, the $\chi_4$-condition forces $\#(1 \in \alpha) = \#(3 \in \alpha)$,
+so no pair-free Hodge character exists of any even length.
+For $d = 11$, the conductor-$11$ condition is $\sum_{a \in \alpha} [a] = 0$
+in $M^-$, which has no nonempty pair-free solution.
+
+For $d = 22$, let $\alpha = B_1 \sqcup B_2 \sqcup B_{11} \in \fb_{22}^{2m}$
+be pair-free ($|B_{11}| \le 1$, $|B_1| + |B_{11}|$ even since
+$2 \mid \sum \alpha$).
+Since $\det(T) = 2 \neq 0$ and $B_1$ has no opposite elements, $|B_1| > 0$
+forces $|B_2| > 0$ (and $|B_1| = 0$ forces $|B_2| = 0$).
+Every maximal directed chain of edges of $C_{10}$ in $B_1$ therefore has
+its endpoints canceled by vertices in $B_2$.
+In length $4$ ($\fb_{22}^2$), the only pair-free solutions of \eqref{eq:C22}
+up to $(\ZZ/22\ZZ)^\times$-scaling are:
+$(|B_1|,|B_2|,|B_{11}|) = (1,2,1)$ giving $(1,11,12,20)$ (one edge
+$T(v_0) = v_0 - v_1$ canceled by $-v_0, v_1$), and $(2,2,0)$ giving
+$(1,12,13,18)$ (two consecutive edges $T(v_0+v_1) = v_0 - v_2$ canceled by
+$-v_0, v_2$).
+Now let $2m \in \{4,6\}$ (length $6$ or $8$).
+\begin{itemize}[leftmargin=1.5em]
+\item If $11 \in \alpha$ and some $a \in B_1$ has an endpoint canceled by
+$2b \in B_2$ ($[b] \in \{-[a],[6a]\}$), then $\{11,a,2b\}$ completes with
+$c_0 = -(11+a+2b) \not\equiv 0 \pmod{22}$ to the $\fb_{22}^2$-quadruple
+$a \cdot (1,11,12,20)$, so $\alpha$ passes Level~B (if $2m=4$) or Level~B6
+(if $2m=6$).
+\item If two consecutive edges $a_1, a_2 \in B_1$ ($[a_2] = [6a_1]$) have an
+endpoint canceled by $2b \in B_2$ ($[b] \in \{-[a_1],[6a_2]\}$), then
+$\{a_1,a_2,2b\}$ completes with $c_0 = -(a_1+a_2+2b) \not\equiv 0 \pmod{22}$
+to the $\fb_{22}^2$-quadruple $a_1 \cdot (1,6,17,20) = -6a_1 \cdot (1,12,13,18)$,
+so $\alpha$ passes Level~B or B6.
+\item Otherwise $11 \notin \alpha$ and every maximal chain in $B_1$ has
+length~$1$ with both endpoints canceled by $B_2$, so $|B_2| = 2|B_1|$ and
+$2 \mid |B_1|$.
+Thus $|\alpha| = 3|B_1|$, impossible for $2m = 6$ ($|\alpha| = 8$).
+For $2m = 4$ ($|\alpha| = 6$), $|B_1| = 2$, and either edge $a_1 \in B_1$
+with its two canceling vertices $\{a_1+11, -2a_1\} \subset B_2$ completes
+with $c_0 = 11$ to $a_1 \cdot (1,11,12,20) \in \fb_{22}^2$, passing Level~B.
+\end{itemize}
+Thus every pair-free orbit of $X_{22}^4$ passes Level~B and every pair-free
+orbit of $X_{22}^6$ passes Level~B6, proving (2) and all $d < 44$ cases of (1).
+
+\medskip
+\noindent\emph{Step 2: Fourfold $X_{44}^4$.}
+Let $\alpha \in \fb_{44}^4$ be primitive and pair-free; replacing $\alpha$ by
+$-\alpha$ if needed, we assume $c \ge 0$ in \ref{cond:C44}.
+By \ref{cond:C44} and \eqref{eq:C4-simp}, $|A_1| \ge 5c$ and $|A_{11}| \ge c$,
+so $6c \le 6$ forces $c \in \{0,1\}$.
+If $c = 1$, then $|A_1| = 5$ (all $\equiv 1 \pmod 4$) and $A_{11} = \{33\}$,
+giving $\sum \alpha \equiv 5(1)+33 \equiv 2 \not\equiv 0 \pmod 4$, impossible.
+Hence $c = 0$, so $A_{11} = \emptyset$, and every element of $A_1$ pairs
+into $(u, u+22)$ (two elements in the same coset $\pm r \pmod{11}$ with
+opposite $\chi_4$ must satisfy $v \equiv u+22 \pmod{44}$, else
+$u+v \equiv 0 \pmod{44}$).
+Write $A_1 = \{(u_i, u_i+22)\}_{i=1}^p$ ($p \in \{1,2,3\}$) and let the
+remaining $6-2p$ even elements be $\{2b_j\}$.
+For every $t \in (\ZZ/44\ZZ)^\times$ and odd $u$,
+$\langle tu \rangle_{44} + \langle t(u+22) \rangle_{44} = 2(\langle tu \rangle_{22} + \langle 11t \rangle_{22})$,
+while $\langle 2bt \rangle_{44} = 2\langle bt \rangle_{22}$.
+Hence $\alpha \in \fb_{44}^4$ if and only if
+$\tilde{\alpha} = (u_1,\dots,u_p, 11^p, b_1,\dots,b_{6-2p})$ satisfies
+$\sum_{x \in \tilde{\alpha}} \langle tx \rangle_{22} = 3 \cdot 22$ for all
+$t \in (\ZZ/22\ZZ)^\times$.
+\begin{itemize}[leftmargin=1.5em]
+\item $p = 3$ is impossible since $T([u_1]+[u_2]+[u_3]) \neq 0$.
+\item If $p = 2$, removing $(11,11)$ gives $(u_1,u_2,b_1,b_2) \in \fb_{22}^2$.
+If it has a pair, then $b_1 \equiv -u_1 \pmod{22}$, so $2b_1 \equiv -2u_1 \pmod{44}$
+and $(u_1, u_1+22, -2u_1, 22) \in \fb_{44}^2$ gives Level~B.
+If it is pair-free, Step~1 forces $(u_1,u_2,b_1,b_2) = u_1 \cdot (1,13,12,18)$,
+giving $u_1 \cdot (1,13,23,24,35,36)$, which passes Level~B via
+$u_1 \cdot (1,23,24,40) \sh u_1 \cdot (13,35,36,4)$.
+\item If $p = 1$, scale so $u_1 = 1$; then
+$\tilde{\alpha} = (1,11,b_1,b_2,b_3,b_4) \in \fb_{22}^4$.
+If some $b_j = 11$, then $(1,b_2,b_3,b_4) \in \fb_{22}^2$ is pair-free
+without $11$, hence $(1,12,13,18)$, giving $(1,22,23,24,26,36)$, which
+passes Level~B via $(1,23,24,40) \sh (4,22,26,36)$.
+If some $b_j = 21$ (so $2b_j = 42$), then $(1,22,23,42) \in \fb_{44}^2$ gives Level~B.
+Otherwise $\tilde{\alpha}$ is pair-free in $\fb_{22}^4$, so $|B_1| = 3$,
+$|B_2| = 2$ (as $|B_1|=1$ forces a pair in $B_2$ and $|B_1|=5$ gives $B_2=\emptyset$).
+Three edges without opposites sum to two vertices in $M^-$ only as a
+$3$-edge chain $w_0 \to w_1 \to w_2 \to w_3$ with $B_2$ canceling $-w_0, w_3$.
+If $v_0 \to v_1$ (corresponding to $u_1=1$) is the first edge, then
+$-v_0 \in B_2$ gives $2b = 40$; if it is the last edge, $+v_1 \in B_2$
+gives $2b = 24$; both pass Level~B via $(1,23,24,40) \in \fb_{44}^2$.
+If $v_0 \to v_1$ is the middle edge ($-v_4 \to v_0 \to v_1 \to v_2$), then
+$\{b_1,b_2,b_3,b_4\} = \{13, 17, 6, 18\}$, yielding the unique orbit
+$\alpha_{\mathrm{bad}} = (1, 12, 23, 26, 34, 36)$.
+\end{itemize}
+To see that $\alpha_{\mathrm{bad}}$ is algebraic, we have both a Level~C
+witness $\beta_1 = (1,20,23)$, $\beta_2 = (24,26,38)$, $\beta_3 = (12,34,42)$,
+$\beta_4 = (2,6,36) \in \fa_{44}^1$ (where $\beta_1 * \beta_3, \beta_2 * \beta_4 \in \fb_{44}^4$,
+so Lefschetz $(1,1)$ on $X_{44}^1 \times X_{44}^1$ and
+$\widetilde{\Phi}_{1,1*} \circ (\widetilde{\Phi}_{0,0*} \times \widetilde{\Phi}_{0,0*})$
+yield $V_{\alpha_{\mathrm{bad}}}$) and a direct Double-$\sh$ witness
+$\alpha_{\mathrm{bad}} = (1,12,20,23,34,42) \dsh_{(20,42)} (2,24,26,36)$
+from Level~A and $\fb_{44}^2$. This completes the proof of (1).
+
+\medskip
+\noindent\emph{Step 3: Sixfold $X_{44}^6$.}
+Let $\alpha \in \fb_{44}^6$ be primitive, pair-free, and assume $c \ge 0$
+(up to $\alpha \mapsto -\alpha$).
+Since $6c \le 8$, we have $c \in \{0,1\}$.
+
+\smallskip
+\emph{Subcase $c = 0$.}
+As in Step~2, $A_{11} = \emptyset$, $A_1 = \{(u_i, u_i+22)\}_{i=1}^p$
+($1 \le p \le 4$), and dividing \ref{cond:C11} by $2$ gives
+\begin{equation}\label{eq:c0-C11}
+\sum_{i=1}^p T([u_i]) + \sum_{2b \in A_2} T([b]) + \sum_{4b \in A_4} [b] = 0
+\qquad \text{in } M^-.
+\end{equation}
+Set $q = |A_2|$, $r = |A_4|$.
+If $22 \in \alpha$, then $\{u_1, u_1+22, 22\}$ completes with $-2u_1$ to
+$u_1 \cdot (1,22,23,42) \in \fb_{44}^2$, passing B6.
+Thus $22 \notin \alpha$ and $2p + q + r = 8$; reducing $\sum \alpha \equiv 0 \pmod 4$
+forces $q$ to be even.
+Assume $\alpha$ fails B6. We record two immediate obstructions:
+\begin{enumerate}[label=(K\arabic*),leftmargin=2.5em]
+\item\label{K1} For every $u_i$, no $4b \in A_4$ has $[b] \in \{-[u_i],[6u_i]\}$
+(else $\{u_i, u_i+22, 4b\}$ completes to $u_i \cdot (1,23,24,40) \in \fb_{44}^2$,
+giving B6), and no $2b \in A_2$ has $[b] = -[u_i]$ (else $2b = -2u_i$
+and $\{u_i, u_i+22, -2u_i\}$ completes with $22$ to $u_1 \cdot (1,22,23,42)$,
+giving B6).
+\item\label{K2} No consecutive pair $2b_1, 2b_2 \in A_2$ ($[b_2] = [6b_1]$)
+touches a canceling vertex $4b_4 \in A_4$ ($[b_4] \in \{-[b_1],[6b_2]\}$),
+and no single $2b_1 \in A_2$ touches both canceling vertices
+$-[b_1], [6b_1] \in A_4$ (else these three even entries complete to
+twice a $\fb_{22}^2$-quadruple in $\fb_{44}^2$, giving B6).
+\end{enumerate}
+Set $x := \sum_{i=1}^p [u_i] + \sum_{2b \in A_2} [b] \in M^-$.
+By \ref{K1} and pair-freeness, no two edges in $x$ are opposite, so
+$\|x\|_1 = p + q$, while \eqref{eq:c0-C11} and pair-freeness of $A_4$ give
+$\|T(x)\|_1 = r$.
+In particular $r > 0$ (since $\det T = 2 \neq 0$), ruling out $r = 0$;
+and $q = 0$ is impossible since every endpoint in $A_4$ would touch an
+$A_1$-edge, contradicting \ref{K1}.
+The remaining triples $(p, q, r)$ with $2p + q + r = 8$, $q > 0$ even,
+$r > 0$ are:
+\begin{itemize}[leftmargin=1.5em]
+\item $(p,q,r) = (2,2,2)$: here $\|x\|_1 = 4$ and $\|T(x)\|_1 = 2$.
+By \eqref{eq:L1-bound}, $|x_j| \le 1$ for all $j$, so four entries of $x$
+equal $\pm 1$ and one equals $0$; achieving $\|T(x)\|_1 = 2$ forces a
+single $4$-edge chain $w_0 \to w_1 \to w_2 \to w_3 \to w_4$ with $A_4$
+canceling $-w_0, w_4$.
+By \ref{K1}, neither outer edge belongs to $A_1$, so the two inner edges
+belong to $A_1$ and the two outer edges to $A_2$.
+Scaling so the first inner edge is $v_0 \to v_1$ ($u_1 = 1$) uniquely
+forces $u_2 = 17$, $A_2 = \{6, 26\}$, and $A_4 = \{28, 36\}$, which is
+exactly $O_7 = (1,6,17,23,26,28,36,39)$.
+\item $(p,q,r) = (1,4,2)$: here $\|x\|_1 = 5$ and $\|T(x)\|_1 = 2$.
+By \eqref{eq:L1-bound}, $|x_j| = 1$ for all $j$, forcing a single
+$5$-edge chain $w_0 \to \dots \to -w_0$ with $A_4 = \{-w_0,-w_0\}$.
+Wherever the unique $A_1$-edge lies among the $5$ positions, either it
+lies at an endpoint (contradicting \ref{K1}) or at least one end has two
+consecutive $A_2$-edges touching $-w_0 \in A_4$ (contradicting \ref{K2}).
+\item $(p,q,r) = (1,2,4)$: here $\|x\|_1 = 3$ and $\|T(x)\|_1 = 4$, so
+$|x_j| \le 2$ by \eqref{eq:L1-bound}.
+If all $|x_j| \le 1$, then $x$ is a $2$-chain plus a disjoint $1$-edge
+(a $3$-chain has $\|T(x)\|_1 = 2 < 4$), contradicting \ref{K1} if the
+$1$-edge lies in $A_1$ and \ref{K2} if it lies in $A_2$.
+If some $|x_j| = 2$, then up to rotation $x = 2v_0 + v_1$ (with
+$T(x) = 2v_0 - v_1 - v_2$) or $x = 2v_0 - v_4$ (with
+$T(x) = v_0 - 2v_1 + v_4$); in both cases every edge in $x$ has an
+endpoint in $A_4$, contradicting \ref{K1}.
+\end{itemize}
+
+\smallskip
+\emph{Subcase $c = 1$.}
+By \eqref{eq:C4-simp}, $A_{11} = \{33\}$, and $|A_1| \in \{5,7\}$.
+If $|A_1| = 7$, then $A_2 = A_4 = A_{22} = \emptyset$, so \ref{cond:C11}
+gives $T(\sum_{a \in A_1}[a]) = 0$, impossible since $\sum_{a \in A_1}[a]$
+has odd coordinates in $M^-$ and $\det(T) = 2 \neq 0$.
+Thus $|A_1| = 5$, consisting of one element $a_k \equiv 1 \pmod 4$ with
+$[a_k] = \sigma_k v_k$ ($\sigma_k \in \{\pm 1\}$) for each $k = 0,\dots,4$.
+(By the Chinese remainder theorem, $(+v_k,-v_k)$ correspond to
+$(1,21),(17,5),(25,41),(29,37),(9,13)$ for $k=0,1,2,3,4$.)
+Let $e_1, e_2$ be the remaining two even elements of $\alpha$.
+Since $\sum_{k=0}^4 a_k + 33 \equiv 5 + 1 \equiv 2 \pmod 4$, we have
+$e_1 + e_2 \equiv 2 \pmod 4$, so exactly one is $e_{\mathrm{odd}} \in A_2 \cup \{22\}$
+and the other is $e_{\mathrm{even}} = 4b_4 \in A_4$.
+Dividing \ref{cond:C11} by $2$ gives
+\begin{equation}\label{eq:c1-C11}
+s(\sigma) + \delta\, T([b_2]) + [b_4] = 0 \qquad \text{in } M^-,
+\end{equation}
+where $\delta = 0$ if $e_{\mathrm{odd}} = 22$ and $\delta = 1$ if
+$e_{\mathrm{odd}} = 2b_2 \in A_2$, and $s(\sigma) = (s_0,\dots,s_4) \in \{-1,0,1\}^5$
+has $s_0 = (\sigma_0+\sigma_4)/2$ and $s_k = (\sigma_k-\sigma_{k-1})/2$
+($k=1,2,3,4$).
+The subgroup $H_{10} = \{t \in (\ZZ/44\ZZ)^\times : t \equiv 1 \pmod 4\} = \langle 17 \rangle$
+acts on $\{\pm 1\}^5$ by the twisted cyclic shift
+$(\sigma_0,\dots,\sigma_4) \mapsto (-\sigma_4,\sigma_0,\sigma_1,\sigma_2,\sigma_3)$,
+partitioning the $2^5 = 32$ sign patterns into exactly four orbits
+(classified by the cyclic gaps between sign flips, whose count $\|s(\sigma)\|_1$
+is odd):
+\begin{enumerate}[label=(\roman*),leftmargin=2em]
+\item Size $10$, $\|s(\sigma)\|_1 = 1$: representative
+$\sigma = (+,-,-,-,-)$ ($A_1 = \{1,5,13,37,41\}$), $s(\sigma) = -v_1$.
+For $\delta = 0$, $[b_4] = v_1$ gives $(22,24)$, yielding $O_3$.
+For $\delta = 1$, $T([b_2]) + [b_4] = v_1$ has exactly two solutions:
+$[b_2] = v_1, [b_4] = v_2$ giving $(34,12)$ ($O_2$), and
+$[b_2] = -v_0, [b_4] = v_0$ giving $(42,4)$ ($O_1$).
+\item Size $10$, $\|s(\sigma)\|_1 = 3$, gaps $(1,1,3)$: representative
+$\sigma = (+,-,-,-,+)$ ($A_1 = \{1,5,9,37,41\}$), $s(\sigma) = v_0 - v_1 + v_4$.
+Necessarily $\delta = 1$ and $T([b_2])$ cancels two adjacent terms of $s(\sigma)$:
+$[b_2] = -v_0, [b_4] = -v_4$ gives $(42,8)$ ($O_4$), and
+$[b_2] = -v_4, [b_4] = v_1$ gives $(26,24)$ ($O_5$).
+\item Size $10$, $\|s(\sigma)\|_1 = 3$, gaps $(1,2,2)$: representative
+$\sigma = (+,-,-,+,+)$ ($A_1 = \{1,5,9,29,41\}$), $s(\sigma) = v_0 - v_1 + v_3$.
+Necessarily $\delta = 1$, and the unique adjacent pair $\{v_0,-v_1\}$ gives
+$[b_2] = -v_0, [b_4] = -v_3$, i.e.\ $(42,16)$, yielding $O_6$.
+\item Size $2$, $\|s(\sigma)\|_1 = 5$: representative
+$\sigma = (+,-,+,-,+)$. Here $\|s(\sigma)\|_1 = 5 > 3 \ge \|\delta T([b_2]) + [b_4]\|_1$,
+giving no solution.
+\end{enumerate}
+Thus $O_1,\dots,O_7$ exhaust all primitive pair-free orbits of $\fb_{44}^6$
+failing A6 and B6, proving (3).
+\end{proof}
+
+% ==============================================================================
+\section{The Quotient Threefold $Y_\eta$ and Proof of $\kappa(\widetilde{Y}_\eta) = -\infty$}\label{sec:kappa}
+% ==============================================================================
+
+\subsection{Definition, hypersurface model, singularities, and resolution}
+
+Multiply $O_6 = (1, 5, 9, 16, 29, 33, 41, 42)$ by $5 \in (\ZZ/44\ZZ)^\times$
+to obtain
+\[
+5 \cdot O_6 = (1, 5, 13, 25, 29, 33, 34, 36),
+\]
+which up to a coordinate permutation in $S_8$ equals the $(1+3)$-join
+$\beta_C * \eta$ where
+\[
+\beta_C = (25, 29, 34) \in \fa_{44}^1, \qquad
+\eta := (1, 5, 13, 33, 36) \in \fa_{44}^3.
+\]
+Note that $\sum_{i=0}^4 \eta_i = 88 = 2 \cdot 44$ and
+$\gcd(\eta_0,\dots,\eta_4, 44) = 1$.
+The character $\chi_\eta : G_3 = (\mu_{44})^5/\Delta \to \mu_{44}$,
+$[\zeta_0:\dots:\zeta_4] \mapsto \prod_{i=0}^4 \zeta_i^{\eta_i}$ is
+surjective. Set
+\[
+K_\eta := \ker(\chi_\eta) \subset G_3, \qquad |K_\eta| = 44^3, \qquad
+Y_\eta := X_{44}^3 / K_\eta,
+\]
+with finite quotient morphism $q_0 : X_{44}^3 \to Y_\eta$ of degree $44^3$.
+Because $X_{44}^3$ is smooth, $Y_\eta$ is a normal projective threefold
+with finite abelian quotient singularities.
+
+Let $\PP^3 := \{[w_0:w_1:w_2:w_3:w_4] \in \PP^4 : \sum_{i=0}^4 w_i = 0\}$,
+with five general-position hyperplanes $H_i = \{w_i = 0\}$, ten lines
+$L_{ij} = H_i \cap H_j$, and ten vertices $p_{ijk} = H_i \cap H_j \cap H_k$.
+The $G_3$-invariant morphism $X_{44}^3 \to \PP^3$, $w_i = x_i^{44}$,
+factors through a finite cyclic $C_{44}$-Galois cover
+$\pi : Y_\eta \to \PP^3$ ($C_{44} = G_3/K_\eta \cong \mu_{44}$).
+The $K_\eta$-invariant form
+$z := x_0^1 x_1^5 x_2^{13} x_3^{33} x_4^{36}$ has degree $88$ in $x$, hence
+weight $2$ relative to $w_i$, and defines the weighted hypersurface
+\[
+\bar{Y}_\eta^{\mathrm{hyp}} :=
+V\bigl(z^{44} - w_0^1 w_1^5 w_2^{13} w_3^{33} (-w_0-w_1-w_2-w_3)^{36}\bigr)
+\subset \PP(1, 1, 1, 1, 2).
+\]
+Setting $w_0 = w_1 = w_2 = w_3 = 0$ forces $z = 0$, so
+$\bar{Y}_\eta^{\mathrm{hyp}}$ avoids the ambient singular point
+$[0:0:0:0:1]$.
+On $w_0 = 1$, $u := z/w_0^2 \in \CC(X_{44}^3)^{K_\eta}$ satisfies
+$u^{44} = (w_1/w_0)^5 (w_2/w_0)^{13} (w_3/w_0)^{33} (w_4/w_0)^{36}$; since
+$v_{H_1}(u^{44}) = 5$ is coprime to $44$, $T^{44} - u^{44}$ is irreducible
+over $\CC(\PP^3)$, so $\CC(Y_\eta) = \CC(\PP^3)(u) = \CC(\bar{Y}_\eta^{\mathrm{hyp}})$.
+Since $Y_\eta$ is normal and finite over $\bar{Y}_\eta^{\mathrm{hyp}}$,
+$Y_\eta$ is isomorphic to the normalization of $\bar{Y}_\eta^{\mathrm{hyp}}$.
+
+Because $H_0,\dots,H_4$ have simple normal crossings on $\PP^3$:
+\begin{itemize}[leftmargin=1.5em]
+\item On $U_3 := X_{44}^3 \cap \{\prod_{i=0}^4 x_i \neq 0\}$, even the full
+group $G_3$ acts freely; hence $V_3 := U_3/K_\eta = \pi^{-1}(\PP^3 \setminus \bigcup H_i)$
+is contained in the smooth locus $Y_\eta^{\sm}$, and $q_0^{-1}(V_3) = U_3$.
+\item Over $H_i \setminus \bigcup_{j \neq i} H_j$, $Y_\eta$ is smooth
+(locally $\gcd(44,\eta_i)$ smooth analytic sheets, each ramified of index
+$r_i := 44/\gcd(44,\eta_i)$ over $H_i$, with $(r_0,\dots,r_4)=(44,44,44,4,11)$).
+\item Over $L_{ij} \setminus \bigcup_{k \neq i,j} H_k$, $Y_\eta$ has
+products of $\CC$ with cyclic surface (Hirzebruch--Jung) quotient
+singularities; over each vertex $p_{ijk}$, $Y_\eta$ has a $3$-dimensional
+abelian toric quotient singularity.
+\end{itemize}
+By Hironaka's strong resolution of singularities \cite{Hi64}, we fix a
+smooth projective birational morphism $\rho : \widetilde{Y}_\eta \to Y_\eta$
+that is an isomorphism over $Y_\eta^{\sm} \supset V_3$.
+
+\subsection{Proof of $\kappa(\widetilde{Y}_\eta) = -\infty$}
+
+\begin{proposition}\label{prop:kappa}
+For every integer $m \ge 1$, $P_m(\widetilde{Y}_\eta) := h^0(\widetilde{Y}_\eta, K_{\widetilde{Y}_\eta}^{\otimes m}) = 0$.
+In particular, $\kappa(\widetilde{Y}_\eta) = -\infty$.
+\end{proposition}
+
+\begin{proof}
+Suppose for contradiction that $H^0(\widetilde{Y}_\eta, K_{\widetilde{Y}_\eta}^{\otimes m}) \neq 0$
+for some $m \ge 1$.
+Since $H^0(K^{\otimes m})$ is a birational invariant of smooth projective
+varieties, the birational action of $C_{44} = G_3/K_\eta$ on
+$\widetilde{Y}_\eta$ induces a linear action on
+$H^0(\widetilde{Y}_\eta, K_{\widetilde{Y}_\eta}^{\otimes m})$, yielding a
+nonzero $C_{44}$-eigenform $\omega$ of some weight $a \in \{0,\dots,43\}$.
+
+Let
+$\Omega_{\PP^3} = \sum_{j=0}^3 (-1)^j w_j\, dw_0 \wedge \dots \wedge \widehat{dw_j} \wedge \dots \wedge dw_3 \in H^0(\PP^3, K_{\PP^3}(4))$
+be the nowhere-vanishing Euler $3$-form.
+Because $\pi$ is \'etale over $\PP^3 \setminus \bigcup_{i=0}^4 H_i$ and
+$\omega$ is regular on $V_3$, its poles on $\PP^3$ lie along
+$\bigcup_{i=0}^4 H_i$.
+Factoring out all $w_i$-divisibility from the numerator yields
+\[
+\omega = P(w)\Bigl(\prod_{i=0}^4 w_i^{c_i}\Bigr) z^{-a}\,\Omega_{\PP^3}^{\otimes m},
+\]
+where $c_i \in \ZZ$ and $P \in H^0(\PP^3,\OO(\delta)) \setminus \{0\}$
+($\delta \ge 0$) is not divisible by any $w_i$ ($0 \le i \le 4$).
+Homogeneity of degree $0$ in $w$ gives
+$\delta + \sum_{i=0}^4 c_i - 2a + 4m = 0$.
+Setting $\beta_i := \frac{1}{m}(c_i + m - \frac{a\eta_i}{44})$ and
+$\tau := \frac{\delta}{m} \ge 0$, we obtain
+\begin{equation}\label{eq:beta-sum}
+\sum_{i=0}^4 \beta_i + \tau = 1.
+\end{equation}
+
+Let $S \subset \{0,1,2,3,4\}$ with $1 \le |S| \le 3$ and let
+$v = (v_i)_{i \in S} \in \ZZ_{>0}^S$ satisfy $\gcd(v_i) = 1$.
+In the weighted blow-up of $\PP^3$ along $Z_S = \bigcap_{i \in S} H_i$
+with weights $v$, the exceptional divisor $E_v$ ($E_v = H_i$ if $|S|=1$)
+is smooth at its generic point because $\gcd(v_i) = 1$, and
+$v_{E_v}(\Omega_{\PP^3}) = (\sum_{i \in S} v_i) - 1$.
+Along $E_v$, $z^{44}$ has valuation $V := \sum_{i \in S} v_i \eta_i$, so
+the normalized cover over $E_v$ has ramification index
+$r_v := 44 / \gcd(44, V)$.
+Passing to a smooth projective model $\mu : \widetilde{Y}''_\eta \to \widetilde{Y}_\eta$
+extracting a prime divisorial valuation $\widetilde{E}_v$ of $\CC(Y_\eta)$
+over $E_v$, birational invariance of $H^0(K^{\otimes m})$ forces
+$v_{\widetilde{E}_v}(\mu^*\omega) \ge 0$, i.e.
+\[
+0 \le r_v\Bigl(v_{E_v}(P) + \sum_{i \in S} v_i\Bigl(c_i - \frac{a\eta_i}{44}\Bigr)
++ m\Bigl(\sum_{i \in S} v_i - 1\Bigr)\Bigr) + m(r_v - 1)
+= r_v\Bigl(v_{E_v}(P) + m\sum_{i \in S} v_i \beta_i\Bigr) - m,
+\]
+and hence
+\[
+r_v\Bigl(\sum_{i \in S} v_i \beta_i + \frac{v_{E_v}(P)}{m}\Bigr) \ge 1.
+\]
+Applying this to six primitive ($\gcd = 1$) valuations:
+\begin{enumerate}[label=(\arabic*),leftmargin=2em]
+\item $p_{014}$, $v=(3,1,1)$: $V = 44$, $r_v = 1$, giving
+$3\beta_0 + \beta_1 + \beta_4 + e_1/m \ge 1$ (weight $4$);
+\item $p_{013}$, $v=(1,2,1)$: $V = 44$, $r_v = 1$, giving
+$\beta_0 + 2\beta_1 + \beta_3 + e_2/m \ge 1$ (weight $4$);
+\item $L_{12}$, $v=(1,3)$: $V = 44$, $r_v = 1$, giving
+$\beta_1 + 3\beta_2 + e_3/m \ge 1$ (weight $4$);
+\item $H_3$, $v=(1)$: $V = 33$, $r_v = 4$, and $w_3 \nmid P$ gives
+$4\beta_3 \ge 1$ (weight $3$);
+\item $L_{24}$, $v=(4,1)$: $V = 88$, $r_v = 1$, giving
+$4\beta_2 + \beta_4 + e_5/m \ge 1$ (weight $1$);
+\item $H_4$, $v=(1)$: $V = 36$, $r_v = 11$, and $w_4 \nmid P$ gives
+$11\beta_4 \ge 1$ (weight $1$).
+\end{enumerate}
+Here $e_1, e_2, e_3, e_5$ denote the corresponding weighted valuations of $P$.
+Taking the weighted sum with weights $(4,4,4,3,1,1)$ gives
+\begin{equation}\label{eq:farkas}
+16\sum_{i=0}^4 \beta_i + \frac{4e_1 + 4e_2 + 4e_3 + e_5}{m} \ge 17.
+\end{equation}
+
+If $\delta = 0$, then $e_1 = e_2 = e_3 = e_5 = 0$ and $\tau = 0$, so
+\eqref{eq:beta-sum} and \eqref{eq:farkas} immediately yield $17 \le 16$,
+a contradiction.
+Assume $\delta \ge 1$.
+For parameters $(c_0, c_1, c_2, a_0) \in \CC^4$, define the rational curve
+$\gamma : \PP^1 \to \PP^3$ by
+\[
+w_0(t) = c_0 t^3,\quad
+w_1(t) = c_1 t(t-1),\quad
+w_2(t) = c_2(t-1)^3(t-3),\quad
+w_4(t) = t(t-3)(-c_2 t^2 + a_0),
+\]
+and $w_3(t) = -(w_0(t) + w_1(t) + w_2(t) + w_4(t))$.
+Since the $t^4$-coefficients of $w_2$ and $w_4$ cancel, $\deg_t w_i \le 4$
+for all $i$ and $\deg_t w_3 \le 3$.
+At $t = 2$, the linear map
+$(c_0,c_1,c_2,a_0) \mapsto (w_0(2),w_1(2),w_2(2),w_4(2)) = (8c_0, 2c_1, -c_2, 8c_2 - 2a_0)$
+is lower-triangular with determinant $32 \neq 0$, hence bijective onto $\CC^4$.
+Thus for generic $(c_0,c_1,c_2,a_0)$, the univariate polynomial
+$P(\gamma(t))$ is nonzero and $c_0 c_2 \neq 0$, so $w_2(0) = 3c_2$,
+$w_0(1) = c_0$, $w_0(3) = 27 c_0$, and $\tilde{w}_2(0) = c_2$ are all
+nonzero, where $\tilde{w}_i(s) := s^4 w_i(1/s)$.
+Inspecting the local expansions of $P \circ \gamma$ at $t = 0, 1, 3, \infty$:
+\begin{itemize}[leftmargin=1.5em]
+\item At $t = 0$ ($w_2(0) \neq 0$): $(w_0/w_2, w_1/w_2, w_4/w_2)$ vanish
+to orders $(3,1,1)$ at $p_{014}$, so $\ord_{t=0} P(\gamma(t)) \ge e_1$.
+\item At $t = 1$ ($w_0(1) \neq 0$): $(w_1/w_0, w_2/w_0)$ vanish to orders
+$(1,3)$ along $L_{12}$ and $w_4/w_0$ is regular, so
+$\ord_{t=1} P(\gamma(t)) \ge e_3$.
+\item At $t = 3$ ($w_0(3) \neq 0$): $(w_2/w_0, w_4/w_0)$ vanish to orders
+$(1,1)$ along $L_{24}$ and $w_1/w_0$ is regular. Every nonzero monomial
+$x^i y^j$ in $(w_2/w_0, w_4/w_0)$ satisfies $4i + j \ge e_5$, hence
+$i + j \ge (4i + j)/4 \ge e_5/4$, giving $\ord_{t=3} P(\gamma(t)) \ge e_5/4$.
+\item At $t = \infty$ ($s = 1/t = 0$, $\tilde{w}_2(0) \neq 0$):
+$(\tilde{w}_0, \tilde{w}_1, \tilde{w}_3) = (c_0 s, c_1 s^2(1-s), O(s))$
+vanish to orders $\ge (1,2,1)$ at $p_{013}$, so
+$\ord_{s=0}(s^{4\delta} P(\gamma(1/s))) \ge e_2$, i.e.
+$\deg_t P(\gamma(t)) \le 4\delta - e_2$.
+\end{itemize}
+Since $P(\gamma(t)) \not\equiv 0$ vanishes at the three distinct points
+$t = 0, 1, 3$, we obtain
+\[
+e_1 + e_3 + \frac{e_5}{4} \le \deg_t P(\gamma(t)) \le 4\delta - e_2
+\implies 4e_1 + 4e_2 + 4e_3 + e_5 \le 16\delta = 16m\tau.
+\]
+Combined with \eqref{eq:farkas} and \eqref{eq:beta-sum}, this yields
+$17 \le 16(\sum_{i=0}^4 \beta_i + \tau) = 16$, a contradiction.
+\end{proof}
+
+% ==============================================================================
+\section{Threefold MMP and Curve Domination of $H^3(\widetilde{Y}_\eta,\QQ)$}\label{sec:mmp}
+% ==============================================================================
+
+We first isolate the coniveau-$1$ mechanism used in all Mori fiber space
+cases.
+
+\begin{lemma}[Coniveau-$1$ curve domination]\label{lem:coniveau}
+Let $X$ be a smooth projective threefold over $\CC$. Suppose there exists
+a proper Zariski-closed subset $D \subsetneq X$ such that the restriction
+map $H^3(X,\QQ) \to H^3(X \setminus D, \QQ)$ is zero. Then there exist a
+smooth projective $1$-dimensional variety $C$ (a finite disjoint union of
+smooth connected curves) and an algebraic correspondence
+$\Gamma \in \CH^2(C \times X)_{\QQ}$ inducing a surjection
+$\Gamma_* : H^1(C,\QQ)(-1) \twoheadrightarrow H^3(X,\QQ)$.
+\end{lemma}
+
+\begin{proof}
+By the localization exact sequence, $H^3_D(X,\QQ) \twoheadrightarrow H^3(X,\QQ)$
+is surjective.
+If $\dim D \le 1$, then $H^3_D(X,\QQ) \cong H_3^{\BM}(D,\QQ)(-3) = 0$
+(since $\dim_{\mathbb{R}} D \le 2$), so $H^3(X,\QQ) = 0$ and the claim is
+trivial.
+Assume $\dim D = 2$. Let $\nu : \widetilde{D} = \bigsqcup_j \widetilde{D}_j \to D$
+be a resolution of singularities of the $2$-dimensional irreducible
+components of $D$, let $D' \subset D$ be the union of lower-dimensional
+components and the locus where $\nu$ is not an isomorphism
+($\dim_{\CC} D' \le 1$), and set $S := \nu^{-1}(D') \subset \widetilde{D}$
+($\dim_{\CC} S \le 1$).
+Using Deligne's mixed Hodge structure on Borel--Moore homology
+\cite[§8.3]{De74}:
+\begin{itemize}[leftmargin=1.5em]
+\item Excision for $D' \subset D$ gives
+$0 = H_3^{\BM}(D') \to H_3^{\BM}(D) \hookrightarrow H_3^{\BM}(D \setminus D') \cong H_3^{\BM}(\widetilde{D} \setminus S)$.
+\item Excision for $S \subset \widetilde{D}$ gives
+$0 = H_3^{\BM}(S) \to H_3(\widetilde{D}) \to H_3^{\BM}(\widetilde{D} \setminus S) \to H_2^{\BM}(S)$.
+Here $H_3(\widetilde{D})$ is pure of weight $-3$, whereas $H_2^{\BM}(S)$ is
+generated by fundamental classes of irreducible curves in $S$ and is
+pure of weight $-2$. Hence
+$H_3(\widetilde{D}) \xrightarrow{\sim} W_{-3} H_3^{\BM}(\widetilde{D} \setminus S)$.
+\end{itemize}
+Because $H_3(\widetilde{D}) \xrightarrow{\nu_*} H_3^{\BM}(D) \hookrightarrow H_3^{\BM}(\widetilde{D} \setminus S)$
+agrees on $W_{-3}$ with this isomorphism,
+$\nu_* : H_3(\widetilde{D},\QQ) \twoheadrightarrow W_{-3} H_3^{\BM}(D,\QQ)$
+is surjective.
+Twisting by $(-3)$, using Poincaré duality
+$H_3(\widetilde{D},\QQ)(-3) \cong H^1(\widetilde{D},\QQ)(2)(-3) = H^1(\widetilde{D},\QQ)(-1)$,
+and applying strictness of MHS morphisms onto the pure weight-$3$ target
+$H^3(X,\QQ)$, we obtain a surjection
+$\nu_* : H^1(\widetilde{D},\QQ)(-1) \twoheadrightarrow H^3(X,\QQ)$.
+
+On each smooth projective surface $\widetilde{D}_j$, pick a smooth ample
+hyperplane section $i_j : C_j \hookrightarrow \widetilde{D}_j$.
+By the Weak Lefschetz Theorem,
+$i_j^* : H^1(\widetilde{D}_j,\QQ) \hookrightarrow H^1(C_j,\QQ)$ is
+injective, so $\Pic^0(\widetilde{D}_j) \to J(C_j)$ has finite kernel.
+By Poincaré's complete reducibility theorem \cite{Mu70}, there exist an
+integer $N_j \ge 1$ and a homomorphism
+$\psi_j : J(C_j) \to \Pic^0(\widetilde{D}_j)$ such that
+$\psi_j \circ i_j^* = N_j \cdot \id$.
+Fixing $p_0 \in C_j$, let $\phi_j : C_j \xrightarrow{\alpha_{p_0}} J(C_j) \xrightarrow{\psi_j} \Pic^0(\widetilde{D}_j)$
+and set $\mathcal{L}_j := (\phi_j \times \id_{\widetilde{D}_j})^* \mathcal{P}$,
+where $\mathcal{P}$ is the universal Poincaré line bundle on
+$\Pic^0(\widetilde{D}_j) \times \widetilde{D}_j$.
+Then $\Lambda_j := \frac{1}{N_j} c_1(\mathcal{L}_j) \in \CH^1(C_j \times \widetilde{D}_j)_{\QQ}$
+induces a surjection
+$(\Lambda_j)_* : H^1(C_j,\QQ) \twoheadrightarrow H^1(\widetilde{D}_j,\QQ)$.
+Setting $C := \bigsqcup_j C_j$ and
+$\Gamma := \sum_j (\id_{C_j} \times \nu_j)_*(\Lambda_j) \in \CH^2(C \times X)_{\QQ}$
+gives $\Gamma_* = \nu_* \circ \Lambda_* : H^1(C,\QQ)(-1) \twoheadrightarrow H^3(X,\QQ)$.
+\end{proof}
+
+\begin{proposition}\label{prop:curve-dom}
+There exist a smooth projective $1$-dimensional variety $C_{\mathrm{tot}}$
+and an algebraic correspondence
+$\Gamma_{\mathrm{tot}} \in \CH^2(C_{\mathrm{tot}} \times \widetilde{Y}_\eta)_{\QQ}$
+inducing a surjection
+$(\Gamma_{\mathrm{tot}})_* : H^1(C_{\mathrm{tot}},\QQ)(-1) \twoheadrightarrow H^3(\widetilde{Y}_\eta,\QQ)$.
+\end{proposition}
+
+\begin{proof}
+By the Lefschetz Hyperplane Theorem on $X_{44}^3 \subset \PP^4$,
+$H^1(X_{44}^3,\QQ) = 0$ and $H^2(X_{44}^3,\QQ) = \QQ \cdot H$, so
+$H^0(X_{44}^3, \Omega^p) = 0$ for $p = 1, 2$.
+Pullback of global holomorphic $p$-forms along a dominant rational map
+between smooth projective varieties is injective; hence every smooth
+projective variety $Z$ dominated rationally by $X_{44}^3$ satisfies
+$h^{1,0}(Z) = h^{2,0}(Z) = 0$.
+
+Run the threefold minimal model program starting from $\widetilde{Y}_\eta$.
+By Mori \cite{Mo88} (existence of flips) and Shokurov \cite{Shk85}
+(termination of terminal threefold flips), the MMP terminates in a
+$\QQ$-factorial terminal projective threefold $Y'$ birational to
+$\widetilde{Y}_\eta$ which is either a minimal model ($K_{Y'}$ nef) or a
+Mori fiber space $f : Y' \to B$ ($\dim B \in \{0,1,2\}$, $\rho(Y'/B) = 1$,
+$-K_{Y'}$ $f$-ample, $f_*\OO_{Y'} = \OO_B$).
+Because terminal singularities are canonical, every section of
+$\OO_{Y'}(mK_{Y'})$ pulls back to a regular $m$-canonical form on a smooth
+resolution of $Y'$, so $P_m(Y') = P_m(\widetilde{Y}_\eta)$ for all $m \ge 1$,
+whence $\kappa(Y') = \kappa(\widetilde{Y}_\eta) = -\infty$ by
+Proposition~\ref{prop:kappa}.
+By Miyaoka's non-vanishing theorem \cite[Thm.~1.1]{Mi88}, every minimal
+threefold satisfies $\kappa \ge 0$, so $Y'$ cannot be a minimal model.
+Thus $f : Y' \to B$ is a Mori fiber space, leaving three cases.
+
+\medskip
+\noindent\emph{Case 1 ($\dim B = 0$).}
+Here $Y'$ is a terminal $\QQ$-Fano threefold.
+By Hacon--McKernan \cite[Cor.~1.5]{HM07} (see also Zhang \cite[Thm.~1]{Zh06}),
+a smooth projective resolution $\widetilde{Y}' \to Y'$ is rationally
+connected.
+Since $\widetilde{Y}'$ and $\widetilde{Y}_\eta$ are smooth projective
+birational varieties, birational invariance of rational connectedness
+\cite[IV.3.3.3]{Ko96} implies that $\widetilde{Y}_\eta$ is rationally
+connected.
+
+\medskip
+\noindent\emph{Case 2 ($\dim B = 1$).}
+Here $B$ is a smooth curve dominated rationally by $X_{44}^3$, so
+$g(B) = h^{1,0}(B) = 0$ and $B \cong \PP^1$.
+Let $\widetilde{Y}' \to Y'$ be a smooth projective resolution, with induced
+morphism $\tilde{f} : \widetilde{Y}' \to \PP^1$.
+Because terminal threefold singularities are isolated \cite[Cor.~1.14]{Re83},
+their image in $\PP^1$ is finite, so the general fiber $F$ of $\tilde{f}$
+is isomorphic to the general fiber of $f$, which is a smooth projective
+surface with $-K_F = (-K_{Y'})|_F$ ample---hence a smooth del Pezzo
+surface, which is rational and thus rationally connected.
+Applying Graber--Harris--Starr \cite[Cor.~1.3]{GHS03} to the morphism of
+smooth projective varieties $\tilde{f} : \widetilde{Y}' \to \PP^1$ shows
+that $\widetilde{Y}'$ is rationally connected, and hence $\widetilde{Y}_\eta$
+is rationally connected by \cite[IV.3.3.3]{Ko96}.
+
+\medskip
+\noindent\emph{Deduction in Cases~1 and 2 via Bloch--Srinivas.}
+Since $\widetilde{Y}_\eta$ is smooth projective and rationally connected
+over $\CC$, it remains rationally connected over the universal domain
+$\Omega = \overline{\CC(\widetilde{Y}_\eta)}$, so
+$\CH_0((\widetilde{Y}_\eta)_\Omega) = \ZZ$.
+Fixing $x_0 \in \widetilde{Y}_\eta(\CC)$, Bloch--Srinivas
+\cite[Prop.~1]{BS83} yields an integer $N \ge 1$, a divisor
+$D \subsetneq \widetilde{Y}_\eta$, and a cycle $\Gamma' \in \CH^3(\widetilde{Y}_\eta \times \widetilde{Y}_\eta)$
+supported on $D \times \widetilde{Y}_\eta$ such that
+$N[\Delta_{\widetilde{Y}_\eta}] = N[\widetilde{Y}_\eta \times \{x_0\}] + [\Gamma']$.
+Applying the factor-swapping involution $\tau(a,b) = (b,a)$ on
+$\widetilde{Y}_\eta \times \widetilde{Y}_\eta$ yields the transposed
+decomposition
+\[
+N[\Delta_{\widetilde{Y}_\eta}] = N[\{x_0\} \times \widetilde{Y}_\eta] + [\Gamma_D]
+\qquad \text{in } \CH^3(\widetilde{Y}_\eta \times \widetilde{Y}_\eta),
+\]
+where $\Gamma_D := \tau_*\Gamma'$ is supported on $\widetilde{Y}_\eta \times D$.
+Let $U := \widetilde{Y}_\eta \setminus D$.
+Restricting to $\widetilde{Y}_\eta \times U$ kills $[\Gamma_D]$; because
+$\widetilde{Y}_\eta$ is proper, $p_2 : \widetilde{Y}_\eta \times U \to U$
+is proper, and for every $u \in H^3(\widetilde{Y}_\eta,\QQ)$ we have
+$p_1^*(u)|_{\{x_0\} \times U} = 0$ (as $H^3(\{x_0\}) = 0$).
+Applying $p_{2*}(p_1^*(u) \smile -)$ on $\widetilde{Y}_\eta \times U$ gives
+\[
+N \cdot \res_U(u) = p_{2*}\bigl(p_1^*(u) \smile N[\Delta_{\widetilde{Y}_\eta}|_{\widetilde{Y}_\eta \times U}]\bigr)
+= p_{2*}\bigl(p_1^*(u) \smile N[\{x_0\} \times U]\bigr) = 0
+\]
+in $H^3(U,\QQ)$, whence $\res_U : H^3(\widetilde{Y}_\eta,\QQ) \to H^3(U,\QQ)$
+is zero. Lemma~\ref{lem:coniveau} now yields $\Gamma_{\mathrm{tot}}$ directly.
+
+\medskip
+\noindent\emph{Case 3 ($\dim B = 2$).}
+Here $f : Y' \to B$ is a Mori conic bundle over a normal projective
+surface $B$.
+Because $f_*\OO_{Y'} = \OO_B$, terminal threefold singularities are
+isolated \cite[Cor.~1.14]{Re83} (hence project to finitely many points of
+$B$), and $-K_{Y'}$ is $f$-ample, the general fiber $F$ of $f$ is a
+smooth connected projective curve with $-K_F = (-K_{Y'})|_F$ ample,
+i.e.\ $F \cong \PP^1$.
+Choose a smooth projective resolution $\widetilde{B} \to B$ and a smooth
+projective resolution $\widetilde{Y}'$ dominating $Y' \dashrightarrow \widetilde{B}$,
+giving a morphism $\tilde{f} : \widetilde{Y}' \to \widetilde{B}$ whose
+general fiber is $\PP^1$.
+Since $X_{44}^3 \dashrightarrow \widetilde{B}$ is dominant,
+$h^{1,0}(\widetilde{B}) = 0$, so $H^1(\widetilde{B},\QQ) = 0$ and by
+Poincaré duality $H^3(\widetilde{B},\QQ) = 0$.
+
+Choose a proper divisor $\Delta \subsetneq \widetilde{B}$ outside which
+$\tilde{f}_U : \widetilde{Y}'_U \to U_B := \widetilde{B} \setminus \Delta$
+is a smooth projective morphism with every fiber isomorphic to $\PP^1$.
+The relative anticanonical bundle
+$\omega_{\widetilde{Y}'_U/U_B}^{-1} = (\omega_{\widetilde{Y}'}^{-1} \otimes \tilde{f}^*\omega_{\widetilde{B}})|_{\widetilde{Y}'_U}$
+extends to a line bundle on the smooth projective threefold $\widetilde{Y}'$;
+hence $\xi := \frac{1}{2} c_1(\omega_{\widetilde{Y}'_U/U_B}^{-1}) \in H^2(\widetilde{Y}'_U,\QQ)$
+defines a morphism of mixed Hodge structures
+$\QQ(-1) \to H^2(\widetilde{Y}'_U,\QQ)$ whose restriction to every fiber
+$F \cong \PP^1$ is the canonical generator of $H^2(F,\QQ)$.
+By the topological Leray--Hirsch theorem (valid over $\QQ$ regardless of
+whether $\tilde{f}_U$ has nontrivial Brauer class), the map
+\[
+(\tilde{f}_U^*,\; \xi \smile \tilde{f}_U^*) :
+H^3(U_B,\QQ) \oplus H^1(U_B,\QQ)(-1) \longrightarrow H^3(\widetilde{Y}'_U,\QQ)
+\]
+is a bijective morphism of mixed Hodge structures, and hence an
+isomorphism of mixed Hodge structures by strictness \cite[Thm.~2.3.5]{De71}.
+By \cite[Cor.~3.2.17]{De71}, $H^k(\widetilde{B},\QQ) \twoheadrightarrow \Gr_k^W H^k(U_B,\QQ)$
+is surjective for $k = 1, 3$; since $H^1(\widetilde{B},\QQ) = H^3(\widetilde{B},\QQ) = 0$,
+we obtain $\Gr_1^W H^1(U_B,\QQ) = \Gr_3^W H^3(U_B,\QQ) = 0$.
+Therefore $\Gr_3^W H^3(\widetilde{Y}'_U,\QQ) = 0$, and since all weights on
+$H^3$ of a smooth variety are $\ge 3$ \cite[Thm.~3.2.5(ii)]{De71},
+$W_3 H^3(\widetilde{Y}'_U,\QQ) = 0$.
+Since $H^3(\widetilde{Y}',\QQ)$ is pure of weight $3$, the restriction
+$H^3(\widetilde{Y}',\QQ) \to H^3(\widetilde{Y}'_U,\QQ)$ vanishes.
+Applying Lemma~\ref{lem:coniveau} to $D := \tilde{f}^{-1}(\Delta) \subset \widetilde{Y}'$
+gives a smooth $1$-dimensional variety $C$ and
+$\Gamma' \in \CH^2(C \times \widetilde{Y}')_{\QQ}$ with
+$\Gamma'_* : H^1(C,\QQ)(-1) \twoheadrightarrow H^3(\widetilde{Y}',\QQ)$.
+
+To transfer from $\widetilde{Y}'$ to $\widetilde{Y}_\eta$, let
+$\widetilde{Y}_\eta \xleftarrow{p_1} W \xrightarrow{p_2} \widetilde{Y}'$
+be a common smooth projective resolution.
+Let $Z' \subset \widetilde{Y}'$ be the fundamental locus of $p_2^{-1}$;
+by Zariski's Main Theorem $\dim Z' \le 1$, and $E' := p_2^{-1}(Z') \subset W$
+satisfies $W \setminus E' \cong \widetilde{Y}' \setminus Z'$.
+In the localization sequence
+$0 = H^3_{Z'}(\widetilde{Y}') \to H^3(\widetilde{Y}') \to H^3(\widetilde{Y}' \setminus Z') \to H^4_{Z'}(\widetilde{Y}')$,
+the right term $H^4_{Z'}(\widetilde{Y}') \cong H_2^{\BM}(Z')(-3)$ is pure
+of weight $4$, so $H^3(\widetilde{Y}',\QQ) \xrightarrow{\sim} W_3 H^3(\widetilde{Y}' \setminus Z',\QQ)$.
+Because $H^3(W,\QQ)$ is pure of weight $3$, for every $u \in H^3(W,\QQ)$
+there exists $v \in H^3(\widetilde{Y}',\QQ)$ such that
+$u - p_2^* v \in \ker(\res_{W \setminus E'}) = \mathrm{Im}\bigl(H^3_{E'}(W,\QQ) \to H^3(W,\QQ)\bigr)$.
+Thus
+\[
+H^3(W,\QQ) = p_2^* H^3(\widetilde{Y}',\QQ)
++ \mathrm{Im}\bigl(H^3_{E'}(W,\QQ) \to H^3(W,\QQ)\bigr).
+\]
+The first summand is covered by $(p_2^* \circ \Gamma')_*$ from $C$, and
+the second summand is covered (by the proof of Lemma~\ref{lem:coniveau}
+applied to $E' \subset W$) by a correspondence $\Gamma'' \in \CH^2(C' \times W)_{\QQ}$
+from a smooth projective $1$-dimensional variety $C'$.
+Setting $C_{\mathrm{tot}} := C \sqcup C'$ and pushing forward along
+$p_{1*} : H^3(W,\QQ) \twoheadrightarrow H^3(\widetilde{Y}_\eta,\QQ)$
+(surjective since $p_{1*}p_1^* = \id$) produces
+$\Gamma_{\mathrm{tot}} \in \CH^2(C_{\mathrm{tot}} \times \widetilde{Y}_\eta)_{\QQ}$
+with $(\Gamma_{\mathrm{tot}})_* : H^1(C_{\mathrm{tot}},\QQ)(-1) \twoheadrightarrow H^3(\widetilde{Y}_\eta,\QQ)$.
+\end{proof}
+
+% ==============================================================================
+\section{Transport to $X_{44}^6$, Double-$\sh$ Propagation, and Proof of Theorem~\ref{thm:main}}\label{sec:transport}
+% ==============================================================================
+
+\subsection{Algebraicity of Orbit $O_6$}
+
+\begin{proposition}\label{prop:O6}
+The $\QQ$-Hodge substructure $V_{O_6} \subset H^{3,3}(X_{44}^6,\QQ)$ is algebraic.
+\end{proposition}
+
+\begin{proof}
+\emph{Step 1: Surjective algebraic pullback $q^* : H^3(\widetilde{Y}_\eta,\QQ) \twoheadrightarrow H^3(X_{44}^3,\QQ)^{K_\eta}$.}
+Recall from Section~\ref{sec:kappa} that $q_0 : X_{44}^3 \to Y_\eta$ is a
+finite regular morphism of degree $44^3$ with $q_0^{-1}(V_3) = U_3$, and
+$\rho : \widetilde{Y}_\eta \to Y_\eta$ is an isomorphism over $V_3$.
+Choose a smooth projective birational morphism $\pi_X : X' \to X_{44}^3$
+resolving $q = \rho^{-1} \circ q_0 : X_{44}^3 \dashrightarrow \widetilde{Y}_\eta$
+that is an isomorphism over $U_3$, giving a regular morphism
+$\tilde{q} : X' \to \widetilde{Y}_\eta$ with $\rho \circ \tilde{q} = q_0 \circ \pi_X$.
+Then
+\[
+\tilde{q}^{-1}(V_3) = \tilde{q}^{-1}(\rho^{-1}(V_3)) = \pi_X^{-1}(q_0^{-1}(V_3))
+= \pi_X^{-1}(U_3) \xrightarrow{\;\sim\;} U_3,
+\]
+so no exceptional divisor of $X'$ maps into $V_3$, and
+$\tilde{q}|_{\pi_X^{-1}(U_3)}$ is the finite \'etale $K_\eta$-Galois cover
+$q_U : U_3 \to V_3$.
+Define the algebraic correspondence
+$Q^* := (\tilde{q}, \pi_X)_*[X'] \in \CH^3(\widetilde{Y}_\eta \times X_{44}^3)$,
+inducing $q^* := \pi_{X*} \tilde{q}^* : H^3(\widetilde{Y}_\eta,\QQ) \to H^3(X_{44}^3,\QQ)$
+and $q_* := \tilde{q}_* \pi_X^* : H^3(X_{44}^3,\QQ) \to H^3(\widetilde{Y}_\eta,\QQ)$.
+Because $\tilde{q}^{-1}(V_3) \cong U_3$, open restriction commutes with
+$\pi_X^*, \tilde{q}_*, \tilde{q}^*, \pi_{X*}$, yielding
+\[
+\res_{U_3} \circ q^* \circ q_* = q_U^* q_{U*} \circ \res_{U_3}
+= \res_{U_3} \circ \sum_{g \in K_\eta} g^*.
+\]
+The complement $D_X := X_{44}^3 \setminus U_3 = \bigcup_{i=0}^4 D_i$ is a
+simple normal crossings divisor whose components $D_i \cong X_{44}^2$ are
+smooth Fermat surfaces satisfying $H^1(D_i,\QQ) = 0$ (Lefschetz Hyperplane).
+In the Mayer--Vietoris spectral sequence for $H_3(D_X,\QQ)$, the $E_1$
+terms are $H_3(D_i,\QQ) \cong H^1(D_i,\QQ)(2) = 0$, $H_2(D_i \cap D_j,\QQ)$
+(pure of weight $-2$), and $H_1(D_i \cap D_j \cap D_k,\QQ) = 0$; hence
+$W_{-3} H_3(D_X,\QQ) = 0$, so $\Gr_3^W H^3_{D_X}(X_{44}^3,\QQ) = 0$ and
+$\res_{U_3} : H^3(X_{44}^3,\QQ) \hookrightarrow H^3(U_3,\QQ)$ is injective.
+Therefore $q^* \circ q_* = \sum_{g \in K_\eta} g^*$ on all of
+$H^3(X_{44}^3,\QQ)$ (and $g^* \circ q^* = q^*$ on $U_3$, hence on
+$H^3(X_{44}^3,\QQ)$), which equals $44^3\,\id$ on $H^3(X_{44}^3,\QQ)^{K_\eta}$.
+Thus $q^* : H^3(\widetilde{Y}_\eta,\QQ) \twoheadrightarrow H^3(X_{44}^3,\QQ)^{K_\eta}$
+is surjective.
+
+\medskip
+\noindent\emph{Step 2: Algebraicity in $H^1(X_{44}^1,\QQ) \otimes H^3(X_{44}^3,\QQ)$.}
+Composing $\Gamma_{\mathrm{tot}}$ (Proposition~\ref{prop:curve-dom}) with
+$Q^*$ yields an algebraic correspondence
+$\Psi \in \CH^2(C_{\mathrm{tot}} \times X_{44}^3)_{\QQ}$ inducing a
+surjection
+\[
+\Psi_* : H^1(C_{\mathrm{tot}},\QQ)(-1) \twoheadrightarrow H^3(X_{44}^3,\QQ)^{K_\eta}
+= \bigoplus_{\substack{1 \le k \le 43 \\ 0 \notin k\eta \bmod 44}} V_{k\eta}
+\supset V_{O(\eta)}.
+\]
+Tensoring with $H^1(X_{44}^1,\QQ)$ gives a surjection of polarizable pure
+$\QQ$-Hodge structures
+\[
+(\id_{X_{44}^1} \times \Psi)_* :
+\bigl(H^1(X_{44}^1,\QQ) \otimes H^1(C_{\mathrm{tot}},\QQ)\bigr)(-1)
+\twoheadrightarrow H^1(X_{44}^1,\QQ) \otimes H^3(X_{44}^3,\QQ)^{K_\eta}.
+\]
+Inside the target K\"unneth piece sits the $\QQ$-Hodge $(2,2)$-subspace
+\[
+W := \Bigl(\bigoplus_{t \in (\ZZ/44\ZZ)^\times} V_{t\beta_C} \otimes V_{t\eta}\Bigr)
+\cap H^4(X_{44}^1 \times X_{44}^3, \QQ),
+\]
+which is purely of type $(2,2)$ since
+$\sum_{x \in t\beta_C} \langle x \rangle_{44} + \sum_{y \in t\eta} \langle y \rangle_{44} = 4 \cdot 44$
+for every $t \in (\ZZ/44\ZZ)^\times$.
+By semisimplicity of polarizable $\QQ$-Hodge structures, $W$ is the image
+under $(\id_{X_{44}^1} \times \Psi)_*$ of a rational $(1,1)$-subspace
+(twisted by $(-1)$) of
+$H^1(X_{44}^1,\QQ) \otimes H^1(C_{\mathrm{tot}},\QQ) \subset H^2(X_{44}^1 \times C_{\mathrm{tot}},\QQ)$.
+By the Lefschetz $(1,1)$ Theorem on the smooth projective surface
+$X_{44}^1 \times C_{\mathrm{tot}}$, that $(1,1)$-subspace is algebraic;
+pushing forward by $\id_{X_{44}^1} \times \Psi$ shows
+$W \subset H^{2,2}_{\alg}(X_{44}^1 \times X_{44}^3, \QQ)$.
+
+\medskip
+\noindent\emph{Step 3: Shioda $(1+3)$-join into $X_{44}^6$.}
+By \eqref{eq:KS} for $(r,s) = (1,3)$, the algebraic join correspondence
+$J_{1,3} = (\pi,\sigma)_*[E_{1,3}] \in \CH^5((X_{44}^1 \times X_{44}^3) \times X_{44}^6)$
+(where $\sigma([y],[z],[s:t]) = [sy : \zeta tz]$, $\zeta^{44} = -1$) maps
+$V_{t\beta_C} \otimes V_{t\eta}(-1)$ isomorphically onto
+$V_{t\beta_C * t\eta}$ for every $t \in (\ZZ/44\ZZ)^\times$.
+Composing with the coordinate-permutation automorphism in $S_8$ that
+identifies $\beta_C * \eta = (25,29,34,1,5,13,33,36)$ with the sorted
+tuple $5 \cdot O_6 = (1,5,13,25,29,33,34,36)$ yields
+$V_{O_6} \subset H^{3,3}_{\alg}(X_{44}^6,\QQ)$.
+\end{proof}
+
+\subsection{Double-$\sh$ propagation and completion of the proof}
+
+\begin{lemma}[Double-$\sh$ propagation]\label{lem:dsh}
+Let $d \ge 3$, $m \ge 1$, $\alpha' = (a_0,\dots,a_{2m-1}, c_u, c_v) \in \fb_d^{2m}$,
+and $\gamma = (b_0, b_1, -c_u, -c_v) \in \fb_d^2$ with
+$c_u, c_v \not\equiv 0 \pmod d$, and set
+$\alpha := (a_0,\dots,a_{2m-1}, b_0, b_1) \in \fb_d^{2m}$.
+If $V_{O(\alpha')} \subset H^{m,m}_{\alg}(X_d^{2m},\QQ)$, then
+$V_{O(\alpha)} \subset H^{m,m}_{\alg}(X_d^{2m},\QQ)$.
+\end{lemma}
+
+\begin{proof}
+Fix $t \in (\ZZ/d\ZZ)^\times$; replacing $(\alpha',\gamma,c_u,c_v,\alpha)$
+by $(t\alpha',t\gamma,tc_u,tc_v,t\alpha)$, it suffices to prove
+$V_\alpha \subset H^{m,m}_{\alg}(X_d^{2m},\CC)$.
+By hypothesis $V_{\alpha'} \subset H^{m,m}_{\alg}(X_d^{2m},\CC)$, and by
+Lefschetz $(1,1)$ on $X_d^2$, $V_\gamma \subset H^{1,1}_{\alg}(X_d^2,\CC)$,
+so $v_{\alpha'} \otimes v_\gamma \in H^{m+1,m+1}_{\alg}(X_d^{2m} \times X_d^2,\CC)$.
+By \eqref{eq:KS} for $(r,s) = (2m-1, 1)$, pushing forward via
+$(\widetilde{\Phi}_{2m-1,1})_*$ (canceling $(c_u, -c_u)$) yields a nonzero
+vector $v \in V_{(\alpha, c_v, -c_v)} \cap H^{m+1,m+1}_{\alg}(X_d^{2m+2},\CC)$.
+
+For each $\zeta \in \CC$ with $\zeta^d = -1$, let
+$p_\zeta = [0:\dots:0:1:\zeta] \in X_d^{2m+2}$ and let
+$\Gamma_\zeta \subset X_d^{2m} \times X_d^{2m+2}$ ($\mathrm{codim} = 2m+1$)
+be the smooth projective cone correspondence $\{(q,r) : r \in \overline{p_\zeta q}\}$.
+Set $\Gamma_{\mathrm{tot}}(-c_v) := \sum_{\zeta^d=-1} \zeta^{c_v} \Gamma_\zeta \in \CH^{2m+1}(X_d^{2m} \times X_d^{2m+2})_{\CC}$.
+By \eqref{eq:KS} for $(r,s) = (2m, 0)$, the forward correspondence
+$\Gamma_{\mathrm{tot}}(-c_v)_*$ maps $V_{-\beta}$ isomorphically onto
+$V_{(-\beta,-c_v,c_v)}$ for every $\beta \in \fa_d^{2m}$.
+Moreover, since $H^m \in H^{2m}(X_d^{2m},\CC)$ is $G_{2m}$-invariant,
+$\Gamma_{\mathrm{tot}}(-c_v)_*(H^m)$ is fixed by $G_{2m} \subset G_{2m+2}$
+acting on the first $2m+2$ coordinates.
+
+Now apply the transpose correspondence
+$\Gamma_{\mathrm{tot}}(-c_v)^* : \CH^{m+1}(X_d^{2m+2})_{\CC} \to \CH^m(X_d^{2m})_{\CC}$
+to $v$.
+By adjointness of correspondences (without sign changes since all degrees
+are even) and $G_{2m+2}$-invariance of the non-degenerate Poincaré pairing
+on $H^{2m+2}(X_d^{2m+2},\CC)$:
+\begin{itemize}[leftmargin=1.5em]
+\item For any nonzero $w \in V_{-\alpha}$,
+$\langle \Gamma_{\mathrm{tot}}(-c_v)^*(v), w \rangle_{X_d^{2m}}
+= \langle v, \Gamma_{\mathrm{tot}}(-c_v)_*(w) \rangle_{X_d^{2m+2}} \neq 0$,
+because $\Gamma_{\mathrm{tot}}(-c_v)_*(w)$ spans $V_{(-\alpha,-c_v,c_v)}$,
+which pairs non-degenerately with $V_{(\alpha,c_v,-c_v)}$.
+\item For every $\beta \in \fa_d^{2m} \setminus \{\alpha\}$,
+$\langle \Gamma_{\mathrm{tot}}(-c_v)^*(v), V_{-\beta} \rangle_{X_d^{2m}}
+= \langle v, V_{(-\beta,-c_v,c_v)} \rangle_{X_d^{2m+2}} = 0$.
+\item Against the non-primitive class $H^m$,
+$\langle \Gamma_{\mathrm{tot}}(-c_v)^*(v), H^m \rangle_{X_d^{2m}}
+= \langle v, \Gamma_{\mathrm{tot}}(-c_v)_*(H^m) \rangle_{X_d^{2m+2}} = 0$,
+because $v$ transforms by the nontrivial character $\alpha$ of $G_{2m}$
+whereas $\Gamma_{\mathrm{tot}}(-c_v)_*(H^m)$ is $G_{2m}$-invariant.
+\end{itemize}
+Hence $\Gamma_{\mathrm{tot}}(-c_v)^*(v)$ is a nonzero element of
+$V_\alpha \cap H^{m,m}_{\alg}(X_d^{2m},\CC)$.
+Since $t$ was arbitrary, $V_{O(\alpha)} \subset H^{m,m}_{\alg}(X_d^{2m},\QQ)$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+By Proposition~\ref{prop:reduction}, it suffices to prove that
+$V_{O_1},\dots,V_{O_7}$ are algebraic on $X_{44}^6$.
+By Proposition~\ref{prop:O6}, $V_{O_6}$ is algebraic.
+We apply Lemma~\ref{lem:dsh} along five explicit edges (all with Galois
+scale $t = 1$ and $\gamma_i \in \fb_{44}^2$):
+\begin{align*}
+O_6 = (1, 5, 9, 16, 29, 33, 41, 42) &\xrightarrow{\;\dsh_{(16,29)}\ \gamma_1=(8,15,28,37)\;} O_4 = (1, 5, 8, 9, 33, 37, 41, 42), \\
+O_4 = (1, 5, 8, 9, 33, 37, 41, 42) &\xrightarrow{\;\dsh_{(8,42)}\ \gamma_2=(2,24,26,36)\;} O_5 = (1, 5, 9, 24, 26, 33, 37, 41), \\
+O_4 = (1, 5, 8, 9, 33, 37, 41, 42) &\xrightarrow{\;\dsh_{(8,9)}\ \gamma_3=(4,13,35,36)\;} O_1 = (1, 4, 5, 13, 33, 37, 41, 42), \\
+O_1 = (1, 4, 5, 13, 33, 37, 41, 42) &\xrightarrow{\;\dsh_{(4,42)}\ \gamma_4=(2,12,34,40)\;} O_2 = (1, 5, 12, 13, 33, 34, 37, 41), \\
+O_1 = (1, 4, 5, 13, 33, 37, 41, 42) &\xrightarrow{\;\dsh_{(4,42)}\ \gamma_5=(2,22,24,40)\;} O_3 = (1, 5, 13, 22, 24, 33, 37, 41).
+\end{align*}
+Here $\gamma_1 = 15\cdot(1,23,24,40)$, $\gamma_2 = 2\cdot(1,12,13,18)$,
+$\gamma_3 = 13\cdot(1,23,24,40)$, $\gamma_4 = 17\cdot\gamma_2$, and
+$\gamma_5 = 2\cdot(1,11,12,20)$ all lie in $\fb_{44}^2$.
+Thus $V_{O_1},\dots,V_{O_6}$ are algebraic.
+
+For $O_7$, consider $\alpha_{\mathrm{tgt}} := (1, 10, 17, 23, 24, 26, 36, 39) \in \fb_{44}^6$.
+It passes Level~B6 via
+\[
+\alpha_{\mathrm{tgt}} = (1, 23, 24, 40) \sh (4, 10, 17, 26, 36, 39),
+\]
+where $(1,23,24,40) \in \fb_{44}^2$, and the fourfold character
+$(4,10,17,26,36,39) = (10,17,22,39) \sh (4,22,26,36) \in \fb_{44}^4$
+passes Level~B (hence $\alpha_{\mathrm{tgt}}$ is algebraic by
+Proposition~\ref{prop:reduction}(1)).
+Applying Lemma~\ref{lem:dsh} with
+$\gamma_6 = (6, 20, 28, 34) = 25\cdot(2,24,26,36) \in \fb_{44}^2$ yields
+\[
+\alpha_{\mathrm{tgt}} = (1, 10, 17, 23, 24, 26, 36, 39)
+\xrightarrow{\;\dsh_{(10,24)}\ \gamma_6=(6,20,28,34)\;}
+O_7 = (1, 6, 17, 23, 26, 28, 36, 39),
+\]
+proving that $V_{O_7}$ is algebraic and completing the proof of
+Theorem~\ref{thm:main}.
+\end{proof}
+
+% ==============================================================================
+\appendix
+\section{Independent Computational Verification}\label{app:cert}
+% ==============================================================================
+
+Although all steps of the proof above are established analytically on the
+page, every finite combinatorial, polynomial, and linear-algebraic claim
+has also been independently verified by a self-contained Python~3 standard
+library script (runtime $< 1\,\mathrm{s}$) implementing eight assertions
+\texttt{[C1]}--\texttt{[C8]}:
+\begin{enumerate}[label=\texttt{[C\arabic*]},leftmargin=3em]
+\item \emph{Enumerator cross-check:} verifies that a bit-packed
+meet-in-the-middle enumerator for pair-free Hodge orbits in $\fb_d^{2m}$
+agrees identically with an independent recursive brute-force enumerator on
+$X_4^4, X_{11}^4, X_{22}^4, X_4^6, X_{11}^6$.
+\item \emph{Base fourfolds:} enumerates all pair-free orbits of $X_d^4$
+for $d \in \{4,11,22,44\}$ (counts $0, 0, 6, 26$), confirms zero A/B
+failures for $d < 44$ and the unique A/B failure
+$\alpha_{\mathrm{bad}} = (1,12,23,26,34,36)$ for $d = 44$, and verifies
+both its Level~C and Double-$\sh$ witnesses.
+\item \emph{Base sixfolds and $X_{44}^6$:} confirms zero A6/B6 failures on
+$X_2^6, X_4^6, X_{11}^6, X_{22}^6$ and verifies that among all primitive
+pair-free orbits of $X_{44}^6$, exactly $O_1,\dots,O_7$ fail A6 and B6.
+\item \emph{Threefold Hodge numbers:} checks $5 \cdot O_6 = \beta_C * \eta$
+(up to permutation) and computes the exact Hodge decomposition of
+$H^3(X_{44}^3)^{K_\eta}$, confirming $h^{3,0} = h^{0,3} = 0$ and
+$h^{2,1} = h^{1,2} = 15$.
+\item \emph{Farkas rays:} verifies $\gcd(v_i) = 1$, exact ramification
+indices $(1,1,1,4,1,11)$, and the weighted sum \eqref{eq:farkas}.
+\item \emph{Moving degree-$4$ curve:} verifies via exact integer polynomial
+arithmetic that $\sum_{i=0}^4 w_i(t) \equiv 0$, $\deg w_3 = 3$, the
+evaluation matrix at $t = 2$ has determinant $32$, all local vanishing
+orders at $t = 0,1,3,\infty$ match Proposition~\ref{prop:kappa}, and
+$4e_1+4e_2+4e_3+e_5 \le 16\delta$ holds (sharply on $w_0,w_1,w_2,w_0w_1$).
+\item \emph{Direct plurigenera check ($P_1,\dots,P_8 = 0$):} independently
+of the moving curve, constructs the exact integer linear system imposed by
+the six Farkas rays on $H^0(\PP^3,\OO(\delta_{\max}))$ for every
+$1 \le m \le 8$ and $0 \le a \le 43$, and verifies full column rank modulo
+$p = 10^9 + 7$ (which implies $\ker_{\QQ} = \{0\}$, hence
+$P_1(\widetilde{Y}_\eta) = \dots = P_8(\widetilde{Y}_\eta) = 0$), after
+calibrating on the Calabi--Yau threefold quotient of $X_5^3$
+($P_1=\dots=P_4=1$).
+\item \emph{Double-$\sh$ graph:} independently verifies
+$\gamma_1,\dots,\gamma_6 \in \fb_{44}^2$, all six multiset cancellations
+in the proof of Theorem~\ref{thm:main}, the Level~B6 and Level~B
+decompositions of $\alpha_{\mathrm{tgt}}$, and reachability of all seven
+orbits $O_1,\dots,O_7$.
+\end{enumerate}
+
+\begin{thebibliography}{99}
+
+\bibitem{Ao87}
+N.~Aoki, \emph{Some new algebraic cycles on Fermat varieties},
+J. Math. Soc. Japan \textbf{39} (1987), 385--396.
+
+\bibitem{AS83}
+N.~Aoki and T.~Shioda, \emph{Generators of the N\'eron--Severi group of a
+Fermat surface}, in: Arithmetic and Geometry, Vol.~I, Progr. Math.
+\textbf{35}, Birkh\"auser, Boston, 1983, pp.~1--12.
+
+\bibitem{BS83}
+S.~Bloch and V.~Srinivas, \emph{Remarks on correspondences and algebraic
+cycles}, Amer. J. Math. \textbf{105} (1983), 1235--1253.
+
+\bibitem{De71}
+P.~Deligne, \emph{Th\'eorie de Hodge II}, Publ. Math. IH\'ES \textbf{40}
+(1971), 5--57.
+
+\bibitem{De74}
+P.~Deligne, \emph{Th\'eorie de Hodge III}, Publ. Math. IH\'ES \textbf{44}
+(1974), 5--77.
+
+\bibitem{GHS03}
+T.~Graber, J.~Harris, and J.~Starr, \emph{Families of rationally connected
+varieties}, J. Amer. Math. Soc. \textbf{16} (2003), 57--67.
+
+\bibitem{HM07}
+C.~D.~Hacon and J.~McKernan, \emph{On Shokurov's rational connectedness
+conjecture}, Duke Math. J. \textbf{138} (2007), 119--136.
+
+\bibitem{Hi64}
+H.~Hironaka, \emph{Resolution of singularities of an algebraic variety
+over a field of characteristic zero}, Ann. of Math. (2) \textbf{79}
+(1964), 109--326.
+
+\bibitem{KS79}
+T.~Katsura and T.~Shioda, \emph{On Fermat varieties}, Tohoku Math. J. (2)
+\textbf{31} (1979), 97--115.
+
+\bibitem{Ko96}
+J.~Koll\'ar, \emph{Rational Curves on Algebraic Varieties},
+Ergeb. Math. Grenzgeb. (3) \textbf{32}, Springer-Verlag, Berlin, 1996.
+
+\bibitem{Mi88}
+Y.~Miyaoka, \emph{On the Kodaira dimension of minimal threefolds},
+Math. Ann. \textbf{281} (1988), 325--332.
+
+\bibitem{Mo88}
+S.~Mori, \emph{Flip theorem and the existence of minimal models for
+$3$-folds}, J. Amer. Math. Soc. \textbf{1} (1988), 117--253.
+
+\bibitem{Mu70}
+D.~Mumford, \emph{Abelian Varieties}, Tata Inst. Fund. Res. Stud. Math.
+\textbf{5}, Oxford Univ. Press, London, 1970.
+
+\bibitem{Ra81}
+Z.~Ran, \emph{Cycles on Fermat hypersurfaces}, Compositio Math.
+\textbf{42} (1980/81), 121--142.
+
+\bibitem{Re83}
+M.~Reid, \emph{Minimal models of canonical $3$-folds}, in: Algebraic
+Varieties and Analytic Varieties, Adv. Stud. Pure Math. \textbf{1},
+North-Holland, Amsterdam, 1983, pp.~131--180.
+
+\bibitem{Sc88}
+C.~Schoen, \emph{Hodge classes on self-products of a variety with an
+automorphism}, Compositio Math. \textbf{65} (1988), 3--32.
+
+\bibitem{Sc96}
+C.~Schoen, \emph{Varieties dominated by product varieties}, Internat. J.
+Math. \textbf{7} (1996), 541--571.
+
+\bibitem{Sh79}
+T.~Shioda, \emph{The Hodge conjecture for Fermat varieties}, Math. Ann.
+\textbf{245} (1979), 175--184.
+
+\bibitem{Sh82}
+T.~Shioda, \emph{What is known about the Hodge conjecture?}, in: Algebraic
+Varieties and Analytic Varieties, Adv. Stud. Pure Math. \textbf{1},
+North-Holland, Amsterdam, 1983, pp.~55--68.
+
+\bibitem{Shk85}
+V.~V.~Shokurov, \emph{The nonvanishing theorem}, Math. USSR Izv.
+\textbf{26} (1986), 591--604.
+
+\bibitem{Zh06}
+Q.~Zhang, \emph{Rational connectedness of log $\QQ$-Fano varieties},
+J. Reine Angew. Math. \textbf{590} (2006), 131--142.
+
+\end{thebibliography}
+
+\end{document}

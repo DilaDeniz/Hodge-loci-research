@@ -1,0 +1,22 @@
+Running [C1]-[C8] certifications for Proof Note (HC on X_44^6)...
+  [PASS] C1: Packed enumerator matches brute force on X_4^4, X_11^4, X_22^4, X_4^6, X_11^6
+  [PASS] C2: Fourfolds X_d^4 certified (counts/failAB={4: (0, 0), 11: (0, 0), 22: (6, 0), 44: (26, 1)}); alpha_bad=(1,12,23,26,34,36) verified by Level C & ##
+  [PASS] C3: X_2..22^6 all A6/B6; X_44^6 has exact 7 primitive !A6B6 orbits O1..O7 (of 92 primitive)
+  [PASS] C4: 5*O6 = beta_C * eta_C; H^3(X_44^3)^{K_eta} Hodge numbers = {(1, 2): 15, (2, 1): 15} (p_g=0)
+  [PASS] C5: All 6 Farkas rays have gcd(v)=1; weighted sum = 16*sum(beta_i) + (4e1+4e2+4e3+e5)/m >= 17
+  [PASS] C6: Moving deg-4 curve certified (det=32, all local orders exact, sharp on w0,w1,w2,w0*w1)
+  [PASS] C7: Calibration CY3(X_5^3)=[1, 1, 1, 1]; exact linear algebra mod 10^9+7 certifies P_1..P_8(Y_eta) = [0, 0, 0, 0, 0, 0, 0, 0]
+  [PASS] C8: All 6 explicit t=1 ##-edges verified; all 7 orbits O1..O7 reached (O1..O6 from O6, O7 from B6 alpha_tgt)
+
+==============================================================================
+CERTIFICATION CHECKLIST (8/8 PASSED, elapsed 0.28s)
+==============================================================================
+  [PASS] C1: Packed enumerator matches brute force on X_4^4, X_11^4, X_22^4, X_4^6, X_11^6
+  [PASS] C2: Fourfolds X_d^4 certified (counts/failAB={4: (0, 0), 11: (0, 0), 22: (6, 0), 44: (26, 1)}); alpha_bad=(1,12,23,26,34,36) verified by Level C & ##
+  [PASS] C3: X_2..22^6 all A6/B6; X_44^6 has exact 7 primitive !A6B6 orbits O1..O7 (of 92 primitive)
+  [PASS] C4: 5*O6 = beta_C * eta_C; H^3(X_44^3)^{K_eta} Hodge numbers = {(1, 2): 15, (2, 1): 15} (p_g=0)
+  [PASS] C5: All 6 Farkas rays have gcd(v)=1; weighted sum = 16*sum(beta_i) + (4e1+4e2+4e3+e5)/m >= 17
+  [PASS] C6: Moving deg-4 curve certified (det=32, all local orders exact, sharp on w0,w1,w2,w0*w1)
+  [PASS] C7: Calibration CY3(X_5^3)=[1, 1, 1, 1]; exact linear algebra mod 10^9+7 certifies P_1..P_8(Y_eta) = [0, 0, 0, 0, 0, 0, 0, 0]
+  [PASS] C8: All 6 explicit t=1 ##-edges verified; all 7 orbits O1..O7 reached (O1..O6 from O6, O7 from B6 alpha_tgt)
+rc=0
